@@ -6,8 +6,8 @@ state = {
 		aluminium = 70.000
 	}
 	history = {
-		owner = BUL
-		add_core_of = BUL
+		owner = AUZ
+		add_core_of = AUZ
 		victory_points = { 9809 3 }
 		victory_points = { 9821 1 }
 		add_core_of = MNT
@@ -21,7 +21,7 @@ state = {
 				naval_base = 1
 			}
 		}
-		add_core_of = YUG
+		add_core_of = ETA
 	}
 	provinces = { 937 6913 9809 9821 11858 }
 	manpower = 895500

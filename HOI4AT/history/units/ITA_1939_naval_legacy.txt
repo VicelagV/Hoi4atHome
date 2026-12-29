@@ -11,7 +11,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -22,7 +22,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -33,7 +33,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -44,7 +44,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -55,7 +55,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -66,7 +66,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -77,7 +77,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -92,7 +92,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -103,7 +103,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -114,7 +114,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -125,7 +125,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -136,7 +136,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -147,7 +147,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -158,7 +158,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -169,7 +169,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -180,7 +180,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -191,7 +191,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -202,7 +202,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -213,7 +213,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -229,7 +229,7 @@ units = {
 				equipment = {
 					battleship_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -239,7 +239,7 @@ units = {
 				equipment = {
 					battleship_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -249,7 +249,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -260,7 +260,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -271,7 +271,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -282,7 +282,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -293,7 +293,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -304,7 +304,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -315,7 +315,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -326,7 +326,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -341,7 +341,7 @@ units = {
 				equipment = {
 					light_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -351,7 +351,7 @@ units = {
 				equipment = {
 					light_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -361,7 +361,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -372,7 +372,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -383,7 +383,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -394,7 +394,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -413,7 +413,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -424,7 +424,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -435,7 +435,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -446,7 +446,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -457,7 +457,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -468,7 +468,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -483,7 +483,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -494,7 +494,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -504,7 +504,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -514,7 +514,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -524,7 +524,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -534,7 +534,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -544,7 +544,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -558,7 +558,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -569,7 +569,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -579,7 +579,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -589,7 +589,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -599,7 +599,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -613,7 +613,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -624,7 +624,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -635,7 +635,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -646,7 +646,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -657,7 +657,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -667,7 +667,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -677,7 +677,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -687,7 +687,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -705,7 +705,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -715,7 +715,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -725,7 +725,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -736,7 +736,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -747,7 +747,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -757,7 +757,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -767,7 +767,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -777,7 +777,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -791,7 +791,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -801,7 +801,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -811,7 +811,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -821,7 +821,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -831,7 +831,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -841,7 +841,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -851,7 +851,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -861,7 +861,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -875,7 +875,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -885,7 +885,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -895,7 +895,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -905,7 +905,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -915,7 +915,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -925,7 +925,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -935,7 +935,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -945,7 +945,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -959,7 +959,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -969,7 +969,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -979,7 +979,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -989,7 +989,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -999,7 +999,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1009,7 +1009,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1019,7 +1019,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1029,7 +1029,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1039,7 +1039,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1049,7 +1049,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1059,7 +1059,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1069,7 +1069,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1079,7 +1079,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1089,7 +1089,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1099,7 +1099,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1109,7 +1109,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1119,7 +1119,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1129,7 +1129,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1139,7 +1139,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1149,7 +1149,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1163,7 +1163,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1173,7 +1173,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1183,7 +1183,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1193,7 +1193,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1207,7 +1207,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1217,7 +1217,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1227,7 +1227,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1237,7 +1237,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -1248,7 +1248,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -1259,7 +1259,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -1270,7 +1270,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -1281,7 +1281,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1291,7 +1291,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1301,7 +1301,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1311,7 +1311,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1321,7 +1321,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1331,7 +1331,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1341,7 +1341,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1351,7 +1351,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1361,7 +1361,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1371,7 +1371,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1385,7 +1385,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1395,7 +1395,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1405,7 +1405,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1415,7 +1415,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1425,7 +1425,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1435,7 +1435,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1453,7 +1453,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -1464,7 +1464,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -1475,7 +1475,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -1486,7 +1486,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -1497,7 +1497,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1508,7 +1508,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1519,7 +1519,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -1530,7 +1530,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -1541,7 +1541,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1551,7 +1551,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1561,7 +1561,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1571,7 +1571,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1581,7 +1581,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1591,7 +1591,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1601,7 +1601,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1611,7 +1611,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1621,7 +1621,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1631,7 +1631,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1641,7 +1641,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1651,7 +1651,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1661,7 +1661,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1671,7 +1671,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1681,7 +1681,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1695,7 +1695,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1706,7 +1706,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1717,7 +1717,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1728,7 +1728,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1739,7 +1739,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1750,7 +1750,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1761,7 +1761,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1776,7 +1776,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1786,7 +1786,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1796,7 +1796,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1806,7 +1806,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1816,7 +1816,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -1827,7 +1827,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -1838,7 +1838,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -1849,7 +1849,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -1860,7 +1860,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1870,7 +1870,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1880,7 +1880,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1890,7 +1890,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1900,7 +1900,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1910,7 +1910,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1920,7 +1920,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1934,7 +1934,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1944,7 +1944,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1954,7 +1954,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1964,7 +1964,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -1974,7 +1974,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1985,7 +1985,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -1996,7 +1996,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2007,7 +2007,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2018,7 +2018,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2029,7 +2029,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2040,7 +2040,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2050,7 +2050,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2060,7 +2060,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2070,7 +2070,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2080,7 +2080,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2090,7 +2090,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2100,7 +2100,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2111,7 +2111,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2126,7 +2126,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2137,7 +2137,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2148,7 +2148,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2159,7 +2159,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2170,7 +2170,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2181,7 +2181,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2192,7 +2192,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2203,7 +2203,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2218,7 +2218,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2228,7 +2228,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2238,7 +2238,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2248,7 +2248,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2258,7 +2258,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2268,7 +2268,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2278,7 +2278,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2288,7 +2288,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2307,7 +2307,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -2318,7 +2318,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -2329,7 +2329,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -2340,7 +2340,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -2351,7 +2351,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2361,7 +2361,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2371,7 +2371,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2381,7 +2381,7 @@ units = {
 				equipment = {
 					destroyer_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2395,7 +2395,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2406,7 +2406,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2417,7 +2417,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2428,7 +2428,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2439,7 +2439,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2450,7 +2450,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2460,7 +2460,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2471,7 +2471,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2482,7 +2482,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2493,7 +2493,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2512,7 +2512,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2522,7 +2522,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2532,7 +2532,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2542,7 +2542,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2552,7 +2552,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2562,7 +2562,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2572,7 +2572,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2582,7 +2582,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2592,7 +2592,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2606,7 +2606,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2617,7 +2617,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2628,7 +2628,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2639,7 +2639,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2650,7 +2650,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2660,7 +2660,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 					}
 				}
 			}
@@ -2670,7 +2670,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2681,7 +2681,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2693,7 +2693,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = battleship_2
-			creator = "ITA"
+			creator = "OKA"
 		}
 		requested_factories = 2
 		progress = 0.80
@@ -2703,7 +2703,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = battleship_2
-			creator = "ITA"
+			creator = "OKA"
 		}
 		requested_factories = 2
 		progress = 0.80
@@ -2713,7 +2713,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = battleship_3
-			creator = "ITA"
+			creator = "OKA"
 		}
 		requested_factories = 2
 		progress = 0.60
@@ -2723,7 +2723,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = battleship_3
-			creator = "ITA"
+			creator = "OKA"
 		}
 		requested_factories = 2
 		progress = 0.60
@@ -2733,7 +2733,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = submarine_2
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Marcello Class"
 		}
 		requested_factories = 1
@@ -2744,7 +2744,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = submarine_2
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Marcello Class"
 		}
 		requested_factories = 1

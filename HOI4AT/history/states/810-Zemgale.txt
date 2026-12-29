@@ -2,8 +2,8 @@ state = {
 	id = 810
 	name = "STATE_810"
 	history = {
-		owner = EST
-		add_core_of = EST
+		owner = REX
+		add_core_of = REX
 		victory_points = { 310 3 }
 		victory_points = { 222 1 }
 		buildings = {
@@ -15,7 +15,7 @@ state = {
 				bunker = 2
 			}
 		}
-		add_core_of = LAT
+		add_core_of = CVL
 	}
 	provinces = { 222 310 319 341 3298 6459 7482 9275 11222 }
 	manpower = 600250

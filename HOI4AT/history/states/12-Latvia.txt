@@ -7,15 +7,15 @@ state = {
 	}
 	state_category = rural
 	history = {
-		owner = EST
-		add_core_of = EST
+		owner = REX
+		add_core_of = REX
 		victory_points = { 10493 1 }
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
 			air_base = 3
 		}
-		add_core_of = LAT
+		add_core_of = CVL
 	}
 	provinces = { 3388 9317 9501 10493 11302 }
 	local_supplies = 0.0

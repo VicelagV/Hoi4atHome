@@ -1,7 +1,7 @@
 air_wings = {
 	763 = {
 		small_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 40
 			version_name = "He 51"
 		}
@@ -9,41 +9,41 @@ air_wings = {
 	}
 	64 = {
 		small_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 			version_name = "He 51"
 		}
 		name = "Jagdgeschwader 132"
 		medium_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 			version_name = "Do 23"
 		}
 		medium_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 40
 			version_name = "Ju 86"
 		}
 		name = "Kampfgeschwader 153"
 		transport_plane_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 	}
 	66 = {
 		medium_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 			version_name = "Do 23"
 		}
 		name = "Kampfgeschwader 253"
 		medium_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 			version_name = "Do 23"
 		}
 		small_plane_cas_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 			version_name = "Hs 123"
 		}
@@ -51,24 +51,24 @@ air_wings = {
 	}
 	57 = {
 		small_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 			version_name = "He 51"
 		}
 		name = "Jagdgeschwader 134"
 		small_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 			version_name = "He 51"
 		}
 		medium_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 			version_name = "Do 23"
 		}
 		name = "Kampfgeschwader 152"
 		medium_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 			version_name = "Do 23"
 		}
@@ -76,13 +76,13 @@ air_wings = {
 	}
 	52 = {
 		small_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 40
 			version_name = "He 51"
 		}
 		name = "Jagdgeschwader 136"
 		medium_plane_airframe_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 			version_name = "Do 23"
 		}
@@ -90,7 +90,7 @@ air_wings = {
 	}
 	64 = {
 		small_plane_naval_bomber_airframe_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 			version_name = "Do 22"
 		}
@@ -101,7 +101,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = small_plane_airframe_1
-			creator = GER
+			creator = PRA
 			version_name = "Bf 109 D"
 		}
 		requested_factories = 1
@@ -112,7 +112,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = small_plane_cas_airframe_1
-			creator = GER
+			creator = PRA
 			version_name = "Ju 87"
 		}
 		requested_factories = 1
@@ -123,7 +123,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = medium_plane_airframe_1
-			creator = GER
+			creator = PRA
 			version_name = "He 111"
 		}
 		requested_factories = 1

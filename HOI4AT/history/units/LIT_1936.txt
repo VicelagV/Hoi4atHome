@@ -110,7 +110,7 @@ units = {
 		division_template = "Pestininku Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -125,7 +125,7 @@ units = {
 		division_template = "Pestininku Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -140,7 +140,7 @@ units = {
 		division_template = "Pestininku Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -152,7 +152,7 @@ units = {
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -164,7 +164,7 @@ units = {
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -176,7 +176,7 @@ units = {
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -188,7 +188,7 @@ units = {
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -200,7 +200,7 @@ units = {
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -215,7 +215,7 @@ units = {
 		division_template = "Artilerija Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LIT"
+				owner = "NEW"
 			}
 		}
 		start_experience_factor = 0.1
@@ -226,7 +226,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = "LIT"
+			creator = "NEW"
 		}
 		requested_factories = 1
 		progress = 0.28

@@ -50,7 +50,7 @@ units = {
 		division_template = "Kajnieku Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LAT"
+				owner = "CVL"
 			}
 		}
 		start_experience_factor = 0.1
@@ -65,7 +65,7 @@ units = {
 		division_template = "Kajnieku Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LAT"
+				owner = "CVL"
 			}
 		}
 		start_experience_factor = 0.1
@@ -80,7 +80,7 @@ units = {
 		division_template = "Kajnieku Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LAT"
+				owner = "CVL"
 			}
 		}
 		start_experience_factor = 0.1
@@ -95,7 +95,7 @@ units = {
 		division_template = "Kajnieku Divizija"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "LAT"
+				owner = "CVL"
 			}
 		}
 		start_experience_factor = 0.1
@@ -106,7 +106,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = "LAT"
+			creator = "CVL"
 		}
 		requested_factories = 1
 		progress = 0.30

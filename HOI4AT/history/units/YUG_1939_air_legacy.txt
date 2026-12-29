@@ -1,28 +1,28 @@
 air_wings = {
 	107 = {
 		fighter_equipment_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			amount = 48
 		}
 		tac_bomber_equipment_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			amount = 60
 		}
 	}
 	104 = {
 		heavy_fighter_equipment_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			creator = "ENG"
 			amount = 48
 		}
 		tac_bomber_equipment_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			amount = 40
 		}
 	}
 	107 = {
 		fighter_equipment_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			creator = "ENG"
 			amount = 40
 		}
@@ -32,7 +32,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = fighter_equipment_1
-			creator = "YUG"
+			creator = "ETA"
 		}
 		requested_factories = 1
 		progress = 0.30

@@ -12,7 +12,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -24,7 +24,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -36,7 +36,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -48,7 +48,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -60,7 +60,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -72,7 +72,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -84,7 +84,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -100,7 +100,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -112,7 +112,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -124,7 +124,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -136,7 +136,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -148,7 +148,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -160,7 +160,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -172,7 +172,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -184,7 +184,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -196,7 +196,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -208,7 +208,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -220,7 +220,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -232,7 +232,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -249,7 +249,7 @@ units = {
 				equipment = {
 					ship_hull_heavy_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Conte Di Cavour Class"
 					}
 				}
@@ -261,7 +261,7 @@ units = {
 				equipment = {
 					ship_hull_heavy_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Conte Di Cavour Class"
 					}
 				}
@@ -273,7 +273,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -285,7 +285,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -297,7 +297,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -309,7 +309,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -321,7 +321,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -333,7 +333,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -345,7 +345,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -357,7 +357,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -373,7 +373,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Duca degli Abruzzi Class"
 					}
 				}
@@ -385,7 +385,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Duca degli Abruzzi Class"
 					}
 				}
@@ -397,7 +397,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -409,7 +409,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -421,7 +421,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -433,7 +433,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -453,7 +453,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -465,7 +465,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Giussano Class"
 					}
 				}
@@ -477,7 +477,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -489,7 +489,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -501,7 +501,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -513,7 +513,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -529,7 +529,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bolzano Class"
 					}
 				}
@@ -541,7 +541,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Trento Class"
 					}
 				}
@@ -553,7 +553,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Trento Class"
 					}
 				}
@@ -564,7 +564,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -575,7 +575,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -586,7 +586,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -597,7 +597,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -613,7 +613,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Zara Class"
 					}
 				}
@@ -624,7 +624,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -635,7 +635,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -646,7 +646,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -657,7 +657,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -673,7 +673,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -685,7 +685,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -697,7 +697,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -709,7 +709,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Montecuccoli Class"
 					}
 				}
@@ -720,7 +720,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -731,7 +731,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -742,7 +742,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -753,7 +753,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -773,7 +773,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -785,7 +785,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -797,7 +797,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -809,7 +809,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -821,7 +821,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -833,7 +833,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -845,7 +845,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -857,7 +857,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -873,7 +873,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -885,7 +885,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -897,7 +897,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -909,7 +909,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -920,7 +920,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -931,7 +931,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -942,7 +942,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -953,7 +953,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Soldati Class"
 					}
 				}
@@ -969,7 +969,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -981,7 +981,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -993,7 +993,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1005,7 +1005,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1017,7 +1017,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1029,7 +1029,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1041,7 +1041,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1053,7 +1053,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1069,7 +1069,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1081,7 +1081,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1093,7 +1093,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1105,7 +1105,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1117,7 +1117,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1129,7 +1129,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1141,7 +1141,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1153,7 +1153,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1165,7 +1165,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1177,7 +1177,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1189,7 +1189,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1201,7 +1201,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1213,7 +1213,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1225,7 +1225,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1237,7 +1237,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1249,7 +1249,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1261,7 +1261,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1273,7 +1273,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1285,7 +1285,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1297,7 +1297,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1313,7 +1313,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1325,7 +1325,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1337,7 +1337,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1349,7 +1349,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1364,7 +1364,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_coastal_defense_ship = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "San Giorgio Class"
 					}
 				}
@@ -1376,7 +1376,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Taranto Class"
 					}
 				}
@@ -1388,7 +1388,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Taranto Class"
 					}
 				}
@@ -1400,7 +1400,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1412,7 +1412,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1424,7 +1424,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1436,7 +1436,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1448,7 +1448,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1460,7 +1460,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1472,7 +1472,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1484,7 +1484,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1496,7 +1496,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1508,7 +1508,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1520,7 +1520,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1532,7 +1532,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1544,7 +1544,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -1556,7 +1556,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -1572,7 +1572,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1584,7 +1584,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -1596,7 +1596,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1608,7 +1608,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1620,7 +1620,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1632,7 +1632,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -1651,7 +1651,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1662,7 +1662,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1673,7 +1673,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1684,7 +1684,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -1695,7 +1695,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1706,7 +1706,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1717,7 +1717,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -1728,7 +1728,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -1739,7 +1739,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1750,7 +1750,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1761,7 +1761,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1772,7 +1772,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1783,7 +1783,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1794,7 +1794,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1805,7 +1805,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1816,7 +1816,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1827,7 +1827,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1838,7 +1838,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -1849,7 +1849,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -1860,7 +1860,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -1871,7 +1871,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -1882,7 +1882,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -1893,7 +1893,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -1908,7 +1908,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1919,7 +1919,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1930,7 +1930,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1941,7 +1941,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1952,7 +1952,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1963,7 +1963,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1974,7 +1974,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -1989,7 +1989,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2000,7 +2000,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2011,7 +2011,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2022,7 +2022,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2033,7 +2033,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2044,7 +2044,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2055,7 +2055,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2066,7 +2066,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2077,7 +2077,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2088,7 +2088,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2099,7 +2099,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2110,7 +2110,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2121,7 +2121,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2132,7 +2132,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2143,7 +2143,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2158,7 +2158,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2169,7 +2169,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2180,7 +2180,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2191,7 +2191,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Mameli Class"
 					}
 				}
@@ -2202,7 +2202,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2213,7 +2213,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2224,7 +2224,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2235,7 +2235,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2246,7 +2246,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2257,7 +2257,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2268,7 +2268,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2279,7 +2279,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2290,7 +2290,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2301,7 +2301,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2312,7 +2312,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2323,7 +2323,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2334,7 +2334,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2345,7 +2345,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2360,7 +2360,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2371,7 +2371,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2382,7 +2382,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2393,7 +2393,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Bandiera Class"
 					}
 				}
@@ -2404,7 +2404,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2415,7 +2415,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2426,7 +2426,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2437,7 +2437,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2452,7 +2452,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2463,7 +2463,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2474,7 +2474,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2485,7 +2485,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2496,7 +2496,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2507,7 +2507,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2518,7 +2518,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2529,7 +2529,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2549,7 +2549,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2561,7 +2561,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2573,7 +2573,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2585,7 +2585,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2597,7 +2597,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -2609,7 +2609,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -2621,7 +2621,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -2633,7 +2633,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Maestrale Class"
 					}
 				}
@@ -2648,7 +2648,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2659,7 +2659,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2670,7 +2670,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2681,7 +2681,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2692,7 +2692,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2703,7 +2703,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2714,7 +2714,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2725,7 +2725,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2736,7 +2736,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2747,7 +2747,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2767,7 +2767,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2779,7 +2779,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2791,7 +2791,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2803,7 +2803,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2815,7 +2815,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -2827,7 +2827,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -2839,7 +2839,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Navigatori Class"
 					}
 				}
@@ -2851,7 +2851,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2863,7 +2863,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Curtatone Class"
 					}
 				}
@@ -2878,7 +2878,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2889,7 +2889,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2900,7 +2900,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2911,7 +2911,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Sirena Class"
 					}
 				}
@@ -2922,7 +2922,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2942,7 +2942,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Calvi Class"
 					}
 				}
@@ -2953,7 +2953,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2964,7 +2964,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = ITA
+						owner = OKA
 						version_name = "Marcello Class"
 					}
 				}
@@ -2976,7 +2976,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_heavy_1
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Caio Duilio Class"
 		}
 		name = "RN Caio Duilio"
@@ -2988,7 +2988,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_heavy_1
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Caio Duilio Class"
 		}
 		name = "RN Andrea Doria"
@@ -3000,7 +3000,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_heavy_2
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Littorio Class"
 		}
 		name = "RN Littorio"
@@ -3012,7 +3012,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_heavy_2
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Littorio Class"
 		}
 		name = "RN Vittorio Veneto"
@@ -3024,7 +3024,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_submarine_2
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Marcello Class"
 		}
 		name = "RSmg Comandante Cappellini"
@@ -3036,7 +3036,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_submarine_2
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Marcello Class"
 		}
 		name = "RSmg Comandante Faà di Bruno"

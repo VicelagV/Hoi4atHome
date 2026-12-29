@@ -11,7 +11,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Deutschland"
 					}
 				}
@@ -23,7 +23,7 @@ units = {
 				equipment = {
 					heavy_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Deutschland"
 					}
 				}
@@ -34,7 +34,7 @@ units = {
 				equipment = {
 					light_cruiser_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -44,7 +44,7 @@ units = {
 				equipment = {
 					light_cruiser_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -54,7 +54,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Königsberg"
 					}
 				}
@@ -65,7 +65,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Königsberg"
 					}
 				}
@@ -76,7 +76,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Königsberg"
 					}
 				}
@@ -87,7 +87,7 @@ units = {
 				equipment = {
 					light_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -97,7 +97,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -107,7 +107,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -117,7 +117,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -127,7 +127,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -141,7 +141,7 @@ units = {
 				equipment = {
 					battleship_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -151,7 +151,7 @@ units = {
 				equipment = {
 					battleship_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -161,7 +161,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -171,7 +171,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -181,7 +181,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -191,7 +191,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -201,7 +201,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -211,7 +211,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -221,7 +221,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -231,7 +231,7 @@ units = {
 				equipment = {
 					destroyer_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -249,7 +249,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -259,7 +259,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -269,7 +269,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -279,7 +279,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -289,7 +289,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -299,7 +299,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -309,7 +309,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -319,7 +319,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -333,7 +333,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -343,7 +343,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -353,7 +353,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -363,7 +363,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -373,7 +373,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -383,7 +383,7 @@ units = {
 				equipment = {
 					submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 					}
 				}
 			}
@@ -394,7 +394,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = submarine_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.75
@@ -404,7 +404,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = submarine_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.65
@@ -414,7 +414,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = submarine_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.55
@@ -424,7 +424,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = submarine_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.45
@@ -434,7 +434,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = destroyer_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.75
@@ -444,7 +444,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = destroyer_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.65
@@ -454,7 +454,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = heavy_cruiser_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Deutschland"
 		}
 		requested_factories = 1
@@ -465,7 +465,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = battleship_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.25
@@ -475,7 +475,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = battleship_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.1

@@ -7,8 +7,8 @@ state = {
 	}
 	state_category = rural
 	history = {
-		owner = ITA
-		add_core_of = ITA
+		owner = OKA
+		add_core_of = OKA
 		victory_points = { 3870 5 }
 		buildings = {
 			infrastructure = 2

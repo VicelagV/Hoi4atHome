@@ -1112,7 +1112,7 @@ units = {
 		division_template = "Divisione Ascari Libica"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.7
@@ -1126,7 +1126,7 @@ units = {
 		division_template = "Divisione Ascari Libica"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.7
@@ -1140,7 +1140,7 @@ units = {
 		division_template = "Divisione Ascari Libica"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.7
@@ -1232,7 +1232,7 @@ units = {
 		division_template = "Divisione Ascari Libica"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.7
@@ -1243,7 +1243,7 @@ units = {
 		division_template = "Divisione Ascari Libica"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.7
@@ -1294,7 +1294,7 @@ units = {
 		division_template = "Divisione Ascari Eritrea"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.3
@@ -1308,7 +1308,7 @@ units = {
 		division_template = "Divisione Ascari Eritrea"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.3
@@ -1319,7 +1319,7 @@ units = {
 		division_template = "Divisione Coloniale"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.3
@@ -1350,7 +1350,7 @@ units = {
 		division_template = "Divisione Coloniale"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.3
@@ -1361,7 +1361,7 @@ units = {
 		division_template = "Divisione Coloniale"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.3
@@ -1372,7 +1372,7 @@ units = {
 		division_template = "Divisione Ascari Somala"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.3
@@ -1383,7 +1383,7 @@ units = {
 		division_template = "Divisione Ascari Somala"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 		start_equipment_factor = 0.3
@@ -1399,7 +1399,7 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 	}
@@ -1414,7 +1414,7 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 	}
@@ -1429,7 +1429,7 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 	}
@@ -1444,7 +1444,7 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 	}
@@ -1459,7 +1459,7 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 	}
@@ -1474,7 +1474,7 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 	}
@@ -1489,7 +1489,7 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			infantry_equipment_0 = {
-				owner = "ITA"
+				owner = "OKA"
 			}
 		}
 	}
@@ -1498,7 +1498,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = "ITA"
+			creator = "OKA"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -1508,7 +1508,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = "ITA"
+			creator = "OKA"
 		}
 		requested_factories = 4
 		progress = 0.3
@@ -1518,7 +1518,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = light_tank_chassis_2
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "M11/39"
 		}
 		requested_factories = 1
@@ -1529,7 +1529,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = motorized_equipment_1
-			creator = "ITA"
+			creator = "OKA"
 		}
 		requested_factories = 2
 		progress = 0.4

@@ -1,13 +1,13 @@
 air_wings = {
 	2 = {
 		fighter_equipment_0 = {
-			owner = "AUS"
-			creator = "ITA"
+			owner = "SAR"
+			creator = "OKA"
 			amount = 42
 		}
 		tac_bomber_equipment_0 = {
-			owner = "AUS"
-			creator = "ITA"
+			owner = "SAR"
+			creator = "OKA"
 			amount = 15
 		}
 	}

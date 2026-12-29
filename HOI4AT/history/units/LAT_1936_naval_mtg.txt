@@ -11,7 +11,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = LAT
+						owner = CVL
 						version_name = "Ronis Class"
 					}
 				}
@@ -22,7 +22,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = LAT
+						owner = CVL
 						version_name = "Ronis Class"
 					}
 				}

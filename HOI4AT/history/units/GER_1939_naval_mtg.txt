@@ -12,7 +12,7 @@ units = {
 				equipment = {
 					ship_hull_heavy_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Scharnhorst"
 					}
 				}
@@ -25,7 +25,7 @@ units = {
 				equipment = {
 					ship_hull_heavy_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Scharnhorst"
 					}
 				}
@@ -37,7 +37,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Admiral Hipper"
 					}
 				}
@@ -49,7 +49,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_panzerschiff = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Deutschland"
 					}
 				}
@@ -61,7 +61,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_panzerschiff = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Deutschland"
 					}
 				}
@@ -73,7 +73,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Leipzig"
 					}
 				}
@@ -85,7 +85,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Leipzig"
 					}
 				}
@@ -96,7 +96,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -107,7 +107,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -118,7 +118,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -129,7 +129,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1936"
 					}
 				}
@@ -140,7 +140,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1936"
 					}
 				}
@@ -151,7 +151,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1936"
 					}
 				}
@@ -162,7 +162,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1936"
 					}
 				}
@@ -173,7 +173,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1936"
 					}
 				}
@@ -189,7 +189,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_panzerschiff = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Deutschland"
 					}
 				}
@@ -201,7 +201,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Königsberg"
 					}
 				}
@@ -213,7 +213,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Königsberg"
 					}
 				}
@@ -225,7 +225,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Königsberg"
 					}
 				}
@@ -236,7 +236,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Emden"
 					}
 				}
@@ -247,7 +247,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -258,7 +258,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -269,7 +269,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -280,7 +280,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -291,7 +291,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -302,7 +302,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -317,7 +317,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934"
 					}
 				}
@@ -328,7 +328,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -339,7 +339,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -350,7 +350,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -361,7 +361,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -372,7 +372,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -383,7 +383,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -394,7 +394,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -405,7 +405,7 @@ units = {
 				equipment = {
 					ship_hull_light_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type 24"
 					}
 				}
@@ -420,7 +420,7 @@ units = {
 				equipment = {
 					ship_hull_pre_dreadnought = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Deutschland"
 					}
 				}
@@ -431,7 +431,7 @@ units = {
 				equipment = {
 					ship_hull_pre_dreadnought = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Deutschland"
 					}
 				}
@@ -442,7 +442,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934"
 					}
 				}
@@ -453,7 +453,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934"
 					}
 				}
@@ -464,7 +464,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -475,7 +475,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -486,7 +486,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -497,7 +497,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934"
 					}
 				}
@@ -508,7 +508,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -519,7 +519,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -530,7 +530,7 @@ units = {
 				equipment = {
 					ship_hull_light_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Zerstörer 1934A"
 					}
 				}
@@ -545,7 +545,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Bremse"
 					}
 				}
@@ -556,7 +556,7 @@ units = {
 				equipment = {
 					ship_hull_cruiser_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Bremse"
 					}
 				}
@@ -575,7 +575,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -586,7 +586,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -597,7 +597,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -608,7 +608,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -619,7 +619,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -630,7 +630,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -641,7 +641,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -656,7 +656,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -667,7 +667,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -678,7 +678,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -689,7 +689,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -700,7 +700,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -711,7 +711,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -722,7 +722,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -733,7 +733,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -744,7 +744,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -755,7 +755,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -766,7 +766,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -777,7 +777,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -792,7 +792,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -803,7 +803,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -814,7 +814,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -825,7 +825,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -836,7 +836,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -847,7 +847,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -858,7 +858,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -873,7 +873,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -884,7 +884,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -895,7 +895,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -906,7 +906,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -917,7 +917,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -928,7 +928,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -943,7 +943,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -954,7 +954,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -965,7 +965,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -976,7 +976,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -987,7 +987,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -998,7 +998,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1009,7 +1009,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1020,7 +1020,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1035,7 +1035,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1046,7 +1046,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1066,7 +1066,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1077,7 +1077,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1088,7 +1088,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1099,7 +1099,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1110,7 +1110,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1121,7 +1121,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_2 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type VII"
 					}
 				}
@@ -1136,7 +1136,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1147,7 +1147,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1158,7 +1158,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1169,7 +1169,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1180,7 +1180,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1191,7 +1191,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1202,7 +1202,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1213,7 +1213,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1224,7 +1224,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1235,7 +1235,7 @@ units = {
 				equipment = {
 					ship_hull_submarine_1 = {
 						amount = 1
-						owner = GER
+						owner = PRA
 						version_name = "Type II"
 					}
 				}
@@ -1247,7 +1247,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_cruiser_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Admiral Hipper"
 		}
 		name = "Blücher"
@@ -1259,7 +1259,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_cruiser_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Admiral Hipper"
 		}
 		name = "Prinz Eugen"
@@ -1271,7 +1271,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_heavy_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Bismarck"
 		}
 		name = "Bismarck"
@@ -1283,7 +1283,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_heavy_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Bismarck"
 		}
 		name = "Tirpitz"
@@ -1295,7 +1295,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_submarine_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type VII"
 		}
 		requested_factories = 1
@@ -1306,7 +1306,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_submarine_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type VII"
 		}
 		requested_factories = 1
@@ -1317,7 +1317,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_submarine_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type VII"
 		}
 		requested_factories = 1
@@ -1328,7 +1328,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_light_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Zerstörer 1936"
 		}
 		requested_factories = 1
@@ -1339,7 +1339,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_light_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type 24"
 		}
 		requested_factories = 1
@@ -1350,7 +1350,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_light_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type 24"
 		}
 		requested_factories = 1
@@ -1361,7 +1361,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_light_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type 24"
 		}
 		requested_factories = 1
@@ -1372,7 +1372,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_light_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type 24"
 		}
 		requested_factories = 1
@@ -1383,7 +1383,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_light_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type 24"
 		}
 		requested_factories = 1
@@ -1394,7 +1394,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_light_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type 24"
 		}
 		requested_factories = 1
@@ -1405,7 +1405,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_submarine_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type VII"
 		}
 		requested_factories = 1
@@ -1416,7 +1416,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_submarine_2
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Type VII"
 		}
 		name = "UA"
@@ -1428,7 +1428,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = ship_hull_carrier_1
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Graf Zeppelin"
 		}
 		name = "Graf Zeppelin"

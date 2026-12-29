@@ -8,9 +8,9 @@ state = {
 	}
 	state_category = metropolis
 	history = {
-		owner = EST
-		add_core_of = EST
-		add_core_of = GER
+		owner = REX
+		add_core_of = REX
+		add_core_of = PRA
 		add_core_of = SAX
 		buildings = {
 			infrastructure = 4

@@ -6,8 +6,8 @@ state = {
 		oil = 3.000
 	}
 	history = {
-		owner = CZE
-		add_core_of = CZE
+		owner = ATE
+		add_core_of = ATE
 		victory_points = { 9427 20 }
 		victory_points = { 442 3 }
 		victory_points = { 9494 1 }

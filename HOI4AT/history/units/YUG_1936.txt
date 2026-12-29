@@ -148,7 +148,7 @@ units = {
 		start_equipment_factor = 1
 		force_equipment_variants = {
 			gw_tank_equipment = {
-				owner = "YUG"
+				owner = "ETA"
 				creator = "FRA"
 			}
 		}
@@ -348,7 +348,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = YUG
+			creator = ETA
 		}
 		requested_factories = 1
 		progress = 0.37
@@ -358,7 +358,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = YUG
+			creator = ETA
 		}
 		requested_factories = 1
 		progress = 0.76

@@ -3,8 +3,8 @@ state = {
 	name = "STATE_190"
 	state_category = rural
 	history = {
-		owner = LIT
-		add_core_of = LIT
+		owner = NEW
+		add_core_of = NEW
 		victory_points = { 9262 3 }
 		victory_points = { 3296 1 }
 		buildings = {
@@ -14,7 +14,7 @@ state = {
 			}
 			dockyard = 1
 		}
-		add_core_of = LAT
+		add_core_of = CVL
 	}
 	provinces = { 3194 3296 3319 6322 9262 11246 }
 	local_supplies = 5.0

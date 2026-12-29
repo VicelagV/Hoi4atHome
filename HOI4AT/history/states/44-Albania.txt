@@ -7,8 +7,8 @@ state = {
 		oil = 4.000
 	}
 	history = {
-		owner = ITA
-		add_core_of = ITA
+		owner = OKA
+		add_core_of = OKA
 		victory_points = { 9914 5 }
 		victory_points = { 11767 2 }
 		victory_points = { 13255 2 }
@@ -25,8 +25,8 @@ state = {
 				naval_base = 2
 			}
 		}
-		add_core_of = ALB
-		add_claim_by = ITA
+		add_core_of = VOI
+		add_claim_by = OKA
 	}
 	provinces = { 3448 3884 6900 9875 9914 11767 13255 }
 	manpower = 493867

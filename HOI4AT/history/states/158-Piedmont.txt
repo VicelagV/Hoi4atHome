@@ -11,8 +11,8 @@ state = {
 		coal = 1
 	}
 	history = {
-		owner = AUS
-		add_core_of = AUS
+		owner = SAR
+		add_core_of = SAR
 		victory_points = { 6788 10 }
 		victory_points = { 6780 5 }
 		buildings = {
@@ -25,7 +25,7 @@ state = {
 				naval_base = 8
 			}
 		}
-		add_core_of = ITA
+		add_core_of = OKA
 		add_core_of = SPM
 	}
 	provinces = { 611 770 771 776 3772 3782 6635 6780 6788 9738 9741 11570 11721 11723 11726 11730 11891 }

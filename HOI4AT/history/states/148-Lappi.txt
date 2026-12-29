@@ -8,8 +8,8 @@ state = {
 		chromium = 2
 	}
 	history = {
-		owner = SWE
-		add_core_of = SWE
+		owner = LOO
+		add_core_of = LOO
 		add_core_of = FIN
 		add_core_of = SMI
 		victory_points = { 11164 2 }

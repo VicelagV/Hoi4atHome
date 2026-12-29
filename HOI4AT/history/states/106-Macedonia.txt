@@ -6,17 +6,17 @@ state = {
 		aluminium = 10.000
 	}
 	history = {
-		owner = ITA
-		add_core_of = ITA
+		owner = OKA
+		add_core_of = OKA
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 			air_base = 2
 		}
 		victory_points = { 3882 5 }
-		add_core_of = YUG
+		add_core_of = ETA
 		add_core_of = MAC
-		add_claim_by = BUL
+		add_claim_by = AUZ
 	}
 	provinces = { 907 974 3833 3865 3882 6886 }
 	manpower = 1030650

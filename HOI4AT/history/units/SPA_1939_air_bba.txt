@@ -3,13 +3,13 @@ air_wings = {
 		small_plane_airframe_0 = {
 			owner = "SPR"
 			amount = 80
-			creator = "GER"
+			creator = "PRA"
 			version_name = "He 51"
 		}
 		small_plane_cas_airframe_0 = {
 			owner = "SPR"
 			amount = 24
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Do 17"
 		}
 	}
@@ -17,25 +17,25 @@ air_wings = {
 		medium_plane_airframe_1 = {
 			owner = "SPR"
 			amount = 60
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "SM.79"
 		}
 		small_plane_airframe_0 = {
 			owner = "SPR"
 			amount = 24
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "CR.32"
 		}
 		medium_plane_airframe_1 = {
 			owner = "SPR"
 			amount = 30
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "SM.81"
 		}
 		small_plane_cas_airframe_1 = {
 			owner = "SPR"
 			amount = 24
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "Ba.65"
 		}
 	}
@@ -51,13 +51,13 @@ air_wings = {
 		small_plane_airframe_1 = {
 			owner = "SPR"
 			amount = 30
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Bf 109 D"
 		}
 		medium_plane_airframe_1 = {
 			owner = "SPR"
 			amount = 40
-			creator = "GER"
+			creator = "PRA"
 			version_name = "He 111"
 		}
 	}
@@ -65,7 +65,7 @@ air_wings = {
 		small_plane_airframe_1 = {
 			owner = "SPR"
 			amount = 36
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "G.50"
 		}
 	}

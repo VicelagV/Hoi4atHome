@@ -2,15 +2,15 @@ state = {
 	id = 803
 	name = "STATE_803"
 	history = {
-		owner = BUL
-		add_core_of = BUL
+		owner = AUZ
+		add_core_of = AUZ
 		victory_points = { 11857 1 }
 		buildings = {
 			infrastructure = 2
 		}
-		add_core_of = YUG
+		add_core_of = ETA
 		add_core_of = SER
-		add_claim_by = BUL
+		add_claim_by = AUZ
 	}
 	provinces = { 11832 11857 11868 }
 	manpower = 210000

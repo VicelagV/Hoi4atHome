@@ -10,8 +10,8 @@ state = {
 	}
 	state_category = city
 	history = {
-		owner = ITA
-		add_core_of = ITA
+		owner = OKA
+		add_core_of = OKA
 		victory_points = { 4109 20 }
 		victory_points = { 3973 3 }
 		victory_points = { 7127 3 }

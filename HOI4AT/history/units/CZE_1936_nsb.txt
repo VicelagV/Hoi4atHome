@@ -163,7 +163,7 @@ units = {
 		start_equipment_factor = 1
 		force_equipment_variants = {
 			light_tank_chassis_0 = {
-				owner = "CZE"
+				owner = "ATE"
 				version_name = "Tancik vz. 33"
 			}
 		}
@@ -219,7 +219,7 @@ units = {
 		start_equipment_factor = 0.5
 		force_equipment_variants = {
 			light_tank_chassis_0 = {
-				owner = "CZE"
+				owner = "ATE"
 				version_name = "Tancik vz. 33"
 			}
 		}
@@ -255,7 +255,7 @@ units = {
 		start_equipment_factor = 0.1
 		force_equipment_variants = {
 			light_tank_chassis_0 = {
-				owner = "CZE"
+				owner = "ATE"
 				version_name = "Tancik vz. 33"
 			}
 		}
@@ -271,7 +271,7 @@ units = {
 		start_equipment_factor = 0.1
 		force_equipment_variants = {
 			light_tank_chassis_0 = {
-				owner = "CZE"
+				owner = "ATE"
 				version_name = "Tancik vz. 33"
 			}
 		}
@@ -422,7 +422,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = CZE
+			creator = ATE
 		}
 		requested_factories = 2
 		progress = 0.18
@@ -432,7 +432,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = CZE
+			creator = ATE
 		}
 		requested_factories = 1
 		progress = 0.48
@@ -441,7 +441,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = light_tank_chassis_2
-			creator = CZE
+			creator = ATE
 			version_name = "LT vz. 35"
 		}
 		requested_factories = 2
@@ -452,7 +452,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = artillery_equipment_1
-			creator = CZE
+			creator = ATE
 		}
 		requested_factories = 1
 		progress = 0.3

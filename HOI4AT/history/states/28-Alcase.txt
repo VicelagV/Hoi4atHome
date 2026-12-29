@@ -8,8 +8,8 @@ state = {
 		coal = 5
 	}
 	history = {
-		owner = EST
-		add_core_of = EST
+		owner = REX
+		add_core_of = REX
 		add_dynamic_modifier = {
 			modifier = FRA_maginot_line_dynamic_modifier
 		}

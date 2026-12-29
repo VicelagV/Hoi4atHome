@@ -20,7 +20,7 @@ air_wings = {
 		}
 		medium_plane_airframe_0 = {
 			owner = "SAF"
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Ju 86"
 			amount = 12
 		}

@@ -9,9 +9,9 @@ state = {
 		coal = 1
 	}
 	history = {
-		owner = CZE
-		add_core_of = CZE
-		add_core_of = AUS
+		owner = ATE
+		add_core_of = ATE
+		add_core_of = SAR
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2

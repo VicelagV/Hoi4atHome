@@ -163,7 +163,7 @@ units = {
 		start_equipment_factor = 1
 		force_equipment_variants = {
 			light_tank_equipment_1 = {
-				owner = "CZE"
+				owner = "ATE"
 			}
 		}
 	}
@@ -218,7 +218,7 @@ units = {
 		start_equipment_factor = 0.5
 		force_equipment_variants = {
 			light_tank_equipment_1 = {
-				owner = "CZE"
+				owner = "ATE"
 			}
 		}
 	}
@@ -253,7 +253,7 @@ units = {
 		start_equipment_factor = 0.1
 		force_equipment_variants = {
 			light_tank_equipment_1 = {
-				owner = "CZE"
+				owner = "ATE"
 			}
 		}
 	}
@@ -268,7 +268,7 @@ units = {
 		start_equipment_factor = 0.1
 		force_equipment_variants = {
 			light_tank_equipment_1 = {
-				owner = "CZE"
+				owner = "ATE"
 			}
 		}
 	}
@@ -418,7 +418,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = CZE
+			creator = ATE
 		}
 		requested_factories = 2
 		progress = 0.18
@@ -428,7 +428,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = CZE
+			creator = ATE
 		}
 		requested_factories = 1
 		progress = 0.48
@@ -437,7 +437,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = light_tank_equipment_2
-			creator = CZE
+			creator = ATE
 		}
 		requested_factories = 2
 		progress = 0.48
@@ -447,7 +447,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = artillery_equipment_1
-			creator = CZE
+			creator = ATE
 		}
 		requested_factories = 1
 		progress = 0.3

@@ -2,71 +2,71 @@ air_wings = {
 	117 = {
 		fighter_equipment_0 = {
 			amount = 80
-			owner = "ITA"
+			owner = "OKA"
 		}
 		tac_bomber_equipment_0 = {
 			amount = 64
-			owner = "ITA"
+			owner = "OKA"
 		}
 		tac_bomber_equipment_0 = {
 			amount = 64
-			owner = "ITA"
+			owner = "OKA"
 		}
 	}
 	117 = {
 		tac_bomber_equipment_0 = {
 			amount = 64
-			owner = "ITA"
+			owner = "OKA"
 		}
 		fighter_equipment_0 = {
 			amount = 80
-			owner = "ITA"
+			owner = "OKA"
 		}
 	}
 	115 = {
 		fighter_equipment_0 = {
 			amount = 80
-			owner = "ITA"
+			owner = "OKA"
 		}
 		tac_bomber_equipment_0 = {
 			amount = 32
-			owner = "ITA"
+			owner = "OKA"
 		}
 	}
 	849 = {
 		nav_bomber_equipment_1 = {
 			amount = 48
-			owner = "ITA"
+			owner = "OKA"
 		}
 	}
 	114 = {
 		nav_bomber_equipment_1 = {
 			amount = 24
-			owner = "ITA"
+			owner = "OKA"
 		}
 	}
 	448 = {
 		fighter_equipment_0 = {
 			amount = 20
-			owner = "ITA"
+			owner = "OKA"
 		}
 		tac_bomber_equipment_0 = {
 			amount = 32
-			owner = "ITA"
+			owner = "OKA"
 		}
 	}
 	550 = {
 		fighter_equipment_0 = {
 			amount = 40
-			owner = "ITA"
+			owner = "OKA"
 		}
 		tac_bomber_equipment_0 = {
 			amount = 32
-			owner = "ITA"
+			owner = "OKA"
 		}
 		CAS_equipment_1 = {
 			amount = 48
-			owner = "ITA"
+			owner = "OKA"
 		}
 	}
 }
@@ -78,7 +78,7 @@ instant_effect = {
 		add_equipment_production = {
 			equipment = {
 				type = CAS_equipment_1
-				creator = "ITA"
+				creator = "OKA"
 			}
 			requested_factories = 1
 			progress = 0.2

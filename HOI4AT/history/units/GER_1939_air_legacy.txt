@@ -1,218 +1,218 @@
 air_wings = {
 	64 = {
 		transport_plane_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 66
 		}
 		transport_plane_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 66
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Bf 109 E"
 			amount = 60
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Bf 109 E"
 			amount = 60
 		}
 		heavy_fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 30
 		}
 	}
 	62 = {
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 77
 		}
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 77
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 54
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 54
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Bf 109 E"
 			amount = 72
 		}
 		heavy_fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 30
 		}
 	}
 	763 = {
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Do 17"
 			amount = 77
 		}
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Do 17"
 			amount = 77
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 36
 		}
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		heavy_fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 30
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Bf 109 E"
 			amount = 72
 		}
 	}
 	66 = {
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 96
 		}
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Do 17"
 			amount = 84
 		}
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Do 17"
 			amount = 76
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		heavy_fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 30
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Bf 109 E"
 			amount = 66
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Bf 109 E"
 			amount = 66
 		}
 	}
 	51 = {
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 84
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			version_name = "Bf 109 E"
 			amount = 76
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 76
 		}
 	}
 	59 = {
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 96
 		}
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 96
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 77
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 77
 		}
 	}
 	52 = {
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 	}
 	55 = {
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 30
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 	}
 	64 = {
 		fighter_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 24
 		}
 	}
 	56 = {
 		nav_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 54
 		}
 		nav_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 54
 		}
 	}
 	62 = {
 		nav_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 54
 		}
 	}
@@ -221,7 +221,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = fighter_equipment_1
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 4
 		progress = 0.15
@@ -231,7 +231,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = CAS_equipment_2
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 4
 		progress = 0.2
@@ -241,7 +241,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = tac_bomber_equipment_1
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 2
 		progress = 0.1

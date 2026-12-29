@@ -1,34 +1,34 @@
 air_wings = {
 	107 = {
 		small_plane_airframe_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			amount = 48
 			version_name = "Ikarus IK-2"
 		}
 		small_plane_cas_airframe_0 = {
-			owner = "YUG"
+			owner = "ETA"
 			amount = 60
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Do 17"
 		}
 	}
 	104 = {
 		medium_plane_fighter_airframe_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			creator = "ENG"
 			amount = 48
 			version_name = "Bristol Blenheim IF"
 		}
 		medium_plane_airframe_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			amount = 40
-			creator = "ITA"
+			creator = "OKA"
 			version_name = "SM.79"
 		}
 	}
 	107 = {
 		small_plane_airframe_1 = {
-			owner = "YUG"
+			owner = "ETA"
 			creator = "ENG"
 			amount = 40
 			version_name = "Hawker Hurricane"
@@ -39,7 +39,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = small_plane_airframe_1
-			creator = "YUG"
+			creator = "ETA"
 			version_name = "Ikarus IK-3"
 		}
 		requested_factories = 1

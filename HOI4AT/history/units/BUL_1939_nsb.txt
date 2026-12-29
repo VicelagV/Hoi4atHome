@@ -130,8 +130,8 @@ units = {
 		start_equipment_factor = 0.7
 		force_equipment_variants = {
 			light_tank_chassis_1 = {
-				owner = "BUL"
-				creator = "ITA"
+				owner = "AUZ"
+				creator = "OKA"
 				amount = 14
 				version_name = "L3/35"
 			}
@@ -242,7 +242,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = "BUL"
+			creator = "AUZ"
 		}
 		requested_factories = 1
 		progress = 0.48
@@ -251,7 +251,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = "BUL"
+			creator = "AUZ"
 		}
 		requested_factories = 1
 		progress = 0.69
@@ -260,7 +260,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = motorized_equipment_1
-			creator = "BUL"
+			creator = "AUZ"
 		}
 		requested_factories = 1
 		progress = 0.4

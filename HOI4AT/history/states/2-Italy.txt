@@ -4,8 +4,8 @@ state = {
 	manpower = 2781971
 	state_category = city
 	history = {
-		owner = AUS
-		add_core_of = AUS
+		owner = SAR
+		add_core_of = SAR
 		victory_points = { 9904 40 }
 		victory_points = { 11846 2 }
 		victory_points = { 13413 1 }
@@ -32,7 +32,7 @@ state = {
 				}
 			}
 		}
-		add_core_of = ITA
+		add_core_of = OKA
 		add_core_of = PAP
 	}
 	provinces = { 923 6862 9794 9904 11751 11846 11882 13413 }

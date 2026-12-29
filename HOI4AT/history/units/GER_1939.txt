@@ -387,7 +387,7 @@ units = {
 		start_experience_factor = 0.1
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 	}
@@ -401,7 +401,7 @@ units = {
 		start_experience_factor = 0.1
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 	}
@@ -415,7 +415,7 @@ units = {
 		start_experience_factor = 0.1
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 	}
@@ -429,7 +429,7 @@ units = {
 		start_experience_factor = 0.1
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 	}
@@ -443,7 +443,7 @@ units = {
 		start_experience_factor = 0.1
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 	}
@@ -507,7 +507,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -586,7 +586,7 @@ units = {
 		start_experience_factor = 0.1
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 	}
@@ -617,7 +617,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -631,7 +631,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -642,7 +642,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -654,7 +654,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -666,7 +666,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -690,7 +690,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -704,7 +704,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -739,7 +739,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -754,7 +754,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -769,7 +769,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -784,7 +784,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -799,7 +799,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -814,7 +814,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -829,7 +829,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -844,7 +844,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -859,7 +859,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -874,7 +874,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -889,7 +889,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -904,7 +904,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -928,7 +928,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -942,7 +942,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -965,7 +965,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -982,7 +982,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -994,7 +994,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1048,7 +1048,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1060,7 +1060,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1102,7 +1102,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1116,7 +1116,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1127,7 +1127,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1139,7 +1139,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1151,7 +1151,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1220,7 +1220,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1235,7 +1235,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1250,7 +1250,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1292,7 +1292,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1306,7 +1306,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1326,7 +1326,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1338,7 +1338,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1500,7 +1500,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1548,7 +1548,7 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1559,7 +1559,7 @@ units = {
 		division_template = "Sicherungs-Division"
 		force_equipment_variants = {
 			infantry_equipment_1 = {
-				owner = "GER"
+				owner = "PRA"
 			}
 		}
 		start_experience_factor = 0.1
@@ -1660,7 +1660,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_2
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 15
 		progress = 0.1
@@ -1670,7 +1670,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 3
 		progress = 0.3
@@ -1680,7 +1680,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = artillery_equipment_1
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 2
 		progress = 0.3
@@ -1690,7 +1690,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = light_tank_equipment_2
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 5
 		progress = 0.4
@@ -1700,7 +1700,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = motorized_equipment_1
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 5
 		progress = 0.4

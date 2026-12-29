@@ -1,7 +1,7 @@
 air_wings = {
 	58 = {
 		small_plane_airframe_0 = {
-			owner = "LAT"
+			owner = "CVL"
 			amount = 12
 			creator = "ENG"
 			version_name = "Hawker Fury"

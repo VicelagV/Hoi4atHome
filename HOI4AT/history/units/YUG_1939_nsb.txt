@@ -158,7 +158,7 @@ units = {
 		start_equipment_factor = 1
 		force_equipment_variants = {
 			light_tank_chassis_0 = {
-				owner = "YUG"
+				owner = "ETA"
 				creator = "FRA"
 				version_name = "FT mod. 31"
 			}
@@ -399,7 +399,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = YUG
+			creator = ETA
 		}
 		requested_factories = 1
 		progress = 0.60
@@ -409,7 +409,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = YUG
+			creator = ETA
 		}
 		requested_factories = 1
 		progress = 0.80

@@ -11,7 +11,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = LAT
+						owner = CVL
 					}
 				}
 			}
@@ -21,7 +21,7 @@ units = {
 				equipment = {
 					submarine_1 = {
 						amount = 1
-						owner = LAT
+						owner = CVL
 					}
 				}
 			}

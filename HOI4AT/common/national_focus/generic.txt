@@ -15,10 +15,16 @@ search_filter_prios = {
 
 }
 
-# The vanilla fallback ID and selection weight preserve country-specific overrides.
+# Use the scenario tree for all tags except the two dedicated HOI4AT trees.
 focus_tree = {
 	id = generic_focus
-	country = { factor = 1 }
+	country = {
+		factor = 100000
+		modifier = {
+			factor = 0
+			OR = { tag = OKA tag = UNC }
+		}
+	}
 	default = yes
 	reset_on_civilwar = no
 	initial_show_position = { focus = hoi4at_generic_survey }

@@ -15,7 +15,7 @@ air_wings = {
 		}
 		tac_bomber_equipment_0 = {
 			owner = "SAF"
-			creator = "GER"
+			creator = "PRA"
 			version_name = "Ju 86"
 			amount = 12
 		}

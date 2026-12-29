@@ -1,42 +1,42 @@
 air_wings = {
 	9 = {
 		small_plane_airframe_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 36
 			version_name = "Avia B.534"
 		}
 		medium_plane_airframe_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 72
 			creator = "FRA"
 			version_name = "M.B. 200"
 		}
 		small_plane_cas_airframe_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 24
 			version_name = "Aero A.101"
 		}
 	}
 	9 = {
 		small_plane_airframe_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 36
 			version_name = "Avia B.534"
 		}
 	}
 	75 = {
 		small_plane_airframe_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 72
 			version_name = "Avia B.534"
 		}
 		small_plane_airframe_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 12
 			version_name = "Avia B.34.1"
 		}
 		small_plane_cas_airframe_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 24
 			version_name = "Aero A.101"
 		}
@@ -46,7 +46,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = small_plane_airframe_0
-			creator = CZE
+			creator = ATE
 			version_name = "Avia B.534"
 		}
 		requested_factories = 1

@@ -234,7 +234,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = "BUL"
+			creator = "AUZ"
 		}
 		requested_factories = 1
 		progress = 0.48
@@ -243,7 +243,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = "BUL"
+			creator = "AUZ"
 		}
 		requested_factories = 1
 		progress = 0.69
@@ -252,7 +252,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = light_tank_equipment_1
-			creator = "BUL"
+			creator = "AUZ"
 		}
 		requested_factories = 1
 		progress = 0.4
@@ -261,7 +261,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = motorized_equipment_1
-			creator = "BUL"
+			creator = "AUZ"
 		}
 		requested_factories = 1
 		progress = 0.4

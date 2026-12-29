@@ -9,8 +9,8 @@ state = {
 		coal = 14
 	}
 	history = {
-		owner = LAT
-		add_core_of = LAT
+		owner = CVL
+		add_core_of = CVL
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1

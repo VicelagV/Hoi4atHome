@@ -1,84 +1,84 @@
 air_wings = {
 	763 = {
 		fighter_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 40
 		}
 		name = "Jagdgeschwader 232"
 	}
 	64 = {
 		fighter_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 		name = "Jagdgeschwader 132"
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 40
 			version_name = "Ju 86"
 		}
 		name = "Kampfgeschwader 153"
 		transport_plane_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 	}
 	66 = {
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 		}
 		name = "Kampfgeschwader 253"
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 		}
 		CAS_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 		name = "Sturzkampfgeschwader 162"
 	}
 	57 = {
 		fighter_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 		}
 		name = "Jagdgeschwader 134"
 		fighter_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 60
 		}
 		tac_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 		name = "Kampfgeschwader 152"
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 		name = "Kampfgeschwader 155"
 	}
 	52 = {
 		fighter_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 40
 		}
 		name = "Jagdgeschwader 136"
 		tac_bomber_equipment_0 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 80
 		}
 		name = "Kampfgeschwader 154"
 	}
 	64 = {
 		nav_bomber_equipment_1 = {
-			owner = "GER"
+			owner = "PRA"
 			amount = 72
 		}
 		name = "Küstenfliegergruppe 106"
@@ -88,7 +88,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = fighter_equipment_1
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.15
@@ -98,7 +98,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = CAS_equipment_1
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.2
@@ -108,7 +108,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = tac_bomber_equipment_1
-			creator = "GER"
+			creator = "PRA"
 		}
 		requested_factories = 1
 		progress = 0.1

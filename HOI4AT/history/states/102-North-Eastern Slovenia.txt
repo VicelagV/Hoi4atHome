@@ -4,13 +4,13 @@ state = {
 	manpower = 811050
 	state_category = large_town
 	history = {
-		owner = CZE
-		add_core_of = CZE
+		owner = ATE
+		add_core_of = ATE
 		buildings = {
 			infrastructure = 3
 		}
 		victory_points = { 665 1 }
-		add_core_of = YUG
+		add_core_of = ETA
 		add_core_of = SLV
 	}
 	provinces = { 596 665 3631 3654 6672 9596 }

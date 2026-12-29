@@ -1,35 +1,35 @@
 air_wings = {
 	9 = {
 		fighter_equipment_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 36
 		}
 		tac_bomber_equipment_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 72
 		}
 		CAS_equipment_1 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 24
 		}
 	}
 	9 = {
 		fighter_equipment_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 36
 		}
 	}
 	75 = {
 		fighter_equipment_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 72
 		}
 		fighter_equipment_0 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 12
 		}
 		CAS_equipment_1 = {
-			owner = "CZE"
+			owner = "ATE"
 			amount = 24
 		}
 	}
@@ -38,7 +38,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = fighter_equipment_0
-			creator = "CZE"
+			creator = "ATE"
 		}
 		requested_factories = 1
 		progress = 0.25

@@ -263,7 +263,7 @@ units = {
 		start_experience_factor = 0.3
 		force_equipment_variants = {
 			light_tank_chassis_1 = {
-				owner = "GER"
+				owner = "PRA"
 				version_name = "Panzer I Ausf. A"
 			}
 		}
@@ -281,7 +281,7 @@ units = {
 		start_experience_factor = 0.3
 		force_equipment_variants = {
 			light_tank_chassis_1 = {
-				owner = "GER"
+				owner = "PRA"
 				version_name = "Panzer I Ausf. A"
 			}
 		}
@@ -299,7 +299,7 @@ units = {
 		start_experience_factor = 0.3
 		force_equipment_variants = {
 			light_tank_chassis_1 = {
-				owner = "GER"
+				owner = "PRA"
 				version_name = "Panzer I Ausf. A"
 			}
 		}
@@ -510,7 +510,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = infantry_equipment_1
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -520,7 +520,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 2
 		progress = 0.3
@@ -530,7 +530,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = artillery_equipment_1
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 1
 		progress = 0.3
@@ -540,7 +540,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = light_tank_chassis_2
-			creator = GER
+			creator = PRA
 			version_name = "Panzer II"
 		}
 		requested_factories = 2
@@ -551,7 +551,7 @@ instant_effect = {
 	add_equipment_production = {
 		equipment = {
 			type = motorized_equipment_1
-			creator = GER
+			creator = PRA
 		}
 		requested_factories = 2
 		progress = 0.4

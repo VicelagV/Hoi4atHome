@@ -1,0 +1,172 @@
+# Scenario setup for EUR. Country-specific content belongs in mod scripts.
+
+capital = 6
+
+oob = "HOI4AT_empty_start"
+
+set_research_slots = 3
+
+set_convoys = 80
+
+set_stability = 0.75
+
+set_war_support = 0.3
+
+set_technology = {
+	infantry_weapons = 1
+	basic_train = 1
+	infantry_weapons1 = 1
+	tech_support = 1
+	tech_recon = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	tech_mountaineers = 1
+}
+
+if = {
+	limit = {
+		has_dlc = "Gotterdammerung"
+		has_dlc = "La Resistance"
+		has_dlc = "No Compromise, No Surrender"
+	}
+	set_technology = {
+		armored_car1 = 1
+		rangers_tech = 1
+		BEL_chasseurs_ardennais_ncns = 1
+	}
+	else_if = {
+		limit = {
+			has_dlc = "Gotterdammerung"
+			has_dlc = "No Compromise, No Surrender"
+		}
+		set_technology = {
+			rangers_tech = 1
+			BEL_chasseurs_ardennais_ncns = 1
+		}
+	}
+	else_if = {
+		limit = {
+			has_dlc = "Gotterdammerung"
+			has_dlc = "La Resistance"
+		}
+		set_technology = {
+			armored_car1 = 1
+			BEL_chasseurs_ardennais = 1
+		}
+	}
+	else_if = {
+		limit = {
+			has_dlc = "Gotterdammerung"
+			NOT = {
+				has_dlc = "La Resistance"
+			}
+		}
+		set_technology = {
+			BEL_chasseurs_ardennais = 1
+		}
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		bicycle_infantry = 1
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "By Blood Alone"
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+		}
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+	else = {
+		set_technology = {
+			gwtank = 1
+			basic_light_tank = 1
+			basic_light_td = 1
+		}
+	}
+}
+
+if = {
+	limit = {
+		not = {
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_technology = {
+		early_destroyer = 1
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		early_ship_hull_light = 1
+		basic_battery = 1
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "By Blood Alone"
+	}
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		early_bombs = 1
+		aircraft_construction = 1
+		iw_small_airframe = 1
+		iw_medium_airframe = 1
+		iw_large_airframe = 1
+		bba_early_transport_plane = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			cv_early_fighter = 1
+			cv_naval_bomber1 = 1
+			naval_bomber1 = 1
+			early_bomber = 1
+			CAS1 = 1
+			early_transport_plane = 1
+		}
+	}
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 83
+	fascism = 11
+	communism = 6
+	neutrality = 0
+}

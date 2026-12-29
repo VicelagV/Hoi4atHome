@@ -7,8 +7,8 @@ state = {
 		chromium = 7
 	}
 	history = {
-		owner = ITA
-		add_core_of = ITA
+		owner = OKA
+		add_core_of = OKA
 		buildings = {
 			infrastructure = 1
 			dockyard = 1
