@@ -1759,3 +1759,4 @@ if = {
 
 # HOI4AT
 set_cosmetic_tag = ITA_HOI4AT
+load_focus_tree = hoi4at_okami_tree
