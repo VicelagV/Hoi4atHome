@@ -10,9 +10,9 @@ state = {
 
 	history = {
 
-		owner = PRA
-		add_core_of = PRA
-		add_core_of = BAY
+		owner = REX
+		add_core_of = REX
+		
 
 		victory_points = {
 			692 20 # Munich
