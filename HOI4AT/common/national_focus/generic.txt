@@ -1,0 +1,1269 @@
+search_filter_prios = {
+	FOCUS_FILTER_POLITICAL = 1010
+
+	FOCUS_FILTER_RESEARCH = 522
+
+	FOCUS_FILTER_INDUSTRY = 509
+
+	FOCUS_FILTER_BALANCE_OF_POWER = 200
+	FOCUS_FILTER_SOV_POLITICAL_PARANOIA = 111
+	FOCUS_FILTER_PROPAGANDA = 110
+	FOCUS_FILTER_MISSIOLINI = 110
+	FOCUS_FILTER_ARMY_XP = 103
+	FOCUS_FILTER_NAVY_XP = 102
+	FOCUS_FILTER_AIR_XP = 101
+
+}
+
+# The vanilla fallback ID and selection weight preserve country-specific overrides.
+focus_tree = {
+	id = generic_focus
+	country = { factor = 1 }
+	default = yes
+	reset_on_civilwar = no
+	initial_show_position = { focus = hoi4at_generic_survey }
+	continuous_focus_position = { x = 2112 y = 560 }
+
+
+
+	# Politics
+	focus = {
+		id = hoi4at_generic_agenda
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_labor
+		icon = GFX_goal_generic_production2
+		x = 0
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_agenda }
+		mutually_exclusive = { focus = hoi4at_generic_representation focus = hoi4at_generic_continuity focus = hoi4at_generic_centralization }
+		ai_will_do = {
+			factor = 0.1
+			modifier = { factor = 20 has_government = communism }
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_popularity = { ideology = communism popularity = 0.1 }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_representation
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 2
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_agenda }
+		mutually_exclusive = { focus = hoi4at_generic_labor focus = hoi4at_generic_continuity focus = hoi4at_generic_centralization }
+		ai_will_do = {
+			factor = 0.1
+			modifier = { factor = 20 has_government = democratic }
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_popularity = { ideology = democratic popularity = 0.1 }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_continuity
+		icon = GFX_goal_generic_neutrality_focus
+		x = 4
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_agenda }
+		mutually_exclusive = { focus = hoi4at_generic_labor focus = hoi4at_generic_representation focus = hoi4at_generic_centralization }
+		ai_will_do = {
+			factor = 0.1
+			modifier = { factor = 20 has_government = neutrality }
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_popularity = { ideology = neutrality popularity = 0.1 }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_centralization
+		icon = GFX_goal_generic_propaganda
+		x = 6
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_agenda }
+		mutually_exclusive = { focus = hoi4at_generic_labor focus = hoi4at_generic_representation focus = hoi4at_generic_continuity }
+		ai_will_do = {
+			factor = 0.1
+			modifier = { factor = 20 has_government = fascism }
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_popularity = { ideology = fascism popularity = 0.1 }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_labor_reform
+		icon = GFX_goal_generic_construction
+		x = 0
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_labor }
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.15 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 300 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_representation_reform
+		icon = GFX_goal_generic_scientific_exchange
+		x = 2
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_representation }
+		completion_reward = {
+			add_popularity = { ideology = democratic popularity = 0.15 }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_continuity_reform
+		icon = GFX_goal_generic_construction2
+		x = 4
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_continuity }
+		completion_reward = {
+			add_popularity = { ideology = neutrality popularity = 0.15 }
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_centralization_reform
+		icon = GFX_goal_generic_political_pressure
+		x = 6
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_centralization }
+		completion_reward = {
+			add_popularity = { ideology = fascism popularity = 0.15 }
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_labor_institutions
+		icon = GFX_goal_generic_production
+		x = 0
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_labor_reform }
+		completion_reward = {
+			add_stability = 0.03
+			add_equipment_to_stockpile = { type = support_equipment amount = 75 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_representation_institutions
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 2
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_representation_reform }
+		completion_reward = {
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_continuity_institutions
+		icon = GFX_goal_generic_neutrality_focus
+		x = 4
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_continuity_reform }
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.02
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_centralization_institutions
+		icon = GFX_goal_generic_propaganda
+		x = 6
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_centralization_reform }
+		completion_reward = {
+			add_war_support = 0.03
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_labor_platform
+		icon = GFX_goal_generic_construction2
+		x = 0
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_labor_institutions }
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.02
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_representation_platform
+		icon = GFX_goal_generic_political_pressure
+		x = 2
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_representation_institutions }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_continuity_platform
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_continuity_institutions }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_centralization_platform
+		icon = GFX_goal_generic_military_sphere
+		x = 6
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_centralization_institutions }
+		completion_reward = {
+			add_war_support = 0.03
+			add_command_power = 10
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_labor_government
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_labor_platform }
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.1 }
+			if = {
+				limit = { NOT = { has_government = communism } }
+				set_politics = { ruling_party = communism elections_allowed = no }
+			}
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_civilian_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_representation_government
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_representation_platform }
+		completion_reward = {
+			add_popularity = { ideology = democratic popularity = 0.1 }
+			if = {
+				limit = { NOT = { has_government = democratic } }
+				set_politics = { ruling_party = democratic elections_allowed = yes }
+			}
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_continuity_government
+		icon = GFX_goal_generic_defence
+		x = 4
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_continuity_platform }
+		completion_reward = {
+			add_popularity = { ideology = neutrality popularity = 0.1 }
+			if = {
+				limit = { NOT = { has_government = neutrality } }
+				set_politics = { ruling_party = neutrality elections_allowed = no }
+			}
+			add_political_power = 80
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_centralization_government
+		icon = GFX_goal_generic_military_sphere
+		x = 6
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_centralization_platform }
+		completion_reward = {
+			add_popularity = { ideology = fascism popularity = 0.1 }
+			if = {
+				limit = { NOT = { has_government = fascism } }
+				set_politics = { ruling_party = fascism elections_allowed = no }
+			}
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_government_program
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 6
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_labor_government focus = hoi4at_generic_representation_government focus = hoi4at_generic_continuity_government focus = hoi4at_generic_centralization_government }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.03
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_public_services
+		icon = GFX_goal_generic_construction
+		x = 2
+		y = 7
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_government_program }
+		mutually_exclusive = { focus = hoi4at_generic_civil_preparedness }
+		completion_reward = {
+			add_stability = 0.05
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_civilian_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_civil_preparedness
+		icon = GFX_goal_generic_defence
+		x = 4
+		y = 7
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_government_program }
+		mutually_exclusive = { focus = hoi4at_generic_public_services }
+		completion_reward = {
+			add_war_support = 0.05
+			add_command_power = 20
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_long_term_program
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 8
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_public_services focus = hoi4at_generic_civil_preparedness }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_domestic_priorities
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 1
+		y = 9
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_long_term_program }
+		mutually_exclusive = { focus = hoi4at_generic_readiness_priorities focus = hoi4at_generic_civil_governance }
+		completion_reward = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_civilian_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+			add_tech_bonus = { name = hoi4at_generic_domestic_priorities_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_readiness_priorities
+		icon = GFX_goal_generic_defence
+		x = 3
+		y = 9
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_long_term_program }
+		mutually_exclusive = { focus = hoi4at_generic_domestic_priorities focus = hoi4at_generic_civil_governance }
+		completion_reward = {
+			add_war_support = 0.04
+			add_command_power = 20
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 500 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_civil_governance
+		icon = GFX_goal_generic_political_pressure
+		x = 5
+		y = 9
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = hoi4at_generic_long_term_program }
+		mutually_exclusive = { focus = hoi4at_generic_domestic_priorities focus = hoi4at_generic_readiness_priorities }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 75
+		}
+	}
+
+	# Industry and research
+	focus = {
+		id = hoi4at_generic_survey
+		icon = GFX_goal_generic_production
+		x = 11
+		y = 0
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_survey_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_civilian_investment
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 9
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_survey }
+		completion_reward = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_civilian_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_transport
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 11
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_survey }
+		completion_reward = {
+			add_political_power = 20
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = { building = infrastructure size > 0 }
+				}
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_armaments
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_survey }
+		completion_reward = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_military_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_commerce
+		icon = GFX_goal_generic_trade
+		x = 9
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_civilian_investment }
+		completion_reward = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_civilian_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_education
+		icon = GFX_goal_generic_scientific_exchange
+		x = 11
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_transport }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_education_bonus bonus = 0.5 uses = 1 category = electronics }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_production_lines
+		icon = GFX_goal_generic_production2
+		x = 13
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_armaments }
+		completion_reward = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_military_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_standards
+		icon = GFX_goal_generic_construction2
+		x = 10
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_commerce }
+		prerequisite = { focus = hoi4at_generic_education }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_standards_bonus bonus = 0.5 uses = 2 category = industry }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_production_planning
+		icon = GFX_goal_generic_production
+		x = 12
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_production_lines }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_production_planning_bonus bonus = 0.5 uses = 1 category = industry }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 400 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_institutes
+		icon = GFX_goal_generic_scientific_exchange
+		x = 10
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = hoi4at_generic_standards }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_institutes_bonus bonus = 0.75 uses = 1 category = electronics }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_reserves
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 12
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_production_planning }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = ROOT }
+			add_political_power = 30
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_industrial_program
+		icon = GFX_goal_generic_production
+		x = 11
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_institutes }
+		prerequisite = { focus = hoi4at_generic_reserves }
+		completion_reward = {
+			add_political_power = 35
+			add_tech_bonus = { name = hoi4at_generic_industrial_program_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_regional_investment
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 10
+		y = 6
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_industrial_program }
+		completion_reward = {
+			add_political_power = 20
+			random_owned_controlled_state = {
+				limit = { impassable = no free_building_slots = { building = infrastructure size > 0 } }
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_modernize_workshops
+		icon = GFX_goal_generic_production2
+		x = 12
+		y = 6
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_industrial_program }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_modernize_workshops_bonus bonus = 0.5 uses = 1 category = industry }
+			add_equipment_to_stockpile = { type = support_equipment amount = 100 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_civilian_production
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 10
+		y = 7
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_regional_investment }
+		completion_reward = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_civilian_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_armaments_production
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 12
+		y = 7
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_modernize_workshops }
+		completion_reward = {
+			if = {
+				limit = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						impassable = no
+						free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+					}
+				}
+				custom_effect_tooltip = hoi4at_generic_military_factory_tt
+				hidden_effect = {
+					random_owned_controlled_state = {
+						limit = {
+							impassable = no
+							free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+					}
+				}
+			}
+			else = {
+				add_political_power = 35
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_technical_colleges
+		icon = GFX_goal_generic_scientific_exchange
+		x = 10
+		y = 8
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = hoi4at_generic_civilian_production }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_technical_colleges_bonus bonus = 0.75 uses = 1 category = electronics category = industry }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_standardize_procurement
+		icon = GFX_goal_generic_production
+		x = 12
+		y = 8
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = hoi4at_generic_armaments_production }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 350 producer = ROOT }
+			add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_applied_science
+		icon = GFX_goal_generic_scientific_exchange
+		x = 11
+		y = 9
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = hoi4at_generic_technical_colleges }
+		prerequisite = { focus = hoi4at_generic_standardize_procurement }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_applied_science_bonus bonus = 0.75 uses = 1 category = electronics category = industry }
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_research_network
+		icon = GFX_goal_generic_scientific_exchange
+		x = 11
+		y = 10
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = hoi4at_generic_applied_science }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	# Army
+	focus = {
+		id = hoi4at_generic_army_review
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 17
+		y = 0
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_weapons
+		icon = GFX_goal_generic_small_arms
+		x = 15
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_army_review }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 400 producer = ROOT }
+			add_tech_bonus = { name = hoi4at_generic_weapons_bonus bonus = 0.5 uses = 1 category = infantry_weapons }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_support_units
+		icon = GFX_goal_generic_army_artillery
+		x = 17
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_army_review }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = support_equipment amount = 100 producer = ROOT }
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_mobility
+		icon = GFX_goal_generic_army_motorized
+		x = 19
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_army_review }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_mobility_bonus bonus = 0.5 uses = 1 category = motorized_equipment }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_artillery
+		icon = GFX_goal_generic_army_artillery2
+		x = 15
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_weapons }
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = { name = hoi4at_generic_artillery_bonus bonus = 0.5 uses = 1 category = artillery }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_exercises
+		icon = GFX_goal_generic_army_doctrines
+		x = 17
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_support_units }
+		completion_reward = {
+			army_experience = 20
+			add_command_power = 15
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_armor
+		icon = GFX_goal_generic_army_tanks
+		x = 19
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_mobility }
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = { name = hoi4at_generic_armor_bonus bonus = 0.5 uses = 1 category = armor }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_land_doctrine
+		icon = GFX_goal_generic_army_doctrines
+		x = 17
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_exercises }
+		prerequisite = { focus = hoi4at_generic_artillery focus = hoi4at_generic_armor }
+		completion_reward = {
+			army_experience = 20
+			add_doctrine_cost_reduction = { name = hoi4at_generic_land_doctrine_bonus cost_reduction = 0.5 uses = 1 category = land_doctrine }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_reserve_training
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 16
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_land_doctrine }
+		completion_reward = {
+			army_experience = 10
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 300 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_logistics_staff
+		icon = GFX_goal_generic_army_motorized
+		x = 18
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_land_doctrine }
+		completion_reward = {
+			army_experience = 10
+			add_equipment_to_stockpile = { type = motorized_equipment amount = 150 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_combined_training
+		icon = GFX_goal_generic_army_doctrines
+		x = 17
+		y = 5
+		cost = 10
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = hoi4at_generic_reserve_training focus = hoi4at_generic_logistics_staff }
+		completion_reward = {
+			army_experience = 20
+			add_command_power = 15
+		}
+	}
+
+	# Air
+	focus = {
+		id = hoi4at_generic_aviation
+		icon = GFX_goal_generic_build_airforce
+		x = 22
+		y = 0
+		cost = 10
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		completion_reward = {
+			air_experience = 15
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_fighters
+		icon = GFX_goal_generic_air_fighter
+		x = 21
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = hoi4at_generic_aviation }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_fighters_bonus bonus = 0.5 uses = 1 category = light_fighter }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_bombers
+		icon = GFX_goal_generic_air_bomber
+		x = 23
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = hoi4at_generic_aviation }
+		completion_reward = {
+			add_tech_bonus = { name = hoi4at_generic_bombers_bonus bonus = 0.5 uses = 1 category = tactical_bomber category = cas_bomber }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_air_defense
+		icon = GFX_goal_generic_air_doctrine
+		x = 21
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = hoi4at_generic_fighters }
+		completion_reward = {
+			air_experience = 15
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = { building = air_base size > 0 }
+				}
+				add_building_construction = { type = air_base level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_air_support
+		icon = GFX_goal_generic_CAS
+		x = 23
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = hoi4at_generic_bombers }
+		completion_reward = {
+			air_experience = 15
+			add_tech_bonus = { name = hoi4at_generic_air_support_bonus bonus = 0.5 uses = 1 category = cas_bomber }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_air_doctrine
+		icon = GFX_goal_generic_air_doctrine
+		x = 22
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = hoi4at_generic_air_defense focus = hoi4at_generic_air_support }
+		completion_reward = {
+			air_experience = 15
+			add_doctrine_cost_reduction = { name = hoi4at_generic_air_doctrine_bonus cost_reduction = 0.5 uses = 1 category = air_doctrine }
+		}
+	}
+
+	# Navy
+	focus = {
+		id = hoi4at_generic_naval_program
+		icon = GFX_goal_generic_build_navy
+		x = 27
+		y = 0
+		cost = 10
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 0.1 NOT = { any_owned_state = { is_coastal = yes } } }
+		}
+		completion_reward = {
+			navy_experience = 15
+			add_equipment_to_stockpile = { type = convoy amount = 10 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_escorts
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 26
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = hoi4at_generic_naval_program }
+		completion_reward = {
+			navy_experience = 10
+			add_tech_bonus = { name = hoi4at_generic_escorts_bonus bonus = 0.5 uses = 1 category = dd_tech }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_submarines
+		icon = GFX_goal_generic_navy_submarine
+		x = 28
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = hoi4at_generic_naval_program }
+		completion_reward = {
+			navy_experience = 10
+			add_tech_bonus = { name = hoi4at_generic_submarines_bonus bonus = 0.5 uses = 1 category = ss_tech }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_shipyards
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 26
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = hoi4at_generic_escorts }
+		completion_reward = {
+			navy_experience = 15
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+					free_building_slots = { building = dockyard size > 0 include_locked = yes }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_maritime_logistics
+		icon = GFX_goal_generic_navy_cruiser
+		x = 28
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = hoi4at_generic_submarines }
+		completion_reward = {
+			navy_experience = 10
+			add_equipment_to_stockpile = { type = convoy amount = 20 producer = ROOT }
+		}
+	}
+
+	focus = {
+		id = hoi4at_generic_naval_doctrine
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 27
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = hoi4at_generic_shipyards focus = hoi4at_generic_maritime_logistics }
+		completion_reward = {
+			navy_experience = 15
+			add_doctrine_cost_reduction = { name = hoi4at_generic_naval_doctrine_bonus cost_reduction = 0.5 uses = 1 category = naval_doctrine }
+		}
+	}
+}

@@ -1,0 +1,20 @@
+hoi4at_army_training_category = {
+    hoi4at_conduct_army_training = {
+        icon = generic_army_support
+        cost = 0
+        fire_only_once = no
+        days_re_enable = 90
+
+        available = { command_power > 19.99 }
+        complete_effect = {
+            add_command_power = -20
+            army_experience = 30
+        }
+
+        ai_will_do = {
+            factor = 1
+            modifier = { factor = 0 command_power < 40 }
+            modifier = { factor = 0 has_army_experience > 400 }
+        }
+    }
+}

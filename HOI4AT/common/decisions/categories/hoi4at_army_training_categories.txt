@@ -1,0 +1,6 @@
+hoi4at_army_training_category = {
+    icon = military_operation
+    allowed = { always = yes }
+    visible = { always = yes }
+    priority = 35
+}
