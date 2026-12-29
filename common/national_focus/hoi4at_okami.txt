@@ -1,0 +1,390 @@
+focus_tree = {
+	id = hoi4at_okami_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 200
+			tag = ITA
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1300 }
+	focus = {
+		id = hoi4at_ita_crowned
+		icon = GFX_goal_generic_national_unity
+		x = 26
+		y = 0
+		cost = 10
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_army_state
+		icon = GFX_goal_generic_military_sphere
+		x = 10
+		y = 1
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_crowned }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_economy
+		icon = GFX_goal_generic_production2
+		x = 30
+		y = 1
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_crowned }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_world
+		icon = GFX_goal_generic_political_pressure
+		x = 44
+		y = 1
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_crowned }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_godzilla
+		icon = GFX_goal_generic_army_tanks
+		x = 6
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_state }
+		mutually_exclusive = { focus = hoi4at_ita_rubber focus = hoi4at_ita_vision focus = hoi4at_ita_penguinman }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_rubber
+		icon = GFX_goal_generic_production
+		x = 8
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_state }
+		mutually_exclusive = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_vision focus = hoi4at_ita_penguinman }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_ports
+		icon = GFX_goal_generic_defence
+		x = 10
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_state }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_vision
+		icon = GFX_goal_generic_propaganda
+		x = 12
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_state }
+		mutually_exclusive = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_rubber focus = hoi4at_ita_penguinman }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_penguinman
+		icon = GFX_goal_generic_small_arms
+		x = 14
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_state }
+		mutually_exclusive = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_rubber focus = hoi4at_ita_vision }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_mobile
+		icon = GFX_goal_generic_army_motorized
+		x = 7
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_rubber }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_tank_academy
+		icon = GFX_goal_generic_army_doctrines
+		x = 7
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_mobile }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_tank_manu
+		icon = GFX_goal_generic_army_tanks
+		x = 7
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_tank_academy }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_wheels
+		icon = GFX_goal_generic_army_motorized
+		x = 7
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_tank_manu }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_rubber_prod
+		icon = GFX_goal_generic_production
+		x = 10
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_ports }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_auto
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 10
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_rubber_prod }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_infantry
+		icon = GFX_goal_generic_army_doctrines
+		x = 13
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_vision focus = hoi4at_ita_penguinman }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_artillery
+		icon = GFX_goal_generic_army_artillery
+		x = 12
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_vision }
+		prerequisite = { focus = hoi4at_ita_infantry }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_army_v1
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 12
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_artillery }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_army_v2
+		icon = GFX_goal_generic_small_arms
+		x = 12
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_v1 }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_army_p1
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 14
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_penguinman }
+		prerequisite = { focus = hoi4at_ita_infantry }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_army_p2
+		icon = GFX_goal_generic_small_arms
+		x = 14
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_p1 }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_army_p3
+		icon = GFX_goal_generic_military_sphere
+		x = 14
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_army_p2 }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_port
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 27
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_economy }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_civil
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 30
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_economy }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_trade
+		icon = GFX_goal_generic_trade
+		x = 33
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_economy }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_alliance
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 33
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_trade }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_urban
+		icon = GFX_goal_generic_construction2
+		x = 29
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_civil }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_railroad
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 31
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_civil }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_university
+		icon = GFX_goal_generic_scientific_exchange
+		x = 30
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_civil }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_loans
+		icon = GFX_goal_generic_production2
+		x = 28
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_university }
+		mutually_exclusive = { focus = hoi4at_ita_accelerate }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_accelerate
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 32
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_university }
+		mutually_exclusive = { focus = hoi4at_ita_loans }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_mining
+		icon = GFX_goal_generic_construction
+		x = 27
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_loans }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_planning
+		icon = GFX_goal_generic_production
+		x = 29
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_loans }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_university2
+		icon = GFX_goal_generic_scientific_exchange
+		x = 27
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_mining }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_seize
+		icon = GFX_goal_generic_political_pressure
+		x = 29
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_planning }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_total_war
+		icon = GFX_goal_generic_army_artillery2
+		x = 28
+		y = 8
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_university2 }
+		prerequisite = { focus = hoi4at_ita_seize }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_targets
+		icon = GFX_goal_generic_construction2
+		x = 31
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_accelerate }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_armament
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 33
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_accelerate }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_workers
+		icon = GFX_goal_generic_production
+		x = 31
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_targets }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_budget
+		icon = GFX_goal_generic_military_sphere
+		x = 33
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_armament }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_ita_subsidies
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 32
+		y = 8
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_workers }
+		prerequisite = { focus = hoi4at_ita_budget }
+		completion_reward = { }
+	}
+}

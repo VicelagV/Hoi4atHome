@@ -6,4 +6,4 @@ tags={
 name="HOI4AT"
 picture="thumbnail.png"
 supported_version="1.20.*"
-path="mod/HOI4AT"
+path="C:/Users/sedzi/Documents/Paradox Interactive/Hearts of Iron IV/mod/HOI4AT"

@@ -1,0 +1,27 @@
+ideas = {
+	country = {
+		hoi4at_uninhabited = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			rule = {
+				can_not_declare_war = yes
+				can_create_factions = no
+				can_join_factions = no
+				can_join_opposite_factions = no
+				can_send_volunteers = no
+				can_guarantee_other_ideologies = no
+			}
+			modifier = {
+				political_power_factor = -0.9
+				conscription_factor = -0.9
+				justify_war_goal_time = 10
+				generate_wargoal_tension = 1
+				guarantee_tension = 1
+				join_faction_tension = 1
+				lend_lease_tension = 1
+				send_volunteers_tension = 1
+			}
+		}
+	}
+}
