@@ -1,6 +1,6 @@
 # Scenario setup for REX. Country-specific content belongs in mod scripts.
 
-capital = 812
+capital = 65
 
 oob = "HOI4AT_empty_start"
 
