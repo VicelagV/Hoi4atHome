@@ -1,0 +1,235 @@
+division_template = {
+	name = "Pestininku Divizija"
+	division_names_group = LIT_INF_01
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+		infantry = {
+			x = 1
+			y = 2
+		}
+		infantry = {
+			x = 2
+			y = 0
+		}
+		infantry = {
+			x = 2
+			y = 1
+		}
+		infantry = {
+			x = 2
+			y = 2
+		}
+	}
+}
+division_template = {
+	name = "Artilerija Divizija"
+	division_names_group = LIT_INF_01
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		artillery_brigade = {
+			x = 1
+			y = 0
+		}
+		artillery_brigade = {
+			x = 1
+			y = 1
+		}
+		artillery_brigade = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+	}
+}
+division_template = {
+	name = "Valstybės Sienos Apsaugos Skyrius"
+	division_names_group = LIT_INF_01
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		cavalry = {
+			x = 1
+			y = 0
+		}
+		cavalry = {
+			x = 1
+			y = 1
+		}
+	}
+	support = {  }
+	priority = 0
+}
+units = {
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 6296
+		division_template = "Pestininku Divizija"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 6296
+		division_template = "Pestininku Divizija"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 6296
+		division_template = "Pestininku Divizija"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "District Kaunas"
+		location = 327
+		division_template = "Valstybės Sienos Apsaugos Skyrius"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = {
+		name = "District Utenos"
+		location = 6281
+		division_template = "Valstybės Sienos Apsaugos Skyrius"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = {
+		name = "District Telsiu"
+		location = 9404
+		division_template = "Valstybės Sienos Apsaugos Skyrius"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = {
+		name = "District Taurage"
+		location = 11498
+		division_template = "Valstybės Sienos Apsaugos Skyrius"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = {
+		name = "District Klaipėda"
+		location = 6296
+		division_template = "Valstybės Sienos Apsaugos Skyrius"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 9483
+		division_template = "Artilerija Divizija"
+		force_equipment_variants = {
+			infantry_equipment_0 = {
+				owner = "LIT"
+			}
+		}
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+}
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "LIT"
+		}
+		requested_factories = 1
+		progress = 0.28
+		efficiency = 100
+	}
+}

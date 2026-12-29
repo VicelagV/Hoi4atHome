@@ -1,0 +1,21 @@
+focus_tree = {
+	id = hoi4at_unc_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = UNC
+		}
+	}
+	default = no
+	focus = {
+		id = hoi4at_unc_nothing
+		icon = GFX_goal_unknown
+		x = 0
+		y = 0
+		cost = 1000
+		available = { always = no }
+		ai_will_do = { factor = 0 }
+		completion_reward = { }
+	}
+}

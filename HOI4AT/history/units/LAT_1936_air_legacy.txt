@@ -1,0 +1,8 @@
+air_wings = {
+	58 = {
+		fighter_equipment_0 = {
+			owner = "LAT"
+			amount = 12
+		}
+	}
+}

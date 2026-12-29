@@ -1,0 +1,10 @@
+air_wings = {
+	58 = {
+		small_plane_airframe_0 = {
+			owner = "LAT"
+			amount = 30
+			creator = "ENG"
+			version_name = "Gloster Gladiator"
+		}
+	}
+}

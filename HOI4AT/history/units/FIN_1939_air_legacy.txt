@@ -1,0 +1,24 @@
+air_wings = {
+	927 = {
+		CAS_equipment_1 = {
+			owner = "FIN"
+			amount = 28
+		}
+		fighter_equipment_0 = {
+			owner = "FIN"
+			amount = 45
+		}
+	}
+}
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = fighter_equipment_0
+			creator = "FIN"
+		}
+		requested_factories = 1
+		progress = 0.89
+		efficiency = 100
+		industrial_manufacturer = mio:FIN_valtion_lentokonetehdas_organization
+	}
+}
