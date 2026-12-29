@@ -1,0 +1,83 @@
+hoi4at_okami_decisions = {
+	hoi4at_customs_union_decision = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_alliance_done }
+		cost = 50
+		fire_only_once = yes
+		available = { country_exists = SAR has_idea = hoi4at_saarple_deal_idea }
+		complete_effect = {
+			swap_ideas = { remove_idea = hoi4at_saarple_deal_idea add_idea = hoi4at_customs_union }
+			SAR = { swap_ideas = { remove_idea = hoi4at_saarple_deal_idea add_idea = hoi4at_customs_union } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_nationalize_heavy = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_planning_done }
+		cost = 75
+		fire_only_once = yes
+		complete_effect = { hoi4at_build_civ = yes add_to_variable = { hoi4at_ie_cg = -0.02 } force_update_dynamic_modifier = yes }
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_nationalize_arms = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_planning_done }
+		cost = 75
+		fire_only_once = yes
+		complete_effect = { hoi4at_build_mil = yes add_to_variable = { hoi4at_ie_cg = -0.02 } force_update_dynamic_modifier = yes }
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_construction_target_1 = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_targets_done }
+		cost = 25
+		fire_only_once = yes
+		days_remove = 50
+		remove_effect = { hoi4at_build_civ = yes }
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_construction_target_2 = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_targets_done }
+		cost = 25
+		fire_only_once = yes
+		days_remove = 50
+		remove_effect = { hoi4at_build_civ = yes }
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_construction_target_3 = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_targets_done }
+		cost = 25
+		fire_only_once = yes
+		days_remove = 50
+		remove_effect = { hoi4at_build_civ = yes }
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_seize_industry = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_seize_done }
+		cost = 50
+		available = {
+			any_controlled_state = { NOT = { is_owned_by = ROOT } NOT = { has_state_flag = hoi4at_seized } }
+		}
+		complete_effect = {
+			random_controlled_state = {
+				limit = { NOT = { is_owned_by = ROOT } NOT = { has_state_flag = hoi4at_seized } }
+				set_state_flag = hoi4at_seized
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_resistance = 15
+			}
+			add_to_variable = { hoi4at_ie_cg = -0.01 } force_update_dynamic_modifier = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

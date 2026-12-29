@@ -1,0 +1,1026 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 1936.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "PRA"
+		default = yes
+
+		filters = { new_content continent }
+		# filters can also contain 'label'
+		# in that case the countries below can have 'label = { label_1 }' or 'label = { label_1 label_2 }'
+		# all these labels will be gathered and displayed as filter buttons
+
+		# sort_unplayed_first = no            # defaults to yes: countries with unplayed content are listed first
+		# include_majors_in_minor_list = no   # defaults to yes: when a filter is active, majors also show in the mini list
+		# apply_filter_to_majors = yes        # defaults to no: when yes, the major row also respects the filter (only majors matching it are shown)
+		# apply_filter_to_other_country = yes # defaults to no: by default the "other" (---) entry is always shown; when yes it respects the filter too
+		# label_order = { label_1 label_2 }   # optional: forces the label filter button order; a warning is logged for
+		#                                     # any label used by a country that is missing from this list
+		# scrollable_country_list = yes       # defaults to no: scroll the minor list with its vertical scrollbar instead of the overflow dropdown
+
+		"FRA"={
+			history = "FRA_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			available = { NOT = { has_dlc = "La Resistance" } }
+			ideas = {
+				FRA_victors_of_wwi
+				FRA_disjointed_government
+				FRA_protected_by_the_maginot_line
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"FRA"={
+			history = "FRA_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = la_resistance
+			required_dlc = { "La Resistance" }
+			ideas = {
+				FRA_victors_of_wwi
+				FRA_disjointed_government
+				FRA_protected_by_the_maginot_line
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"USA"={
+			history = "USA_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				home_of_the_free
+				great_depression
+				undisturbed_isolation
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"ENG"={
+			history = "ENG_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = man_the_guns
+			required_dlc = { "Man the Guns" }
+			ideas = {
+				stiff_upper_lip
+				ENG_the_war_to_end_all_wars
+				george_v
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"ENG"={
+			history = "ENG_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			available = { NOT = { has_dlc = "Man the Guns" } }
+			ideas = {
+				stiff_upper_lip
+				ENG_the_war_to_end_all_wars
+				george_v
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		PRA = {
+			history = "PRA_HOI4AT_BOOKMARK_DESC"
+			ideology = fascism
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+
+
+		OKA = {
+			history = "OKA_HOI4AT_BOOKMARK_DESC"
+			ideology = fascism
+			version = base_game
+			focuses = { hoi4at_ita_crowned hoi4at_ita_army_state hoi4at_ita_economy }
+		}
+
+		JAP = {
+			history = "JAP_GATHERING_STORM_DESC"
+			available = {  NOT = { has_dlc = "No Compromise, No Surrender" } }
+			ideology = neutrality
+			version = base_game
+			override_leader_portrait = JAP_emperor_hirohito
+			ideas = {
+				JAP_1936_fake_state_shintoism_idea
+				JAP_1936_fake_industrial_idea
+				JAP_militarism
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		JAP = {
+			history = "JAP_GATHERING_STORM_DESC"
+			required_dlc = { "No Compromise, No Surrender" }
+			version = no_compromise_no_surrender
+			ideology = neutrality
+			override_leader_portrait = JAP_emperor_hirohito
+			ideas = {
+				JAP_1936_fake_state_shintoism_idea
+				JAP_1936_fake_industrial_idea
+				JAP_militarism
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"SOV"={
+			history = "SOV_GATHERING_STORM_DESC"
+			ideology = communism
+			version = no_step_back
+			required_dlc = { "No Step Back" }
+			ideas = {
+				trotskyite_plot_nsb
+				SOV_second_five_year_plan_fake_1936_ns
+				SOV_politicized_military
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }	
+		}
+		"SOV"={
+			history = "SOV_GATHERING_STORM_DESC"
+			ideology = communism
+			version = base_game
+			available = { NOT = { has_dlc = "No Step Back" } }
+			ideas = {
+				trotskyite_plot_nsb
+				SOV_second_five_year_plan_fake_1936_ns
+				SOV_politicized_military
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }	
+		}
+
+		"---"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+
+
+		# minors from DLC ####
+		"CAN"={
+			minor = yes
+			history = "CAN_GATHERING_STORM_DESC"
+			version = base_game
+			ideology = democratic
+			ideas = {
+				CAN_great_depression_1
+				CAN_conscription_crisis
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"AST"={
+			minor = yes
+			history = "AST_GATHERING_STORM_DESC"
+			available = {  NOT = { has_dlc = "Thunder at Our Gates" } }
+			version = base_game
+			assume_not_played_if_missing_data = yes
+			ideology = democratic
+			ideas = {
+				AST_great_depression_1
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"AST"={
+			minor = yes
+			history = "AST_GATHERING_STORM_DESC"
+			required_dlc = { "Thunder at Our Gates" }
+			version = thunder_at_our_gates
+			assume_not_played_if_missing_data = yes
+			ideology = democratic
+			ideas = {
+				AST_poor_population_growth
+				AST_great_depression_taog_spirit_fake
+				AST_citizen_army_spirit_fake
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"NZL"={
+			minor = yes
+			history = "NZL_GATHERING_STORM_DESC"
+			version = thunder_at_our_gates
+			assume_not_played_if_missing_data = yes
+			ideology = democratic
+			ideas = {
+				
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"SAF"={
+			minor = yes
+			history = "SAF_GATHERING_STORM_DESC"
+			version = base_game
+			ideology = democratic
+			ideas = {
+				SAF_ossewabrandwag
+				SAF_history_of_segregation
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		RAJ = {
+			minor = yes
+			history = "RAJ_GATHERING_STORM_DESC"
+			available = {  NOT = { has_dlc = "Graveyard of Empires" } }
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				RAJ_agrarian_society
+				RAJ_princely_states
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		RAJ = {
+			minor = yes
+			history = "RAJ_GATHERING_STORM_DESC"
+			required_dlc = { "Graveyard of Empires" }
+			ideology = neutrality
+			version = graveyard_of_empires
+			ideas = {
+				RAJ_marginalized_muslim_community
+				RAJ_princely_states
+				idea_RAJ_great_depression_1
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		ATE = {
+			history = "ATE_HOI4AT_BOOKMARK_DESC"
+			ideology = democratic
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+
+
+		HUN = {
+			minor = yes
+			history = "HUN_GATHERING_STORM_DESC"
+			ideology = neutrality
+			available = {  NOT = { has_dlc = "Gotterdammerung" } }
+			version = base_game
+			ideas = {
+				HUN_treaty_of_triannon
+				HUN_gombos_trade_treaty
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+
+		ROM={
+			minor = yes
+			history = "ROM_GATHERING_STORM_DESC"
+			ideology = neutrality
+			required_dlc = { "To The Bitter End" }
+			assume_not_played_if_missing_data = yes
+			version = to_the_bitter_end
+			ideas = {
+				ROM_king_carol_ii_ba
+				ROM_underdeveloped_arms_industry_fake
+				ROM_armed_forces_fake
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		"ROM"={
+			minor = yes
+			history = "ROM_GATHERING_STORM_DESC"
+			ideology = neutrality
+			available = { NOT = { has_dlc = "To The Bitter End" } }
+			version = base_game
+			ideas = {
+				ROM_king_carol_ii_hedonist
+				neutrality_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		
+		ETA = {
+			history = "ETA_HOI4AT_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		# Check bottom for CHI with NCNS
+		"CHI"={
+			minor = yes
+			history = "CHI_GATHERING_STORM_DESC"
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				CHI_army_corruption_1
+				CHI_hyper_inflation_1
+				CHI_nine_power_treaty
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		# Check bottom for PRC with NCNS
+		"PRC"={
+			minor = yes
+			history = "PRC_GATHERING_STORM_DESC"
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			ideology = communism
+			version = base_game
+			ideas = {
+				PRC_the_long_march_1
+				PRC_low_popular_support_3
+				PRC_power_struggles
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		# Check bottom for MAN with NCNS
+		"MAN"={
+			minor = yes
+			history = "MAN_GATHERING_STORM_DESC"
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			ideology = fascism
+			version = base_game
+			ideas = {
+				MAN_banditry
+				MAN_kwantung_veto
+				MAN_low_legitimacy_5
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		# Check bottom for GXC with NCNS
+		"GXC"={
+			minor = yes
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = fascism
+			version = base_game
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}		
+		# Check bottom for YUN with NCNS
+		"YUN"={
+			minor = yes
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = fascism
+			version = base_game
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}		
+		# Check bottom for SHX with NCNS
+		"SHX"={
+			minor = yes
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = fascism
+			version = base_game
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}		
+		# Check bottom for XSM with NCNS
+		"XSM"={
+			minor = yes
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = fascism
+			version = base_game
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}		
+		# Check bottom for SIK with NCNS
+		"SIK"={
+			minor = yes
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = fascism
+			version = base_game
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		
+		"MEX"={
+			minor = yes
+			history = "MEXICO_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				MEX_church_power_2
+				MEX_politicised_army
+				MEX_oil_concessions
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		"HOL"={
+			minor = yes
+			history = "NETHERLANDS_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				HOL_wilhelmina
+				HOL_shell_shocked_spectator_5
+				HOL_de_crisisjaren_5
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		"SPR"={
+			minor = yes
+			history = "SPAIN_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				SPR_military_disloyalty
+				SPA_carlism_1
+				SPR_political_violence
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		"POR"={
+			minor = yes
+			history = "PORTUGAL_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				POR_unstable_republic
+				POR_unreliable_army
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		AUZ = {
+			history = "AUZ_HOI4AT_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		"GRE"={
+			minor = yes
+			history = "GRE_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				GRE_debt_to_the_ifc
+				GRE_schachtplan
+				GRE_political_instability_dummy
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		"TUR"={
+			minor = yes
+			history = "TUR_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				TUR_sectarian_woes
+				TUR_disorganised_armed_forces
+				TUR_debt_council
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		
+		
+		NEW = {
+			history = "NEW_HOI4AT_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		
+		CVL = {
+			history = "CVL_HOI4AT_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		
+		REX = {
+			history = "REX_HOI4AT_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"POL"={
+			minor = yes
+			history = "POL_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				uncontrolled_exports
+				POL_april_constitution_1
+				POL_looming_peasants_strike
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"ETH"={
+			minor = yes
+			history = "ETH_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = by_blood_alone
+			required_dlc = { "By Blood Alone" }
+			ideas = {
+				ETH_conservative_high_command_idea
+				ETH_the_heroes_of_adwa_idea
+				ETH_on_our_own_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		AFA = {
+			minor = yes
+			history = "AFA_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = by_blood_alone
+			required_dlc = { "By Blood Alone" }
+			ideas = {
+				bba_AFA_skilled_desert_warriors
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		SWI = {
+			minor = yes
+			history = "SWI_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = by_blood_alone
+			ideas = {
+				SWI_swiss_neutrality
+				SWI_foreign_fascist_propaganda
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		FIN = {
+			minor = yes
+			history = FIN_GATHERING_STORM_DESC
+			ideology = neutrality
+			available = {  NOT = { has_dlc = "Arms Against Tyranny" } }
+			version = base_game
+			ideas = {
+				FIN_sisu_2
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		FIN = {
+			minor = yes
+			history = FIN_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Arms Against Tyranny" }
+			version = arms_against_tyranny
+			ideas = {
+				FIN_sisu_2
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		LOO = {
+			history = "LOO_HOI4AT_BOOKMARK_DESC"
+			ideology = democratic
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		NOR = {
+			minor = yes
+			history = NOR_GATHERING_STORM_DESC
+			ideology = democratic
+			version = base_game
+			ideas = {
+				NOR_complacent_cabinet_ns
+				NOR_the_hard_thirties_ns
+				NOR_anti_communist_sentiment_ns
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		DEN = {
+			minor = yes
+			history = DEN_GATHERING_STORM_DESC
+			ideology = democratic
+			version = base_game
+			ideas = {
+				DEN_fake_neglected_military_ns 
+				DEN_fake_economic_crisis_ns
+				DEN_fake_industrial_capability_ns
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		ICE = {
+			minor = yes
+			history = ICE_GATHERING_STORM_DESC
+			ideology = democratic
+			required_dlc = { "Arms Against Tyranny" }
+			version = arms_against_tyranny
+			ideas = {
+				ICE_christian_x
+				ICE_the_icelandic_economy_modifier_fake_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		BRA = {
+			minor = yes
+			history = BRA_GATHERING_STORM_DESC
+			ideology = democratic
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			ideas = {
+				#BRA_undiversified_economy_modifier
+				#SMB_MTG_naval_arms_race_legacy
+				#BRA_aftermath_of_the_coup
+				BRA_undiversified_economy_modifier_dummy_idea
+				BRA_weak_government_dummy_idea
+				BRA_aftermath_of_the_coup_dummy_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		CHL = {
+			minor = yes
+			history = CHL_GATHERING_STORM_DESC
+			ideology = democratic
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			ideas = {
+				idea_CHL_near_anarchic_society
+				idea_CHL_the_Hacienda_inquilinaje_system
+				idea_CHL_repubican_guard
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		ARG = {
+			minor = yes
+			history = ARG_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			ideas = {
+				ARG_infamous_decade_idea
+				ARG_roca_runciman_treaty_idea
+				ARG_towards_a_greater_argentina_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		PAR = {
+			minor = yes
+			history = PAR_GATHERING_STORM_DESC
+			ideology = democratic
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			ideas = {
+				BOL_toll_of_the_chaco_war
+				idea_PAR_the_aftershock_of_the_tripple_alliance
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		URG = {
+			minor = yes
+			history = URG_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			ideas = {
+				idea_URG_low_amounts_of_external_debts
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		SAR = {
+			history = "SAR_HOI4AT_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		HUN = {
+			minor = yes
+			history = "HUN_GATHERING_STORM_DESC"
+			ideology = neutrality
+			required_dlc = { "Gotterdammerung" }
+			version = gotterdammerung
+			ideas = {
+				HUN_treaty_of_triannon_wuw
+				HUN_gombos_trade_treaty
+				HUN_hungarian_national_defense_association
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		EUR = {
+			history = "EUR_HOI4AT_BOOKMARK_DESC"
+			ideology = democratic
+			version = base_game
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+
+		COG = {
+			minor = yes
+			history = COG_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Gotterdammerung" }
+			version = gotterdammerung
+			ideas = {
+				COG_the_invisible_roof
+				COG_vast_decentralized_state_idea
+				COG_force_publique_fake_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		PER = {
+			minor = yes
+			history = PER_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Graveyard of Empires" }
+			version = graveyard_of_empires
+			ideas = {
+				PER_anglo_iranian_oil_ns
+				PER_homeland_not_fall_idea
+				PER_imperial_expansionism_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		AFG = {
+			minor = yes
+			history = "AFG_GATHERING_STORM_DESC" #might need an edit because it is not very good at the moment.
+			ideology = neutrality
+			required_dlc = { "Graveyard of Empires" }
+			version = graveyard_of_empires
+			ideas = {
+				AFG_mohammad_zahir_shah_ns
+				AFG_turkish_military_mission
+				AFG_pashtunwali
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		IRQ = {
+			minor = yes
+			history = "IRQ_GATHERING_STORM_DESC"
+			ideology = neutrality
+			required_dlc = { "Graveyard of Empires" }
+			version = graveyard_of_empires
+			ideas = {
+				IRQ_golden_square
+				IRQ_anglo_iraqi_treaty
+				IRQ_agrarian_society
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		PHI = {
+			minor = yes
+			history = "PHI_GATHERING_STORM_DESC" 
+			ideology = neutrality
+			required_dlc = { "No Compromise, No Surrender" }
+			version = no_compromise_no_surrender
+			ideas = {
+				PHI_island_nation_ns_fake
+				PHI_the_great_depression_ns_fake
+				PHI_philippine_army_ns_fake
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		CHI = {
+			minor = yes
+			history = "CHI_GATHERING_STORM_DESC"
+			required_dlc = { "No Compromise, No Surrender" }
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				CHI_neglected_countryside_fake_ns
+				CHI_corruption_in_the_armed_forces_fake_ns
+				CHI_nine_power_treaty_sea_fake_ns
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		PRC = {
+			minor = yes
+			history = "PRC_GATHERING_STORM_DESC"
+			required_dlc = { "No Compromise, No Surrender" }
+			ideology = communism
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_central_committee_1936_fake
+				PRC_the_chinese_red_army_1936_fake
+				PRC_agrarian_society_1936_fake
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		MAN = {
+			minor = yes
+			history = "MAN_TSR_GATHERING_STORM_DESC"
+			required_dlc = { "No Compromise, No Surrender" }
+			ideology = fascism
+			version = no_compromise_no_surrender
+			ideas = {
+				MAN_banditry
+				MAN_the_kangde_emperor
+				MAN_low_legitimacy_5
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		GDC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		GXC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		SIC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		XIC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		SHX = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		HBC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		SND = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		XSM = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		GSM = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		NXM = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		KHM = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		SIK = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = communism
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		YUN = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		"SIA"={
+			minor = yes
+			history = "SIA_GATHERING_STORM_DESC"
+			ideology = neutrality
+			required_dlc  = { "Thunder at Our Gates" }
+			version = thunder_at_our_gates
+			assume_not_played_if_missing_data = yes
+			ideas = {
+				idea_SIA_military_neutral
+				idea_SIA_civilian_neutral
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		INS = {
+			minor = yes
+			history = "INS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			required_dlc  = { "Thunder at Our Gates" }
+			version = thunder_at_our_gates
+			assume_not_played_if_missing_data = yes
+			ideas = {
+				idea_INS_volksraad
+				idea_INS_great_depression_fake
+				idea_INS_mismanaged_admin_fake
+			}
+			focuses = { hoi4at_generic_agenda hoi4at_generic_survey hoi4at_generic_army_review }
+		}
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

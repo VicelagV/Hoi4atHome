@@ -1,0 +1,45 @@
+hoi4at_imperial_economy = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	production_factory_max_efficiency_factor = hoi4at_ie_cap
+	production_factory_efficiency_gain_factor = hoi4at_ie_gain
+	production_speed_arms_factory_factor = hoi4at_ie_mil
+	production_speed_industrial_complex_factor = hoi4at_ie_civ
+	production_speed_infrastructure_factor = hoi4at_ie_infra
+	production_speed_synthetic_refinery_factor = hoi4at_ie_synth
+	production_speed_buildings_factor = hoi4at_ie_build
+	industrial_capacity_dockyard = hoi4at_ie_dock
+	industrial_capacity_factory = hoi4at_ie_out
+	political_power_factor = hoi4at_ie_pp
+	stability_factor = hoi4at_ie_stab
+	research_speed_factor = hoi4at_ie_research
+	fuel_gain_factor = hoi4at_ie_fuel
+	local_resources_factor = hoi4at_ie_res
+	consumer_goods_factor = hoi4at_ie_cg
+}
+hoi4at_economy_of_war = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	production_factory_max_efficiency_factor = hoi4at_ie_cap
+	production_factory_efficiency_gain_factor = hoi4at_ie_gain
+	production_speed_arms_factory_factor = hoi4at_ie_mil
+	production_speed_industrial_complex_factor = hoi4at_ie_civ
+	production_speed_infrastructure_factor = hoi4at_ie_infra
+	production_speed_synthetic_refinery_factor = hoi4at_ie_synth
+	production_speed_buildings_factor = hoi4at_ie_build
+	industrial_capacity_dockyard = hoi4at_ie_dock
+	industrial_capacity_factory = hoi4at_ie_out
+	political_power_factor = hoi4at_ie_pp
+	stability_factor = hoi4at_ie_stab
+	research_speed_factor = hoi4at_ie_research
+	fuel_gain_factor = hoi4at_ie_fuel
+	local_resources_factor = hoi4at_ie_res
+	consumer_goods_factor = hoi4at_ie_cg
+}
+hoi4at_bank_loans = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	consumer_goods_factor = hoi4at_loan_cg
+	production_speed_industrial_complex_factor = hoi4at_loan_build
+	production_speed_infrastructure_factor = hoi4at_loan_build
+}

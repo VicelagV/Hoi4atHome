@@ -1155,7 +1155,7 @@ SNG = {
 	color = rgb { 204 0 0 }
 	color_ui = rgb { 128 0 0 }	
 }
-SAR = {
+SWK = {
 	color = rgb { 230 184 0 }
 	color_ui = rgb { 153 122 0 }	
 }
@@ -1275,4 +1275,54 @@ LAT = {
 UNC = {
 	color = rgb { 168 168 168 }
 	color_ui = rgb { 168 168 168 }
+}
+
+# HOI4AT country tags
+OKA = {
+	color = rgb { 133 56 44 }
+	color_ui = rgb { 133 56 44 }
+}
+REX = {
+	color = rgb { 125 11 11 }
+	color_ui = rgb { 125 11 11 }
+}
+PRA = {
+	color = rgb { 102 96 87 }
+	color_ui = rgb { 102 96 87 }
+}
+SAR = {
+	color = rgb { 60 133 65 }
+	color_ui = rgb { 60 133 65 }
+}
+EUR = {
+	color = rgb { 69 92 133 }
+	color_ui = rgb { 69 92 133 }
+}
+VOI = {
+	color = rgb { 149 45 102 }
+	color_ui = rgb { 149 45 102 }
+}
+AUZ = {
+	color = rgb { 136 184 181 }
+	color_ui = rgb { 136 184 181 }
+}
+LOO = {
+	color = rgb { 36 132 247 }
+	color_ui = rgb { 36 132 247 }
+}
+NEW = {
+	color = rgb { 219 219 119 }
+	color_ui = rgb { 219 219 119 }
+}
+ATE = {
+	color = rgb { 153 145 61 }
+	color_ui = rgb { 153 145 61 }
+}
+ETA = {
+	color = rgb { 72 73 126 }
+	color_ui = rgb { 72 73 126 }
+}
+CVL = {
+	color = rgb { 217 207 167 }
+	color_ui = rgb { 217 207 167 }
 }
