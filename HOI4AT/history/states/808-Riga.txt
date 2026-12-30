@@ -5,8 +5,8 @@ state = {
 		steel = 1.000
 	}
 	history = {
-		owner = REX
-		add_core_of = REX
+		owner = LAT
+		add_core_of = LAT
 		victory_points = { 9340 5 }
 		buildings = {
 			infrastructure = 3
