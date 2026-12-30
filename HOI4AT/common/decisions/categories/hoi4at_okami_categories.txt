@@ -1,0 +1,4 @@
+hoi4at_okami_decisions = {
+	icon = generic_economy
+	allowed = { original_tag = OKA }
+}
