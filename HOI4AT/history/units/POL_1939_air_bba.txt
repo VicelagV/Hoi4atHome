@@ -6,18 +6,6 @@ air_wings = {
 			version_name = "PZL P.11"
 		}
 	}
-	92 = {
-		medium_plane_airframe_1 = {
-			owner = "POL"
-			amount = 36
-			version_name = "PZL P.37"
-		}
-		small_plane_cas_airframe_1 = {
-			owner = "POL"
-			amount = 50
-			version_name = "PZL P.23"
-		}
-	}
 	10 = {
 		small_plane_airframe_0 = {
 			owner = "POL"

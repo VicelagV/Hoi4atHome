@@ -6,7 +6,8 @@ state = {
 		coal = 3
 	}
 	history = {
-		owner = OKA
+		owner = END
+		add_core_of = END
 		add_core_of = OKA
 		victory_points = { 3816 3 }
 		victory_points = { 9840 1 }

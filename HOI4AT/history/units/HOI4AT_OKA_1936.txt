@@ -1,0 +1,241 @@
+division_template = {
+	name = "Legion"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1st Legion"
+		location = 9833
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2nd Legion"
+		location = 9833
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3rd Legion"
+		location = 9833
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4th Legion"
+		location = 9833
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5th Legion"
+		location = 4109
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6th Legion"
+		location = 4109
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "7th Legion"
+		location = 4109
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "8th Legion"
+		location = 4112
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "9th Legion"
+		location = 4112
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "10th Legion"
+		location = 9893
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "11th Legion"
+		location = 9893
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "12th Legion"
+		location = 11747
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "13th Legion"
+		location = 11747
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "14th Legion"
+		location = 9932
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "15th Legion"
+		location = 9932
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "16th Legion"
+		location = 6923
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "17th Legion"
+		location = 6923
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "18th Legion"
+		location = 947
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "19th Legion"
+		location = 11881
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "20th Legion"
+		location = 6938
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "21st Legion"
+		location = 9861
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "22nd Legion"
+		location = 11842
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "23rd Legion"
+		location = 1005
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "24th Legion"
+		location = 10041
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "25th Legion"
+		location = 10056
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "26th Legion"
+		location = 4512
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "27th Legion"
+		location = 3862
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "28th Legion"
+		location = 3882
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "29th Legion"
+		location = 9914
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "30th Legion"
+		location = 11818
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "31st Legion"
+		location = 7211
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "32nd Legion"
+		location = 6935
+		division_template = "Legion"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+}

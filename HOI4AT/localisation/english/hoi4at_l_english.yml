@@ -59,21 +59,6 @@
  CZE_HOI4AT_communism:0 "Austrian Empire"
  CZE_HOI4AT_communism_DEF:0 "the Austrian Empire"
  CZE_HOI4AT_communism_ADJ:0 "Austrian"
- EST_HOI4AT:0 "Rexaria"
- EST_HOI4AT_DEF:0 "Rexaria"
- EST_HOI4AT_ADJ:0 "Rexarian"
- EST_HOI4AT_neutrality:0 "Rexaria"
- EST_HOI4AT_neutrality_DEF:0 "Rexaria"
- EST_HOI4AT_neutrality_ADJ:0 "Rexarian"
- EST_HOI4AT_democratic:0 "Rexaria"
- EST_HOI4AT_democratic_DEF:0 "Rexaria"
- EST_HOI4AT_democratic_ADJ:0 "Rexarian"
- EST_HOI4AT_fascism:0 "Rexaria"
- EST_HOI4AT_fascism_DEF:0 "Rexaria"
- EST_HOI4AT_fascism_ADJ:0 "Rexarian"
- EST_HOI4AT_communism:0 "Rexaria"
- EST_HOI4AT_communism_DEF:0 "Rexaria"
- EST_HOI4AT_communism_ADJ:0 "Rexarian"
  BEL_HOI4AT:0 "Federation of Europa"
  BEL_HOI4AT_DEF:0 "the Federation of Europa"
  BEL_HOI4AT_ADJ:0 "Europan"
@@ -89,21 +74,6 @@
  BEL_HOI4AT_communism:0 "Federation of Europa"
  BEL_HOI4AT_communism_DEF:0 "the Federation of Europa"
  BEL_HOI4AT_communism_ADJ:0 "Europan"
- LAT_HOI4AT:0 "Chillvile"
- LAT_HOI4AT_DEF:0 "Chillvile"
- LAT_HOI4AT_ADJ:0 "Chillvilian"
- LAT_HOI4AT_neutrality:0 "Chillvile"
- LAT_HOI4AT_neutrality_DEF:0 "Chillvile"
- LAT_HOI4AT_neutrality_ADJ:0 "Chillvilian"
- LAT_HOI4AT_democratic:0 "Chillvile"
- LAT_HOI4AT_democratic_DEF:0 "Chillvile"
- LAT_HOI4AT_democratic_ADJ:0 "Chillvilian"
- LAT_HOI4AT_fascism:0 "Chillvile"
- LAT_HOI4AT_fascism_DEF:0 "Chillvile"
- LAT_HOI4AT_fascism_ADJ:0 "Chillvilian"
- LAT_HOI4AT_communism:0 "Chillvile"
- LAT_HOI4AT_communism_DEF:0 "Chillvile"
- LAT_HOI4AT_communism_ADJ:0 "Chillvilian"
  GER_HOI4AT:0 "Kaisertum Pravenia"
  GER_HOI4AT_DEF:0 "Kaisertum Pravenia"
  GER_HOI4AT_ADJ:0 "Pravenian"
@@ -198,85 +168,85 @@
  hoi4at_uninhabited_desc:0 "Nobody lives here."
  hoi4at_unc_nothing:0 "Empty Land"
  hoi4at_unc_nothing_desc:0 "Nothing happens here."
- hoi4at_ita_crowned:0 "The Emperor Crowned" # event about the crowning of a new okami emperor, +5% stability
+ hoi4at_ita_crowned:0 "The Emperor Crowned"
  hoi4at_ita_crowned_desc:0 " "
- hoi4at_ita_army_state:0 "State of the army" # add in "Okami Imperial Army" national spirit, starting out with +5% division org and +5% army exp gain.
+ hoi4at_ita_army_state:0 "State of the army"
  hoi4at_ita_army_state_desc:0 " "
- hoi4at_ita_economy:0 "Imperial Economy" # applies the "imperial economy" national spirit which starts at +5% efficiency cap, +5% mil factory construction speed and +2.5% production growth speed, but -5% civ factory speed
+ hoi4at_ita_economy:0 "Imperial Economy"
  hoi4at_ita_economy_desc:0 " "
  hoi4at_ita_world:0 "Our place in the world"
  hoi4at_ita_world_desc:0 " "
- hoi4at_ita_godzilla:0 "Entrust Godzilla" # 1-time 100% cost reduction for mobile warfare doctrine. +5% division speed, +15% armour,mechanized,motorized speed
+ hoi4at_ita_godzilla:0 "Entrust Godzilla"
  hoi4at_ita_godzilla_desc:0 " "
- hoi4at_ita_rubber:0 "Entrust Rubber" # 1-time 100% cost reduction for mobile warfare doctrine. +2.5% attack, +10% armoured,mechanized,motorized attack
+ hoi4at_ita_rubber:0 "Entrust Rubber"
  hoi4at_ita_rubber_desc:0 " "
- hoi4at_ita_ports:0 "Fortify western ports" # add level 1 coastal forts across every greek coastal tile
+ hoi4at_ita_ports:0 "Fortify western ports"
  hoi4at_ita_ports_desc:0 " "
- hoi4at_ita_vision:0 "The Emperor's Vision" # 1 time 100% cost reduction for overwhelming firepower. +10% artillery attack and defence
+ hoi4at_ita_vision:0 "The Emperor's Vision"
  hoi4at_ita_vision_desc:0 " "
- hoi4at_ita_penguinman:0 "Entrust Penguinman" # 1 time 100% cost reduction for GBP. +5% infantry attack defence, +15% max planning and +10% planning speed
+ hoi4at_ita_penguinman:0 "Entrust Penguinman"
  hoi4at_ita_penguinman_desc:0 " "
- hoi4at_ita_mobile:0 "Mobile Doctrine" # +5% division speed, +10% armoured/mech/mot speed.
+ hoi4at_ita_mobile:0 "Mobile Doctrine"
  hoi4at_ita_mobile_desc:0 " "
- hoi4at_ita_tank_academy:0 "The Tank Commander's Academy" # +5% div org, +1 starting skill of new commanders and +2 to starting attack of new commanders. also +2% research speed
+ hoi4at_ita_tank_academy:0 "The Tank Commander's Academy"
  hoi4at_ita_tank_academy_desc:0 " "
- hoi4at_ita_tank_manu:0 "Improve Tank Manufacturing" # add 2 mils in 2 random states. -10% production cost for all tanks
+ hoi4at_ita_tank_manu:0 "Improve Tank Manufacturing"
  hoi4at_ita_tank_manu_desc:0 " "
- hoi4at_ita_wheels:0 "An army on wheels" # 1 time 100% time ahead research penalty reduction for trucks. +5% div speed, +15% motorized speed and -15% production cost for trucks
+ hoi4at_ita_wheels:0 "An army on wheels"
  hoi4at_ita_wheels_desc:0 " "
- hoi4at_ita_rubber_prod:0 "Increase rubber production" # +5% resource gain efficiency, +5 rubber to 3 random states
+ hoi4at_ita_rubber_prod:0 "Increase rubber production"
  hoi4at_ita_rubber_prod_desc:0 " "
- hoi4at_ita_auto:0 "Subsidies towards the Okami automotive sector" # +2 civs across 2 random states, -5% truck production cost and 1 time 50% time penalty reduction for trucks
+ hoi4at_ita_auto:0 "Subsidies towards the Okami automotive sector"
  hoi4at_ita_auto_desc:0 " "
- hoi4at_ita_infantry:0 "Infantry Doctrine" # +5% infantry attack and defence. 1 time 100% time ahead penalty reduction for inf equipment
+ hoi4at_ita_infantry:0 "Infantry Doctrine"
  hoi4at_ita_infantry_desc:0 " "
- hoi4at_ita_artillery:0 "The artillery guns of GamerOkami" # 1 time 100% time ahead penalty reduction for artillery. +15% artillery attack/defence
+ hoi4at_ita_artillery:0 "The artillery guns of GamerOkami"
  hoi4at_ita_artillery_desc:0 " "
- hoi4at_ita_army_v1:0 "The great Okami army"
+ hoi4at_ita_army_v1:0 "Rapid artillery deployments"
  hoi4at_ita_army_v1_desc:0 " "
- hoi4at_ita_army_v2:0 "The great Okami army"
+ hoi4at_ita_army_v2:0 "Fire from the heavens"
  hoi4at_ita_army_v2_desc:0 " "
  hoi4at_ita_army_p1:0 "The great Okami army"
  hoi4at_ita_army_p1_desc:0 " "
- hoi4at_ita_army_p2:0 "The great Okami army"
+ hoi4at_ita_army_p2:0 "Increase Concription"
  hoi4at_ita_army_p2_desc:0 " "
- hoi4at_ita_army_p3:0 "The great Okami army"
+ hoi4at_ita_army_p3:0 "The Okami Horde"
  hoi4at_ita_army_p3_desc:0 " "
- hoi4at_ita_port:0 "Expand the port of Okaminople" # adds a dockyard and naval base in okaminople (wherever that is), +10% dockyard output applied to imperial economy
+ hoi4at_ita_port:0 "Expand the port of Okaminople"
  hoi4at_ita_port_desc:0 " "
- hoi4at_ita_civil:0 "Expand the Civil sector" # +10% construction speed, +5% pp gain and +2.5% stability applied to imperial economy
+ hoi4at_ita_civil:0 "Expand the Civil sector"
  hoi4at_ita_civil_desc:0 " "
- hoi4at_ita_trade:0 "Saarple Trade Deal" # sends an event to saarples proposing a trade deal: if they accept it applies a "okami-saarple trade deal" national spirit to both countries, which gives -10% consumer goods and +10% construction speed and +30% trade deal opinion factor, if saarples accept both countries also get +25 opinion of each other
+ hoi4at_ita_trade:0 "Saarple Trade Deal"
  hoi4at_ita_trade_desc:0 " "
- hoi4at_ita_alliance:0 "Saarple Alliance" # if the saarples accept the trade deal, it fires an event for them which allows them to join the okami faction. this also adds a decision to deepen the trade deal, forming a customs union which increases the effects of said deal to -15% consumer goods and +15% construction speed, and +5% production efficiency cap
+ hoi4at_ita_alliance:0 "Saarple Alliance"
  hoi4at_ita_alliance_desc:0 " "
- hoi4at_ita_urban:0 "Urbanization of the working force" # +2 building slots and +2 civs in 2 random states, +10% construction speed to imperial economy, +2.5% production efficiency cap and growth
+ hoi4at_ita_urban:0 "Urbanization of the working force"
  hoi4at_ita_urban_desc:0 " "
- hoi4at_ita_railroad:0 "Greco-Syrian railroad" # add 3 level 2 railroads going from athens to damascus, +25 opinion between okami and whoever owns syria
+ hoi4at_ita_railroad:0 "Greco-Syrian railroad"
  hoi4at_ita_railroad_desc:0 " "
- hoi4at_ita_university:0 "Expand the university of Okaminople" #  +1 research slot, +5% research speed applied to imperial economy
+ hoi4at_ita_university:0 "Expand the university of Okaminople"
  hoi4at_ita_university_desc:0 " "
- hoi4at_ita_loans:0 "Take out 6-month bank loans" # applies a national spirit similar to "economy of conquest" in vanilla, with consumer goods slowly ticking up but it grants imperial economy +20% mil factory construction speed, +20% factory output, +20% synth refinery construction speed and +25% fuel gain per oil. also grants partial mobilization
+ hoi4at_ita_loans:0 "Take out 6-month bank loans"
  hoi4at_ita_loans_desc:0 " "
- hoi4at_ita_accelerate:0 "Accelerate Military Production" # imperial economy gains +10% mil factory construction speed, builds 2 mils in 2 random states
+ hoi4at_ita_accelerate:0 "Accelerate Military Production"
  hoi4at_ita_accelerate_desc:0 " "
- hoi4at_ita_mining:0 "Establish the Imperial Mining and Refining Co." # unlocks the IMR co industrial company, which grants you +10% resource gain efficiency and +10% fuel gain per oil. also removes 5% consumer goods from imperial economy due to expanded mining and refining operations bringing in more money through trade and such
+ hoi4at_ita_mining:0 "Establish the Imperial Mining and Refining Co."
  hoi4at_ita_mining_desc:0 " "
- hoi4at_ita_planning:0 "Central Planning" # +15% factory output, +5% mil factory construction speed, adds decisions to nationalize key industries which give you more civ/mil factories and decrease consumer goods
+ hoi4at_ita_planning:0 "Central Planning"
  hoi4at_ita_planning_desc:0 " "
- hoi4at_ita_university2:0 "Expand the university of Okaminople" # +10% research speed to imperial economy
+ hoi4at_ita_university2:0 "Expand the university of Okaminople"
  hoi4at_ita_university2_desc:0 " "
- hoi4at_ita_seize:0 "Seize foreign industries" # vanilla-esque decision to seize industries in occupied territories, decreasing consumer goods and adding 1 or 2 civs but increasing resistance in that region
+ hoi4at_ita_seize:0 "Seize foreign industries"
  hoi4at_ita_seize_desc:0 " "
- hoi4at_ita_total_war:0 "Total Okami War!" # imperial economy gets another +5% mil factory construction speed, +5% factory output, +10% fuel gain per oil, consumer goods is set to -20% and sets you on war economy if you don't have it yet. also renames imperial economy to "an economy of war"
+ hoi4at_ita_total_war:0 "Total Okami War!"
  hoi4at_ita_total_war_desc:0 " "
- hoi4at_ita_targets:0 "Set strict construction targets" # +10% construction speed, adds 3 decisions that add 1 civ after 50 days
+ hoi4at_ita_targets:0 "Set strict construction targets"
  hoi4at_ita_targets_desc:0 " "
- hoi4at_ita_armament:0 "Concentrated Armament Program" # +5% mil factory construction speed, +5% factory output
+ hoi4at_ita_armament:0 "Concentrated Armament Program"
  hoi4at_ita_armament_desc:0 " "
- hoi4at_ita_workers:0 "Decrease worker conditions" # -5% stability, +5% construction speed, +10% factory output, -2% consumer goods factor
+ hoi4at_ita_workers:0 "Decrease worker conditions"
  hoi4at_ita_workers_desc:0 " "
- hoi4at_ita_budget:0 "Increase the military budget" # +20 army exp, +2 mils in 2 random states, +5% mil factory construction speed
+ hoi4at_ita_budget:0 "Increase the military budget"
  hoi4at_ita_budget_desc:0 " "
- hoi4at_ita_subsidies:0 "Massive subsidies towards military production" # +10% consumer goods, +10% factory output, +10% mil construction speed, +10% production efficiency cap and growth
+ hoi4at_ita_subsidies:0 "Massive subsidies towards military production"
  hoi4at_ita_subsidies_desc:0 " "

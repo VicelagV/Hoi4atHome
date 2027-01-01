@@ -12,3 +12,13 @@ ATE = "countries/HOI4AT_ATE.txt"
 ETA = "countries/HOI4AT_ETA.txt"
 CVL = "countries/HOI4AT_CVL.txt"
 SWK = "countries/HOI4AT_SWK.txt"
+
+# Added later. Keep every new nation in this file: a file sorting after
+# zz_dynamic_countries.txt makes the game crash on startup.
+GOB = "countries/HOI4AT_GOB.txt"
+END = "countries/HOI4AT_END.txt"
+CET = "countries/HOI4AT_CET.txt"
+ATW = "countries/HOI4AT_ATW.txt"
+SLA = "countries/HOI4AT_SLA.txt"
+MUN = "countries/HOI4AT_MUN.txt"
+WAR = "countries/HOI4AT_WAR.txt"

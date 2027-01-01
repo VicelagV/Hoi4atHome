@@ -140,7 +140,8 @@ division_template = {
 			y = 2
 		}
 	}
-	support = {  }
+	support = {
+	}
 }
 division_template = {
 	name = "Kavaleriyskaya Diviziya"
@@ -543,7 +544,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 7
 		}
-		location = 3267
+		location = 6380
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -553,7 +554,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 11
 		}
-		location = 11216
+		location = 6380
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -563,7 +564,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 2
 		}
-		location = 11370
+		location = 6380
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
@@ -969,7 +970,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 9
 		}
-		location = 525
+		location = 6380
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -979,7 +980,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 31
 		}
-		location = 525
+		location = 6380
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -989,7 +990,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 10
 		}
-		location = 525
+		location = 6380
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
@@ -1031,7 +1032,7 @@ units = {
 	}
 	division = {
 		name = "2ya KiVO Mekhanizirovanaya Gruppa"
-		location = 525
+		location = 6380
 		division_template = "Mekhanizirovaniy Korpus"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85

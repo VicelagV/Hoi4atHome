@@ -7,8 +7,8 @@ state = {
 		steel = 31
 	}
 	history = {
-		owner = OKA
-		add_core_of = OKA
+		owner = GOB
+		add_core_of = GOB
 		add_core_of = TUN
 		victory_points = { 11969 10 }
 		victory_points = { 9994 1 }

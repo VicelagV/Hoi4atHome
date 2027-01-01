@@ -19,7 +19,7 @@ air_wings = {
 			amount = 48
 		}
 	}
-	206 = {
+	219 = {
 		fighter_equipment_1 = {
 			owner = "SOV"
 			amount = 94
@@ -33,7 +33,7 @@ air_wings = {
 			amount = 60
 		}
 	}
-	202 = {
+	219 = {
 		fighter_equipment_1 = {
 			owner = "SOV"
 			amount = 94

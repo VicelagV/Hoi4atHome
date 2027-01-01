@@ -619,7 +619,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 7
 		}
-		location = 7011
+		location = 6103
 		division_template = "Infantry Division (ME)"
 		start_experience_factor = 0.3
 		start_equipment_factor = 0.5
@@ -629,14 +629,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 7
 		}
-		location = 7011
+		location = 6103
 		division_template = "Armour Division"
 		start_experience_factor = 0.3
 		start_equipment_factor = 0.3
 	}
 	division = {
 		name = "Cairo Area"
-		location = 7011
+		location = 6103
 		division_template = "Colonial Garrison"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
@@ -648,7 +648,7 @@ units = {
 	}
 	division = {
 		name = "Canal Area"
-		location = 1155
+		location = 6103
 		division_template = "Colonial Garrison"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
@@ -694,7 +694,7 @@ units = {
 	}
 	division = {
 		name = "British Troops in Sudan"
-		location = 12806
+		location = 6103
 		division_template = "Colonial Garrison"
 		force_equipment_variants = {
 			infantry_equipment_0 = {

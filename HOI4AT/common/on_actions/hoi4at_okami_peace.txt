@@ -1,0 +1,14 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = OKA }
+				OKA = {
+					if = { limit = { has_war_with = ETH } white_peace = ETH }
+					remove_ideas = { MTG_naval_treaty_adherent MTG_naval_treaty_adherent_reduced MTG_naval_treaty_cheating }
+				}
+			}
+			clr_global_flag = second_italo_ethiopian_war_flag
+		}
+	}
+}

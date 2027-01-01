@@ -1,0 +1,4 @@
+opinion_modifiers = {
+	hoi4at_oka_sar_friendship = { value = 50 }
+	hoi4at_oka_hostility = { value = -100 }
+}

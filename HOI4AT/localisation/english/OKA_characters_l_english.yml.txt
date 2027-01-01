@@ -1,0 +1,7 @@
+l_english:
+ OKA_sockmeister:0 "Sockmeister"
+ OKA_godzilla41:0 "Godzilla41"
+ OKA_jimmy:0 "Jimmy"
+ OKA_penguinman:0 "Penguinman"
+ OKA_rubbernutriton:0 "Rubbernutriton"
+ OKA_palach:0 "Palach"

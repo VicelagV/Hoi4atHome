@@ -1966,15 +1966,9 @@ CZE_HOI4AT = {
 	color = rgb { 153 145 61 }
 	color_ui = rgb { 153 145 61 }
 }
-EST_HOI4AT = {
-	color = rgb { 125 11 11 }
-	color_ui = rgb { 125 11 11 }
-}
+
 BEL_HOI4AT = {
 	color = rgb { 69 92 133 }
 	color_ui = rgb { 69 92 133 }
 }
-LAT_HOI4AT = {
-	color = rgb { 217 207 167 }
-	color_ui = rgb { 217 207 167 }
-}
+

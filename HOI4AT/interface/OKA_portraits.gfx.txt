@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_OKA_sockmeister"
+		texturefile = "gfx/leaders/OKA/sockmeister.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_OKA_rubbernutriton"
+		texturefile = "gfx/leaders/OKA/rubberportrait.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_OKA_palach"
+		texturefile = "gfx/leaders/OKA/palachportrait.png"
+	}
+}

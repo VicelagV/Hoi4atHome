@@ -5,16 +5,6 @@ air_wings = {
 			amount = 54
 		}
 	}
-	92 = {
-		tac_bomber_equipment_1 = {
-			owner = "POL"
-			amount = 36
-		}
-		CAS_equipment_1 = {
-			owner = "POL"
-			amount = 50
-		}
-	}
 	10 = {
 		fighter_equipment_0 = {
 			owner = "POL"

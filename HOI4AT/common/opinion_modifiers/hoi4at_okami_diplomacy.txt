@@ -1,0 +1,4 @@
+opinion_modifiers = {
+	hoi4at_closer_ties = { value = 50 }
+	hoi4at_feud_settled = { value = 30 }
+}

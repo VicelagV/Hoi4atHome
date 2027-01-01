@@ -80,4 +80,43 @@ hoi4at_okami_decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	hoi4at_buy_kosovo = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_auz_alliance country_exists = AUZ AUZ = { OR = { owns_state = 802 } } }
+		available = { is_in_faction_with = AUZ }
+		cost = 100
+		fire_only_once = yes
+		complete_effect = {
+			custom_effect_tooltip = hoi4at_buy_kosovo_tt
+			hidden_effect = { if = { limit = { AUZ = { owns_state = 802 } } transfer_state = 802 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_buy_albania = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_auz_alliance country_exists = AUZ AUZ = { OR = { owns_state = 44 owns_state = 805 } } }
+		available = { is_in_faction_with = AUZ }
+		cost = 100
+		fire_only_once = yes
+		complete_effect = {
+			custom_effect_tooltip = hoi4at_buy_albania_tt
+			hidden_effect = { if = { limit = { AUZ = { owns_state = 44 } } transfer_state = 44 } if = { limit = { AUZ = { owns_state = 805 } } transfer_state = 805 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	hoi4at_buy_macedonia = {
+		icon = generic_industry
+		allowed = { original_tag = OKA }
+		visible = { has_country_flag = hoi4at_auz_alliance country_exists = AUZ AUZ = { OR = { owns_state = 106 owns_state = 970 } } }
+		available = { is_in_faction_with = AUZ }
+		cost = 100
+		fire_only_once = yes
+		complete_effect = {
+			custom_effect_tooltip = hoi4at_buy_macedonia_tt
+			hidden_effect = { if = { limit = { AUZ = { owns_state = 106 } } transfer_state = 106 } if = { limit = { AUZ = { owns_state = 970 } } transfer_state = 970 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
 }

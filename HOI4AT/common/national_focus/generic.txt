@@ -1272,4 +1272,23 @@ focus_tree = {
 			add_doctrine_cost_reduction = { name = hoi4at_generic_naval_doctrine_bonus cost_reduction = 0.5 uses = 1 category = naval_doctrine }
 		}
 	}
+
+	focus = {
+		id = hoi4at_gob_alliance
+		icon = GFX_goal_generic_alliance
+		x = 7
+		y = 11
+		cost = 10
+		prerequisite = { focus = hoi4at_generic_domestic_priorities focus = hoi4at_generic_readiness_priorities focus = hoi4at_generic_civil_governance focus = hoi4at_generic_research_network }
+		allow_branch = { original_tag = GOB }
+		available = { is_subject = no }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_gob_treaty
+			hidden_effect = {
+				if = { limit = { is_in_faction = no } create_faction_from_template = { template = faction_template_allies name = hoi4at_med_alliance } }
+				if = { limit = { country_exists = END END = { is_in_faction = no } } add_to_faction = END }
+				if = { limit = { country_exists = CET CET = { is_in_faction = no } } add_to_faction = CET }
+			}
+		}
+	}
 }

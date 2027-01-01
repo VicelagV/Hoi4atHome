@@ -1261,16 +1261,16 @@ CZE = {
 	color_ui = rgb { 153 145 61 }
 }
 EST = {
-	color = rgb { 125 11 11 }
-	color_ui = rgb { 125 11 11 }
+	color = rgb { 50 135 175 }
+	color_ui = rgb { 99 204 254 }
 }
 BEL = {
 	color = rgb { 69 92 133 }
 	color_ui = rgb { 69 92 133 }
 }
 LAT = {
-	color = rgb { 217 207 167 }
-	color_ui = rgb { 217 207 167 }
+	color = rgb { 75 77 186 }
+	color_ui = rgb { 124 125 184 }
 }
 UNC = {
 	color = rgb { 168 168 168 }
@@ -1325,4 +1325,39 @@ ETA = {
 CVL = {
 	color = rgb { 217 207 167 }
 	color_ui = rgb { 217 207 167 }
+}
+
+GOB = {
+	color = rgb { 196 120 40 }
+	color_ui = rgb { 196 120 40 }
+}
+
+END = {
+	color = rgb { 128 99 99 }
+	color_ui = rgb { 128 99 99 }
+}
+
+CET = {
+	color = rgb { 139 184 103 }
+	color_ui = rgb { 139 184 103 }
+}
+
+ATW = {
+	color = rgb { 23 8 8 }
+	color_ui = rgb { 23 8 8 }
+}
+
+SLA = {
+	color = rgb { 27 31 27 }
+	color_ui = rgb { 27 31 27 }
+}
+
+MUN = {
+	color = rgb { 214 186 60 }
+	color_ui = rgb { 214 186 60 }
+}
+
+WAR = {
+	color = rgb { 170 50 80 }
+	color_ui = rgb { 170 50 80 }
 }

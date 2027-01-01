@@ -1,0 +1,111 @@
+characters = {
+	OKA_sockmeister = {
+		name = OKA_sockmeister
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_OKA_sockmeister"
+			}
+			army = {
+				large = "GFX_portrait_OKA_sockmeister"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			traits = { }
+		}
+		field_marshal = {
+			traits = { old_guard }
+			skill = 7
+			attack_skill = 6
+			defense_skill = 6
+			planning_skill = 6
+			logistics_skill = 5
+		}
+	}
+
+	OKA_godzilla41 = {
+		name = OKA_godzilla41
+		portraits = {
+			army = {
+				large = "GFX_portrait_ITA_pietro_badoglio"
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 6
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 5
+		}
+	}
+
+	OKA_jimmy = {
+		name = OKA_jimmy
+		portraits = {
+			army = {
+				large = "GFX_portrait_ITA_giovanni_messe"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+
+	OKA_penguinman = {
+		name = OKA_penguinman
+		portraits = {
+			army = {
+				large = "GFX_portrait_ITA_ugo_cavallero"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+
+	OKA_rubbernutriton = {
+		name = OKA_rubbernutriton
+		portraits = {
+			army = {
+				large = "GFX_portrait_OKA_rubbernutriton"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+
+	OKA_palach = {
+		name = OKA_palach
+		portraits = {
+			army = {
+				large = "GFX_portrait_OKA_palach"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+}

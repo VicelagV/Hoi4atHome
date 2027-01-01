@@ -73,3 +73,5 @@ set_popularities = {
 	communism = 1
 	neutrality = 48
 }
+
+add_opinion_modifier = { target = OKA modifier = hoi4at_oka_sar_friendship }

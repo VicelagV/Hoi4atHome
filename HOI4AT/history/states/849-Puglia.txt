@@ -5,7 +5,8 @@ state = {
 	manpower = 2642000 
 	state_category = city
 	history = {
-		owner = OKA
+		owner = GOB
+		add_core_of = GOB
 		victory_points = { #Bari
 			9784 3
 		}
@@ -36,7 +37,6 @@ state = {
 				naval_base = 3
 			}
 		}
-		add_core_of = OKA
 		add_core_of = TTS
 
 		1939.1.1 = {

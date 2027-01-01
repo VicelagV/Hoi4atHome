@@ -1,0 +1,357 @@
+air_wings = {
+	129 = {
+		small_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 77
+			version_name = "Hawker Hurricane"
+		}
+		small_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 77
+			version_name = "Hawker Hurricane"
+		}
+		medium_plane_fighter_airframe_1 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Bristol Blenheim IF"
+		}
+	}
+	130 = {
+		small_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 72
+			version_name = "Hawker Hurricane"
+		}
+		small_plane_airframe_2 = {
+			owner = "ENG"
+			amount = 72
+			version_name = "Supermarine Spitfire"
+		}
+		medium_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Whitley"
+		}
+	}
+	127 = {
+		small_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 72
+			version_name = "Hawker Hurricane"
+		}
+		small_plane_airframe_2 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Supermarine Spitfire"
+		}
+		medium_plane_fighter_airframe_1 = {
+			owner = "ENG"
+			amount = 48
+			version_name = "Bristol Blenheim IF"
+		}
+		small_plane_naval_bomber_airframe_0 = {
+			owner = "ENG"
+			amount = 24
+			version_name = "Vickers Vildebeest"
+		}
+	}
+	131 = {
+		small_plane_airframe_2 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Supermarine Spitfire"
+		}
+		medium_plane_fighter_airframe_1 = {
+			owner = "ENG"
+			amount = 24
+			version_name = "Bristol Blenheim IF"
+		}
+	}
+	125 = {
+		small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Fairey Battle"
+		}
+		small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Fairey Battle"
+		}
+		small_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Hawker Hurricane"
+		}
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 56
+			version_name = "Bristol Blenheim"
+		}
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 56
+			version_name = "Bristol Blenheim"
+		}
+	}
+	126 = {
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 64
+			version_name = "Vickers Wellington"
+		}
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 64
+			version_name = "Vickers Wellington"
+		}
+	}
+	128 = {
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 64
+			version_name = "HP Hampden"
+		}
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 64
+			version_name = "HP Hampden"
+		}
+	}
+	123 = {
+		large_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 36
+			version_name = "Short Sunderland"
+		}
+	}
+	121 = {
+		large_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 36
+			version_name = "Short Sunderland"
+		}
+	}
+	126 = {
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 96
+			version_name = "Bristol Blenheim"
+		}
+		small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 48
+			version_name = "Gloster Gladiator"
+		}
+	}
+	454 = {
+		small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 48
+			version_name = "Gloster Gladiator"
+		}
+	}
+	454 = {
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 32
+			version_name = "Bristol Blenheim"
+		}
+	}
+	336 = {
+		medium_plane_airframe_1 = {
+			owner = "ENG"
+			amount = 48
+			version_name = "Bristol Blenheim"
+		}
+		small_plane_naval_bomber_airframe_0 = {
+			owner = "ENG"
+			amount = 36
+			version_name = "Vickers Vildebeest"
+		}
+	}
+	"HMS Ark Royal" = {
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 8
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Blackburn Skua"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 8
+			version_name = "Blackburn Skua"
+		}
+	}
+	"HMS Furious" = {
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Blackburn Skua"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Blackburn Skua"
+		}
+	}
+	"HMS Courageous" = {
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Blackburn Skua"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Blackburn Skua"
+		}
+	}
+	"HMS Glorious" = {
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Blackburn Skua"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Blackburn Skua"
+		}
+	}
+	"HMS Eagle" = {
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_airframe_0 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Sea Gladiator"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_naval_bomber_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Fairey Swordfish"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 10
+			version_name = "Blackburn Skua"
+		}
+		cv_small_plane_cas_airframe_1 = {
+			owner = "ENG"
+			amount = 2
+			version_name = "Blackburn Skua"
+		}
+	}
+}
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = small_plane_airframe_2
+			creator = "ENG"
+			version_name = "Supermarine Spitfire"
+		}
+		requested_factories = 1
+		progress = 0.15
+		efficiency = 100
+		industrial_manufacturer = mio:ENG_supermarine_organization
+	}
+	add_equipment_production = {
+		equipment = {
+			type = large_plane_airframe_1
+			creator = "ENG"
+			version_name = "HP Halifax"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 100
+		industrial_manufacturer = mio:ENG_avro_organization
+	}
+}

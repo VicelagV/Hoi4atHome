@@ -10,11 +10,11 @@ state = {
 		victory_points = { #Trento
 			9598 1
 		}
-		owner = OKA
+		owner = SLA
+		add_core_of = SLA
 		buildings = {
 			infrastructure = 2 #was 3 before split
 		}
-		add_core_of = OKA
 		add_core_of = LBV
 		add_claim_by = SAR
 	}

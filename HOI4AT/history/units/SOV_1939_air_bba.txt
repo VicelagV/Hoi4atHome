@@ -52,7 +52,7 @@ air_wings = {
 			version_name = "TB-3"
 		}
 	}
-	206 = {
+	219 = {
 		small_plane_airframe_1 = {
 			owner = "SOV"
 			amount = 90
@@ -91,7 +91,7 @@ air_wings = {
 			version_name = "I-16 Type 10"
 		}
 	}
-	202 = {
+	219 = {
 		small_plane_airframe_0 = {
 			owner = "SOV"
 			amount = 60

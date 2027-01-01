@@ -1,0 +1,13 @@
+hoi4at_public_crucifixions = {
+	icon = "GFX_occupation_policy_icon_strip:3"
+	tooltip = hoi4at_public_crucifixions_desc
+	visible = { has_country_flag = hoi4at_crucifixions }
+	fallback_law = no_garrison
+	gui_order = 20
+	state_modifier = {
+		required_garrison_factor = 0.25
+		resistance_target = -0.5
+		compliance_growth = -0.1
+	}
+	ai_will_do = { base = 10 }
+}

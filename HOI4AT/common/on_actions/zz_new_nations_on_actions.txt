@@ -1,0 +1,39 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_state = { limit = { is_core_of = ITA } add_core_of = OKA remove_core_of = ITA }
+			every_state = { limit = { is_claimed_by = ITA } add_claim_by = OKA remove_claim_by = ITA }
+			ITA = { every_owned_state = { OKA = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = GER } add_core_of = PRA remove_core_of = GER }
+			every_state = { limit = { is_claimed_by = GER } add_claim_by = PRA remove_claim_by = GER }
+			GER = { every_owned_state = { PRA = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = AUS } add_core_of = SAR remove_core_of = AUS }
+			every_state = { limit = { is_claimed_by = AUS } add_claim_by = SAR remove_claim_by = AUS }
+			AUS = { every_owned_state = { SAR = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = BEL } add_core_of = EUR remove_core_of = BEL }
+			every_state = { limit = { is_claimed_by = BEL } add_claim_by = EUR remove_claim_by = BEL }
+			BEL = { every_owned_state = { EUR = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = ALB } add_core_of = VOI remove_core_of = ALB }
+			every_state = { limit = { is_claimed_by = ALB } add_claim_by = VOI remove_claim_by = ALB }
+			ALB = { every_owned_state = { VOI = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = BUL } add_core_of = AUZ remove_core_of = BUL }
+			every_state = { limit = { is_claimed_by = BUL } add_claim_by = AUZ remove_claim_by = BUL }
+			BUL = { every_owned_state = { AUZ = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = SWE } add_core_of = LOO remove_core_of = SWE }
+			every_state = { limit = { is_claimed_by = SWE } add_claim_by = LOO remove_claim_by = SWE }
+			SWE = { every_owned_state = { LOO = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = LIT } add_core_of = NEW remove_core_of = LIT }
+			every_state = { limit = { is_claimed_by = LIT } add_claim_by = NEW remove_claim_by = LIT }
+			LIT = { every_owned_state = { NEW = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = CZE } add_core_of = ATE remove_core_of = CZE }
+			every_state = { limit = { is_claimed_by = CZE } add_claim_by = ATE remove_claim_by = CZE }
+			CZE = { every_owned_state = { ATE = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = YUG } add_core_of = ETA remove_core_of = YUG }
+			every_state = { limit = { is_claimed_by = YUG } add_claim_by = ETA remove_claim_by = YUG }
+			YUG = { every_owned_state = { ETA = { transfer_state = PREV } } }
+			every_state = { limit = { is_core_of = LAT } add_core_of = CVL remove_core_of = LAT }
+			every_state = { limit = { is_claimed_by = LAT } add_claim_by = CVL remove_claim_by = LAT }
+			LAT = { every_owned_state = { CVL = { transfer_state = PREV } } }
+		}
+	}
+}

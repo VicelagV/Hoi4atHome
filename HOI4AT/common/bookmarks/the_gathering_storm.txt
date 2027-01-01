@@ -91,7 +91,7 @@ bookmarks = {
 
 		OKA = {
 			history = "OKA_HOI4AT_BOOKMARK_DESC"
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			focuses = { hoi4at_ita_crowned hoi4at_ita_army_state hoi4at_ita_economy }
 		}

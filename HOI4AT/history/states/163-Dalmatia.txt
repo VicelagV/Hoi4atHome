@@ -6,7 +6,8 @@ state = {
 	state_category = enclave
 	
 	history = {
-		owner = OKA
+		owner = SLA
+		add_core_of = SLA
 		victory_points = { #Zara/Zadar
 			3943 5 
 		}

@@ -6,7 +6,8 @@ state = {
 	
 	state_category = town
 	history = {
-		owner = OKA
+		owner = GOB
+		add_core_of = GOB
 		victory_points = {
 			9990 1 
 		}
@@ -18,7 +19,6 @@ state = {
 				naval_base = 2
 			}
 		}
-		add_core_of = OKA
 		add_core_of = TTS
 	}
 

@@ -729,7 +729,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 22
 		}
-		location = 6766
+		location = 11506
 		division_template = "Division d'Infanterie"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
@@ -739,7 +739,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 4
 		}
-		location = 6766
+		location = 11506
 		division_template = "Division Coloniale"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5

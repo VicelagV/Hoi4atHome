@@ -11,38 +11,50 @@ focus_tree = {
 	continuous_focus_position = { x = 50 y = 1300 }
 	focus = {
 		id = hoi4at_ita_crowned
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_goal_okami_crowned
 		x = 26
 		y = 0
 		cost = 10
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_crowned
+			hidden_effect = { country_event = { id = hoi4at_oka.1 } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_army_state
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_goal_okami_army_state
 		x = 10
 		y = 1
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_crowned }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_army_state
+			hidden_effect = { set_variable = { hoi4at_army_org = 0.05 } set_variable = { hoi4at_army_xp = 0.05 } add_dynamic_modifier = { modifier = hoi4at_okami_army } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_economy
-		icon = GFX_goal_generic_production2
+		icon = GFX_goal_okami_eco_start
 		x = 30
 		y = 1
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_crowned }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_economy
+			hidden_effect = { set_variable = { hoi4at_ie_cap = 0.05 } set_variable = { hoi4at_ie_gain = 0.025 } set_variable = { hoi4at_ie_mil = 0.05 } set_variable = { hoi4at_ie_civ = -0.05 } add_dynamic_modifier = { modifier = hoi4at_imperial_economy } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_world
 		icon = GFX_goal_generic_political_pressure
-		x = 44
+		x = 47
 		y = 1
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_crowned }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_world
+			hidden_effect = { set_variable = { hoi4at_dc_trade = 0.15 } set_variable = { hoi4at_dc_improve = -0.1 } set_variable = { hoi4at_dc_neutral = 10 } set_variable = { hoi4at_dc_fascist = 10 } set_variable = { hoi4at_dc_democratic = 0 } set_variable = { hoi4at_dc_communist = 0 } set_variable = { hoi4at_dc_annex = 0 } set_variable = { hoi4at_dc_puppet = 0 } add_dynamic_modifier = { modifier = hoi4at_diplomatic_corps } set_power_balance = { id = hoi4at_okami_bop left_side = hoi4at_bop_reformers right_side = hoi4at_bop_hardliners set_value = 0 } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_godzilla
@@ -52,7 +64,10 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_state }
 		mutually_exclusive = { focus = hoi4at_ita_rubber focus = hoi4at_ita_vision focus = hoi4at_ita_penguinman }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_godzilla
+			hidden_effect = { add_doctrine_cost_reduction = { name = hoi4at_mobile_discount cost_reduction = 1.0 uses = 1 category = land_doctrine } add_ideas = hoi4at_godzilla_speed add_to_variable = { hoi4at_army_speed = 0.05 } add_to_variable = { hoi4at_army_arm_speed = 0.15 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_rubber
@@ -62,7 +77,10 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_state }
 		mutually_exclusive = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_vision focus = hoi4at_ita_penguinman }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_rubber
+			hidden_effect = { add_doctrine_cost_reduction = { name = hoi4at_mobile_discount cost_reduction = 1.0 uses = 1 category = land_doctrine } add_to_variable = { hoi4at_army_atk = 0.025 } add_to_variable = { hoi4at_army_arm_atk = 0.1 } add_to_variable = { hoi4at_army_mech_atk = 0.1 } add_to_variable = { hoi4at_army_mot_atk = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_ports
@@ -71,7 +89,10 @@ focus_tree = {
 		y = 2
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_state }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_ports
+			hidden_effect = { if = { limit = { controls_state = 47 } 47 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } if = { limit = { controls_state = 164 } 164 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } if = { limit = { controls_state = 182 } 182 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } if = { limit = { controls_state = 184 } 184 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } if = { limit = { controls_state = 185 } 185 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } if = { limit = { controls_state = 186 } 186 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } if = { limit = { controls_state = 187 } 187 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } if = { limit = { controls_state = 731 } 731 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = { all_provinces = yes limit_to_coastal = yes } } } } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_vision
@@ -81,7 +102,10 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_state }
 		mutually_exclusive = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_rubber focus = hoi4at_ita_penguinman }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_vision
+			hidden_effect = { add_doctrine_cost_reduction = { name = hoi4at_firepower_discount cost_reduction = 1.0 uses = 1 category = land_doctrine } add_to_variable = { hoi4at_army_art_atk = 0.1 } add_to_variable = { hoi4at_army_art_def = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_penguinman
@@ -91,7 +115,10 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_state }
 		mutually_exclusive = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_rubber focus = hoi4at_ita_vision }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_penguinman
+			hidden_effect = { add_doctrine_cost_reduction = { name = hoi4at_battleplan_discount cost_reduction = 1.0 uses = 1 category = land_doctrine } add_to_variable = { hoi4at_army_inf_atk = 0.05 } add_to_variable = { hoi4at_army_inf_def = 0.05 } add_to_variable = { hoi4at_army_plan = 0.15 } add_to_variable = { hoi4at_army_plan_speed = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_mobile
@@ -100,16 +127,22 @@ focus_tree = {
 		y = 3
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_godzilla focus = hoi4at_ita_rubber }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_mobile
+			hidden_effect = { add_ideas = hoi4at_mobile_speed add_to_variable = { hoi4at_army_speed = 0.05 } add_to_variable = { hoi4at_army_arm_speed = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_tank_academy
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_goal_okami_tank_academy
 		x = 7
 		y = 4
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_mobile }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_tank_academy
+			hidden_effect = { add_to_variable = { hoi4at_army_org = 0.05 } add_to_variable = { hoi4at_army_lead = 1 } add_to_variable = { hoi4at_army_lead_atk = 2 } add_to_variable = { hoi4at_army_research = 0.02 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_tank_manu
@@ -118,16 +151,22 @@ focus_tree = {
 		y = 5
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_tank_academy }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_tank_manu
+			hidden_effect = { hoi4at_build_mil = yes hoi4at_build_mil = yes add_ideas = hoi4at_tank_cost  }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_wheels
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_goal_okami_wheels
 		x = 7
 		y = 6
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_tank_manu }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_wheels
+			hidden_effect = { add_tech_bonus = { name = hoi4at_truck_bonus ahead_reduction = 1 uses = 1 category = motorized_equipment } add_ideas = hoi4at_truck_program add_to_variable = { hoi4at_army_speed = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_rubber_prod
@@ -136,11 +175,14 @@ focus_tree = {
 		y = 3
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_ports }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_rubber_prod
+			hidden_effect = { random_owned_controlled_state = { limit = { NOT = { has_state_flag = hoi4at_rubber } } add_resource = { type = rubber amount = 5 } set_state_flag = { flag = hoi4at_rubber days = 1 value = 1 } } random_owned_controlled_state = { limit = { NOT = { has_state_flag = hoi4at_rubber } } add_resource = { type = rubber amount = 5 } set_state_flag = { flag = hoi4at_rubber days = 1 value = 1 } } random_owned_controlled_state = { limit = { NOT = { has_state_flag = hoi4at_rubber } } add_resource = { type = rubber amount = 5 } set_state_flag = { flag = hoi4at_rubber days = 1 value = 1 } } add_to_variable = { hoi4at_army_res = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_auto
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_okami_auto
 		x = 10
 		y = 4
 		cost = 10
@@ -154,17 +196,23 @@ focus_tree = {
 		y = 3
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_vision focus = hoi4at_ita_penguinman }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_infantry
+			hidden_effect = { add_tech_bonus = { name = hoi4at_infantry_bonus ahead_reduction = 1 uses = 1 category = infantry_weapons } add_to_variable = { hoi4at_army_inf_atk = 0.05 } add_to_variable = { hoi4at_army_inf_def = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_artillery
-		icon = GFX_goal_generic_army_artillery
+		icon = GFX_goal_okami_artillery
 		x = 12
 		y = 4
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_vision }
 		prerequisite = { focus = hoi4at_ita_infantry }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_artillery
+			hidden_effect = { add_tech_bonus = { name = hoi4at_artillery_bonus ahead_reduction = 1 uses = 1 category = artillery } add_to_variable = { hoi4at_army_art_atk = 0.15 } add_to_variable = { hoi4at_army_art_def = 0.15 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_army_v1
@@ -173,7 +221,10 @@ focus_tree = {
 		y = 5
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_artillery }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_rapid
+			hidden_effect = { add_ideas = hoi4at_rapid_artillery }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_army_v2
@@ -182,7 +233,10 @@ focus_tree = {
 		y = 6
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_v1 }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_fire
+			hidden_effect = { add_ideas = hoi4at_fire_from_heavens }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_army_p1
@@ -201,7 +255,10 @@ focus_tree = {
 		y = 5
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_p1 }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_conscription
+			hidden_effect = { add_to_variable = { hoi4at_army_consc = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_army_p3
@@ -210,7 +267,10 @@ focus_tree = {
 		y = 6
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_army_p2 }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_horde
+			hidden_effect = { add_doctrine_cost_reduction = { name = hoi4at_okami_horde cost_reduction = 0.5 uses = 1 category = land_doctrine } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_port
@@ -219,7 +279,10 @@ focus_tree = {
 		y = 2
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_economy }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_port
+			hidden_effect = { 797 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } add_building_construction = { type = naval_base level = 1 instant_build = yes province = 9833 } } add_to_variable = { hoi4at_ie_dock = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_civil
@@ -228,25 +291,37 @@ focus_tree = {
 		y = 2
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_economy }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_civil
+			hidden_effect = { add_to_variable = { hoi4at_ie_build = 0.1 } add_to_variable = { hoi4at_ie_pp = 0.05 } add_to_variable = { hoi4at_ie_stab = 0.025 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_trade
-		icon = GFX_goal_generic_trade
-		x = 33
+		icon = GFX_goal_okami_saar_deal
+		x = 35
 		y = 2
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_economy }
-		completion_reward = { }
+		available = { country_exists = SAR }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_trade
+			hidden_effect = { SAR = { country_event = { id = hoi4at_oka.2 days = 1 } } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_alliance
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 33
-		y = 3
+		icon = GFX_goal_okami_saar_alliance
+		x = 35
+		y = 4
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_trade }
-		completion_reward = { }
+		prerequisite = { focus = hoi4at_dip_toast }
+		available = { country_exists = SAR has_country_flag = hoi4at_saarple_deal }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_alliance
+			hidden_effect = { set_country_flag = hoi4at_alliance_done if = { limit = { is_in_faction = no } create_faction_from_template = { template = faction_template_allies name = hoi4at_okami_faction } } SAR = { country_event = { id = hoi4at_oka.3 days = 1 } } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_urban
@@ -255,7 +330,10 @@ focus_tree = {
 		y = 3
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_civil }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_urban
+			hidden_effect = { hoi4at_build_civ = yes hoi4at_build_civ = yes add_to_variable = { hoi4at_ie_build = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_railroad
@@ -264,26 +342,35 @@ focus_tree = {
 		y = 3
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_civil }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_railroad
+			hidden_effect = { build_railway = { level = 2 start_province = 4109 target_province = 4111 } 554 = { owner = { if = { limit = { NOT = { tag = OKA } } add_opinion_modifier = { target = OKA modifier = hoi4at_good_relations } OKA = { add_opinion_modifier = { target = PREV modifier = hoi4at_good_relations } } } } } }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_university
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_goal_okami_univ
 		x = 30
 		y = 4
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_civil }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_university
+			hidden_effect = { add_research_slot = 1 add_to_variable = { hoi4at_ie_research = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_loans
-		icon = GFX_goal_generic_production2
+		icon = GFX_goal_okami_mefobills
 		x = 28
 		y = 5
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_university }
 		mutually_exclusive = { focus = hoi4at_ita_accelerate }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_loans
+			hidden_effect = { set_variable = { hoi4at_loan_cg = 0 } set_variable = { hoi4at_loan_build = -0.15 } add_dynamic_modifier = { modifier = hoi4at_bank_loans } if = { limit = { OR = { has_idea = civilian_economy has_idea = low_economic_mobilisation } } add_ideas = partial_economic_mobilisation } add_to_variable = { hoi4at_ie_mil = 0.2 } add_to_variable = { hoi4at_ie_out = 0.2 } add_to_variable = { hoi4at_ie_synth = 0.2 } add_to_variable = { hoi4at_ie_fuel = 0.25 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_accelerate
@@ -293,7 +380,10 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_university }
 		mutually_exclusive = { focus = hoi4at_ita_loans }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_accelerate
+			hidden_effect = { hoi4at_build_mil = yes hoi4at_build_mil = yes add_to_variable = { hoi4at_ie_mil = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_mining
@@ -302,7 +392,10 @@ focus_tree = {
 		y = 6
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_loans }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_mining
+			hidden_effect = { set_country_flag = hoi4at_imr_unlocked add_to_variable = { hoi4at_ie_cg = -0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_planning
@@ -311,16 +404,22 @@ focus_tree = {
 		y = 6
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_loans }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_planning
+			hidden_effect = { set_country_flag = hoi4at_planning_done add_to_variable = { hoi4at_ie_out = 0.15 } add_to_variable = { hoi4at_ie_mil = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_university2
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_goal_okami_univ
 		x = 27
 		y = 7
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_mining }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_university2
+			hidden_effect = { add_research_slot = 1 add_to_variable = { hoi4at_ie_research = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_seize
@@ -329,17 +428,23 @@ focus_tree = {
 		y = 7
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_planning }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_seize
+			hidden_effect = { set_country_flag = hoi4at_seize_done }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_total_war
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_goal_okami_total_war
 		x = 28
 		y = 8
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_university2 }
 		prerequisite = { focus = hoi4at_ita_seize }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_total_war
+			hidden_effect = { remove_dynamic_modifier = { modifier = hoi4at_imperial_economy } set_variable = { hoi4at_ie_cg = -0.20 } add_dynamic_modifier = { modifier = hoi4at_economy_of_war } if = { limit = { OR = { has_idea = civilian_economy has_idea = low_economic_mobilisation has_idea = partial_economic_mobilisation } } add_ideas = war_economy } add_to_variable = { hoi4at_ie_mil = 0.05 } add_to_variable = { hoi4at_ie_out = 0.05 } add_to_variable = { hoi4at_ie_fuel = 0.1 } add_to_variable = { hoi4at_ie_civ = -0.15 } add_to_variable = { hoi4at_ie_infra = -0.15 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_targets
@@ -348,7 +453,10 @@ focus_tree = {
 		y = 6
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_accelerate }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_targets
+			hidden_effect = { set_country_flag = hoi4at_targets_done add_to_variable = { hoi4at_ie_build = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_armament
@@ -357,7 +465,10 @@ focus_tree = {
 		y = 6
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_accelerate }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_armament
+			hidden_effect = { add_to_variable = { hoi4at_ie_mil = 0.05 } add_to_variable = { hoi4at_ie_out = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_workers
@@ -366,7 +477,10 @@ focus_tree = {
 		y = 7
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_targets }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_workers
+			hidden_effect = { add_to_variable = { hoi4at_ie_build = 0.05 } add_to_variable = { hoi4at_ie_out = 0.1 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_budget
@@ -375,16 +489,436 @@ focus_tree = {
 		y = 7
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_armament }
-		completion_reward = { }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_budget
+			hidden_effect = { army_experience = 20 hoi4at_build_mil = yes hoi4at_build_mil = yes add_to_variable = { hoi4at_ie_mil = 0.05 } force_update_dynamic_modifier = yes }
+		}
 	}
 	focus = {
 		id = hoi4at_ita_subsidies
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_goal_okami_military_subs
 		x = 32
 		y = 8
 		cost = 10
 		prerequisite = { focus = hoi4at_ita_workers }
 		prerequisite = { focus = hoi4at_ita_budget }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_subsidies
+			hidden_effect = { add_to_variable = { hoi4at_ie_cg = 0.1 } add_to_variable = { hoi4at_ie_out = 0.1 } add_to_variable = { hoi4at_ie_mil = 0.1 } force_update_dynamic_modifier = yes }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_okamis_world
+		icon = GFX_goal_generic_political_pressure
+		x = 41
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_world }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_okamis_world
+			hidden_effect = { country_event = { id = hoi4at_oka.10 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_toast
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 37
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_okamis_world }
 		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_dip_friendly
+		icon = GFX_goal_generic_alliance
+		x = 41
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_okamis_world }
+		mutually_exclusive = { focus = hoi4at_dip_fear }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_friendly
+			hidden_effect = { add_to_variable = { hoi4at_dc_improve = -0.25 } add_to_variable = { hoi4at_dc_trade = 0.2 } add_to_variable = { hoi4at_dc_democratic = 10 } add_to_variable = { hoi4at_dc_communist = 10 } force_update_dynamic_modifier = yes add_power_balance_value = { id = hoi4at_okami_bop value = -0.1 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_fear
+		icon = GFX_goal_generic_major_war
+		x = 45
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_okamis_world }
+		mutually_exclusive = { focus = hoi4at_dip_friendly }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_fear
+			hidden_effect = { add_to_variable = { hoi4at_dc_democratic = -15 } add_to_variable = { hoi4at_dc_communist = -15 } add_to_variable = { hoi4at_dc_annex = -0.15 } add_to_variable = { hoi4at_dc_puppet = -0.2 } force_update_dynamic_modifier = yes add_power_balance_value = { id = hoi4at_okami_bop value = 0.1 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_ties
+		icon = GFX_goal_generic_major_alliance
+		x = 35
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_alliance }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_dip_csardas
+		icon = GFX_goal_generic_alliance
+		x = 39
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_friendly }
+		mutually_exclusive = { focus = hoi4at_dip_tatoria }
+		available = { country_exists = HUN }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_csardas
+			hidden_effect = { HUN = { country_event = { id = hoi4at_oka.11 days = 1 } } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_tatoria
+		icon = GFX_goal_generic_neutrality_focus
+		x = 41
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_friendly }
+		mutually_exclusive = { focus = hoi4at_dip_csardas }
+		available = { country_exists = ETA }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_tatoria
+			hidden_effect = { ETA = { country_event = { id = hoi4at_oka.12 days = 1 } } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_pravenia
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 43
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_friendly focus = hoi4at_dip_fear }
+		available = { country_exists = PRA }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_pravenia
+			hidden_effect = { add_opinion_modifier = { target = PRA modifier = hoi4at_good_relations } PRA = { add_opinion_modifier = { target = OKA modifier = hoi4at_good_relations } country_event = { id = hoi4at_oka.15 days = 1 } } if = { limit = { has_completed_focus = hoi4at_dip_friendly } add_power_balance_value = { id = hoi4at_okami_bop value = -0.05 } } if = { limit = { has_completed_focus = hoi4at_dip_fear } add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_rexaria
+		icon = GFX_goal_generic_trade
+		x = 43
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_pravenia }
+		available = { country_exists = REX }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_rexaria
+			hidden_effect = { add_opinion_modifier = { target = REX modifier = hoi4at_good_relations } REX = { add_opinion_modifier = { target = OKA modifier = hoi4at_good_relations } country_event = { id = hoi4at_oka.15 days = 1 } } if = { limit = { has_completed_focus = hoi4at_dip_friendly } add_power_balance_value = { id = hoi4at_okami_bop value = -0.05 } } if = { limit = { has_completed_focus = hoi4at_dip_fear } add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_syria
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 45
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_fear }
+		mutually_exclusive = { focus = hoi4at_dip_caucasus }
+		available = { country_exists = SYR }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_syria
+			hidden_effect = { create_wargoal = { type = annex_everything target = SYR } add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_caucasus
+		icon = GFX_goal_generic_territory_or_war
+		x = 47
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_fear }
+		mutually_exclusive = { focus = hoi4at_dip_syria }
+		bypass = { owns_state = 229 owns_state = 230 owns_state = 231 owns_state = 826 }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_caucasus
+			hidden_effect = { 231 = { owner = { country_event = { id = hoi4at_oka.16 days = 1 } } } add_power_balance_value = { id = hoi4at_okami_bop value = -0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_auzeriths
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 41
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_csardas focus = hoi4at_dip_tatoria focus = hoi4at_dip_rexaria }
+		available = { country_exists = AUZ }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_auzeriths
+			hidden_effect = { AUZ = { country_event = { id = hoi4at_oka.13 days = 1 } } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_demand
+		icon = GFX_goal_generic_demand_territory
+		x = 46
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_syria focus = hoi4at_dip_caucasus }
+		available = { country_exists = AUZ }
+		bypass = { NOT = { AND = { owns_state = 47 controls_state = 47 owns_state = 182 controls_state = 182 owns_state = 184 controls_state = 184 owns_state = 185 controls_state = 185 owns_state = 186 controls_state = 186 owns_state = 187 controls_state = 187 owns_state = 731 controls_state = 731 } } }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_demand
+			hidden_effect = { AUZ = { country_event = { id = hoi4at_oka.19 days = 1 } } add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_relations
+		icon = GFX_goal_generic_major_alliance
+		x = 39
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_csardas focus = hoi4at_dip_tatoria focus = hoi4at_dip_auzeriths }
+		mutually_exclusive = { focus = hoi4at_dip_smo }
+		available = { OR = { has_idea = hoi4at_joint_exercises has_idea = hoi4at_tatoria_policy } }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_relations
+			hidden_effect = { if = { limit = { has_idea = hoi4at_joint_exercises } swap_ideas = { remove_idea = hoi4at_joint_exercises add_idea = hoi4at_joint_exercises_2 } HUN = { if = { limit = { has_idea = hoi4at_joint_exercises } swap_ideas = { remove_idea = hoi4at_joint_exercises add_idea = hoi4at_joint_exercises_2 } } } } if = { limit = { has_idea = hoi4at_tatoria_policy } swap_ideas = { remove_idea = hoi4at_tatoria_policy add_idea = hoi4at_tatoria_policy_2 } ETA = { if = { limit = { has_idea = hoi4at_tatoria_policy } swap_ideas = { remove_idea = hoi4at_tatoria_policy add_idea = hoi4at_tatoria_policy_2 } } } } add_power_balance_value = { id = hoi4at_okami_bop value = -0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_smo
+		icon = GFX_goal_generic_major_war
+		x = 41
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_csardas focus = hoi4at_dip_tatoria focus = hoi4at_dip_auzeriths }
+		mutually_exclusive = { focus = hoi4at_dip_relations }
+		available = { country_exists = HUN country_exists = ETA OR = { has_completed_focus = hoi4at_dip_csardas has_completed_focus = hoi4at_dip_tatoria } }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_smo
+			hidden_effect = { if = { limit = { has_completed_focus = hoi4at_dip_csardas } HUN = { country_event = { id = hoi4at_oka.15 days = 1 } } create_wargoal = { type = annex_everything target = ETA } } if = { limit = { has_completed_focus = hoi4at_dip_tatoria } ETA = { country_event = { id = hoi4at_oka.15 days = 1 } } create_wargoal = { type = annex_everything target = HUN } } add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_throne
+		icon = GFX_goal_generic_national_unity
+		x = 53
+		y = 2
+		cost = 10
+		prerequisite = { focus = hoi4at_ita_world }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_throne
+			hidden_effect = { add_stability = 0.05 set_variable = { hoi4at_con_stab = 0.05 } set_variable = { hoi4at_con_pp = 0.05 } set_variable = { hoi4at_con_war = 0 } set_variable = { hoi4at_con_compliance = 0 } set_variable = { hoi4at_con_resistance = 0 } add_dynamic_modifier = { modifier = hoi4at_okami_constitution } country_event = { id = hoi4at_oka.20 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_flex
+		icon = GFX_goal_generic_major_war
+		x = 51
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_throne }
+		mutually_exclusive = { focus = hoi4at_dip_humane }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_flex
+			hidden_effect = { add_war_support = 0.1 add_power_balance_value = { id = hoi4at_okami_bop value = 0.1 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_humane
+		icon = GFX_goal_generic_neutrality_focus
+		x = 55
+		y = 3
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_throne }
+		mutually_exclusive = { focus = hoi4at_dip_flex }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_humane
+			hidden_effect = { add_stability = 0.1 add_power_balance_value = { id = hoi4at_okami_bop value = -0.1 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_crucify
+		icon = GFX_goal_generic_territory_or_war
+		x = 49
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_flex }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_crucify
+			hidden_effect = { add_stability = -0.05 add_war_support = 0.05 set_country_flag = hoi4at_crucifixions add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_centralize
+		icon = GFX_goal_generic_political_pressure
+		x = 51
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_flex }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_centralize
+			hidden_effect = { add_stability = 0.05 add_to_variable = { hoi4at_con_stab = 0.1 } add_to_variable = { hoi4at_con_war = 0.05 } add_to_variable = { hoi4at_con_pp = 0.1 } force_update_dynamic_modifier = yes every_subject_country = { add_timed_idea = { idea = hoi4at_centralization_of_power days = 100 } } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_media
+		icon = GFX_goal_generic_propaganda
+		x = 51
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_centralize }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_media
+			hidden_effect = { add_stability = -0.05 add_ideas = hoi4at_state_media add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_refine
+		icon = GFX_goal_generic_political_pressure
+		x = 55
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_humane }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_refine
+			hidden_effect = { add_timed_idea = { idea = hoi4at_constitutional_reformation days = 180 } add_to_variable = { hoi4at_con_stab = 0.1 } add_to_variable = { hoi4at_con_compliance = 0.15 } force_update_dynamic_modifier = yes add_power_balance_value = { id = hoi4at_okami_bop value = -0.1 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_loosen
+		icon = GFX_goal_generic_trade
+		x = 55
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_refine }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_loosen
+			hidden_effect = { add_to_variable = { hoi4at_con_pp = -0.05 } add_to_variable = { hoi4at_con_stab = 0.05 } add_to_variable = { hoi4at_con_compliance = 0.1 } add_to_variable = { hoi4at_con_resistance = 0.05 } force_update_dynamic_modifier = yes every_subject_country = { add_timed_idea = { idea = hoi4at_loosened_regulation days = 100 } } add_power_balance_value = { id = hoi4at_okami_bop value = -0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_condemn
+		icon = GFX_goal_generic_defence
+		x = 57
+		y = 4
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_humane }
+		completion_reward = { }
+	}
+	focus = {
+		id = hoi4at_dip_khajit
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 53
+		y = 5
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_flex focus = hoi4at_dip_humane }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_khajit
+			hidden_effect = { country_event = { id = hoi4at_oka.23 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_enslave
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 51
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_media focus = hoi4at_dip_khajit }
+		available = { has_completed_focus = hoi4at_dip_flex }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_enslave
+			hidden_effect = { add_ideas = hoi4at_khajiit_slavery add_power_balance_value = { id = hoi4at_okami_bop value = 0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_amnesty
+		icon = GFX_goal_generic_neutrality_focus
+		x = 55
+		y = 6
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_loosen focus = hoi4at_dip_khajit }
+		available = { has_completed_focus = hoi4at_dip_humane }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_amnesty
+			hidden_effect = { country_event = { id = hoi4at_oka.21 } add_power_balance_value = { id = hoi4at_okami_bop value = -0.05 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_pisskins
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 49
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_enslave }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_pisskins
+			hidden_effect = { if = { limit = { has_idea = hoi4at_khajiit_slavery } swap_ideas = { remove_idea = hoi4at_khajiit_slavery add_idea = hoi4at_national_slavery } } else = { add_ideas = hoi4at_national_slavery } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_newb
+		icon = GFX_goal_generic_national_unity
+		x = 57
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_amnesty }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_newb
+			hidden_effect = { country_event = { id = hoi4at_oka.22 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_church
+		icon = GFX_goal_generic_national_unity
+		x = 51
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_khajit }
+		mutually_exclusive = { focus = hoi4at_dip_gods focus = hoi4at_dip_pagan }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_church
+			hidden_effect = { add_ideas = hoi4at_christian_church }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_gods
+		icon = GFX_goal_generic_propaganda
+		x = 53
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_khajit }
+		mutually_exclusive = { focus = hoi4at_dip_church focus = hoi4at_dip_pagan }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_gods
+			hidden_effect = { add_ideas = hoi4at_state_atheism add_power_balance_value = { id = hoi4at_okami_bop value = -0.1 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_pagan
+		icon = GFX_goal_generic_national_unity
+		x = 55
+		y = 7
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_khajit }
+		mutually_exclusive = { focus = hoi4at_dip_church focus = hoi4at_dip_gods }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_pagan
+			hidden_effect = { add_ideas = hoi4at_favor_of_mars add_power_balance_value = { id = hoi4at_okami_bop value = 0.1 } }
+		}
+	}
+	focus = {
+		id = hoi4at_dip_aquilla
+		icon = GFX_goal_generic_major_alliance
+		x = 47
+		y = 8
+		cost = 10
+		prerequisite = { focus = hoi4at_dip_ties focus = hoi4at_dip_relations focus = hoi4at_dip_smo focus = hoi4at_dip_demand focus = hoi4at_dip_pisskins focus = hoi4at_dip_church focus = hoi4at_dip_gods focus = hoi4at_dip_pagan focus = hoi4at_dip_newb }
+		available = { country_exists = GOB }
+		completion_reward = {
+			custom_effect_tooltip = hoi4at_tt_dip_aquilla
+			hidden_effect = { if = { limit = { NOT = { has_war_with = GOB } NOT = { is_in_faction_with = GOB } } declare_war_on = { target = GOB type = annex_everything } } }
+		}
 	}
 }

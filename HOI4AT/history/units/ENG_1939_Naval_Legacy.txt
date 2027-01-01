@@ -2091,10 +2091,10 @@ units = {
 	}
 	fleet = {
 		name = "Mediterranean Command"
-		naval_base = 4076
+		naval_base = 11374
 		task_force = {
 			name = "Mediterranean Fleet"
-			location = 4076
+			location = 11374
 			ship = {
 				name = "HMS Glorious"
 				definition = carrier
@@ -2576,7 +2576,7 @@ units = {
 		}
 		task_force = {
 			name = "1st Submarine Flotilla"
-			location = 4076
+			location = 11374
 			ship = {
 				name = "HMS Cachalot "
 				definition = submarine

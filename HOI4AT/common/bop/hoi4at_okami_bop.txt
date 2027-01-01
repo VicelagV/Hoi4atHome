@@ -1,0 +1,30 @@
+hoi4at_okami_bop = {
+	initial_value = 0
+	left_side = hoi4at_bop_reformers
+	right_side = hoi4at_bop_hardliners
+	decision_category = hoi4at_okami_bop_category
+
+	range = {
+		id = hoi4at_bop_balanced
+		min = -0.1
+		max = 0.1
+	}
+	side = {
+		id = hoi4at_bop_reformers
+		icon = GFX_goal_generic_alliance
+		range = {
+			id = hoi4at_bop_reformers_ahead
+			min = -1
+			max = -0.1
+		}
+	}
+	side = {
+		id = hoi4at_bop_hardliners
+		icon = GFX_goal_generic_major_war
+		range = {
+			id = hoi4at_bop_hardliners_ahead
+			min = 0.1
+			max = 1
+		}
+	}
+}

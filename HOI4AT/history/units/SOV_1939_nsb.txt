@@ -151,7 +151,8 @@ division_template = {
 			y = 2
 		}
 	}
-	support = {  }
+	support = {
+	}
 }
 division_template = {
 	name = "Kavaleriyskaya Diviziya"
@@ -768,7 +769,7 @@ units = {
 	}
 	division = {
 		name = "BVO Voz.-Desantnye Voyska"
-		location = 11370
+		location = 6380
 		division_template = "Vozdushno-Desantnaya"
 		start_experience_factor = 0.3
 	}
@@ -777,7 +778,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 2
 		}
-		location = 11370
+		location = 6380
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
@@ -892,7 +893,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 55
 		}
-		location = 11313
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -902,14 +903,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 143
 		}
-		location = 11313
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "3ya BVO Tankovaya Gruppa"
-		location = 11313
+		location = 6380
 		division_template = "Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -933,7 +934,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 52
 		}
-		location = 11322
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -943,14 +944,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 122
 		}
-		location = 11322
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "Dneiper Gruppa"
-		location = 11322
+		location = 6380
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
@@ -965,7 +966,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 27
 		}
-		location = 11370
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -975,7 +976,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 50
 		}
-		location = 11370
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -985,7 +986,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 5
 		}
-		location = 11216
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -995,14 +996,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 24
 		}
-		location = 11216
+		location = 6380
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "1ya BVO Tankovaya Gruppa"
-		location = 11370
+		location = 6380
 		division_template = "Legko-Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1019,7 +1020,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 8
 		}
-		location = 3759
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1029,14 +1030,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 29
 		}
-		location = 3759
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "4ya BVO Tankovaya Gruppa"
-		location = 3759
+		location = 6380
 		division_template = "Legko-Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1053,7 +1054,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 6
 		}
-		location = 3267
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1063,7 +1064,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 33
 		}
-		location = 3267
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1073,7 +1074,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 121
 		}
-		location = 3267
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1640,7 +1641,7 @@ units = {
 	}
 	division = {
 		name = "KOVO Voz.-Desantnye Voyska"
-		location = 525
+		location = 6380
 		division_template = "Vozdushno-Desantnaya"
 		start_experience_factor = 0.3
 	}
@@ -1649,7 +1650,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 10
 		}
-		location = 525
+		location = 6380
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = {
@@ -1694,7 +1695,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 7
 		}
-		location = 525
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1704,7 +1705,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 41
 		}
-		location = 525
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1714,14 +1715,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 183
 		}
-		location = 525
+		location = 6380
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "1ya KOVO Tankovaya Gruppa"
-		location = 525
+		location = 6380
 		division_template = "Legko-Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7

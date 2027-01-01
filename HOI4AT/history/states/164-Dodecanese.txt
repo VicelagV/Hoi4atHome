@@ -8,6 +8,7 @@ state=
 	
 	history = {
 		owner = OKA
+		add_core_of = OKA
 		victory_points = {
 			10007 1 
 		}

@@ -1,0 +1,11 @@
+on_actions = {
+	on_monthly_OKA = {
+		effect = {
+			if = {
+				limit = { has_dynamic_modifier = { modifier = hoi4at_bank_loans } check_variable = { hoi4at_loan_cg < 0.15 } }
+				add_to_variable = { hoi4at_loan_cg = 0.01 }
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+}

@@ -1,0 +1,83 @@
+air_wings = {
+	346 = {
+		fighter_equipment_0 = {
+			amount = 80
+			owner = "OKA"
+		}
+		tac_bomber_equipment_0 = {
+			amount = 64
+			owner = "OKA"
+		}
+		tac_bomber_equipment_0 = {
+			amount = 64
+			owner = "OKA"
+		}
+		nav_bomber_equipment_1 = {
+			amount = 48
+			owner = "OKA"
+		}
+		nav_bomber_equipment_1 = {
+			amount = 24
+			owner = "OKA"
+		}
+		fighter_equipment_0 = {
+			amount = 20
+			owner = "OKA"
+		}
+		tac_bomber_equipment_0 = {
+			amount = 32
+			owner = "OKA"
+		}
+	}
+	797 = {
+		tac_bomber_equipment_0 = {
+			amount = 64
+			owner = "OKA"
+		}
+		fighter_equipment_0 = {
+			amount = 80
+			owner = "OKA"
+		}
+	}
+	47 = {
+		fighter_equipment_0 = {
+			amount = 80
+			owner = "OKA"
+		}
+		tac_bomber_equipment_0 = {
+			amount = 32
+			owner = "OKA"
+		}
+	}
+	550 = {
+		fighter_equipment_0 = {
+			amount = 40
+			owner = "OKA"
+		}
+		tac_bomber_equipment_0 = {
+			amount = 32
+			owner = "OKA"
+		}
+		CAS_equipment_1 = {
+			amount = 48
+			owner = "OKA"
+		}
+	}
+}
+instant_effect = {
+	if = {
+		limit = {
+			is_tutorial = no
+		}
+		add_equipment_production = {
+			equipment = {
+				type = CAS_equipment_1
+				creator = "OKA"
+			}
+			requested_factories = 1
+			progress = 0.2
+			efficiency = 50
+			industrial_manufacturer = mio:ITA_caproni_organization
+		}
+	}
+}

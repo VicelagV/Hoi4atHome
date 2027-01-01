@@ -1,0 +1,1 @@
+# Intentionally empty. UNC is already defined in 01_hoi4at_countries.txt.

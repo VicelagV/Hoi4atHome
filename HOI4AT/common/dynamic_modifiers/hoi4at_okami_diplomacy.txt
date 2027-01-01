@@ -1,0 +1,21 @@
+hoi4at_diplomatic_corps = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	trade_opinion_factor = hoi4at_dc_trade
+	improve_relations_maintain_cost_factor = hoi4at_dc_improve
+	neutrality_acceptance = hoi4at_dc_neutral
+	fascism_acceptance = hoi4at_dc_fascist
+	democratic_acceptance = hoi4at_dc_democratic
+	communism_acceptance = hoi4at_dc_communist
+	annex_cost_factor = hoi4at_dc_annex
+	puppet_cost_factor = hoi4at_dc_puppet
+}
+hoi4at_okami_constitution = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	stability_factor = hoi4at_con_stab
+	political_power_factor = hoi4at_con_pp
+	war_support_factor = hoi4at_con_war
+	compliance_growth = hoi4at_con_compliance
+	resistance_target = hoi4at_con_resistance
+}

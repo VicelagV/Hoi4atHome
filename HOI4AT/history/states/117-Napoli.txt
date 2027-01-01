@@ -11,7 +11,8 @@ state = {
 	}
 
 	history = {
-		owner = OKA
+		owner = GOB
+		add_core_of = GOB
 		victory_points = {
 			819 20 
 		}
@@ -25,7 +26,6 @@ state = {
 				naval_base = 6
 			}
 		}
-		add_core_of = OKA
 		add_core_of = TTS
 		1939.1.1 = {
 			buildings = {

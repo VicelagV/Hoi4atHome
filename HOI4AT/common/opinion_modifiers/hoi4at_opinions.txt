@@ -1,0 +1,3 @@
+opinion_modifiers = {
+	hoi4at_good_relations = { value = 25 }
+}

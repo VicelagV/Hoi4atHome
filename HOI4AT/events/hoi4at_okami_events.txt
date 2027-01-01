@@ -1,0 +1,288 @@
+add_namespace = hoi4at_oka
+
+country_event = {
+	id = hoi4at_oka.1
+	title = hoi4at_oka.1.t
+	desc = hoi4at_oka.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = hoi4at_oka.1.a }
+}
+country_event = {
+	id = hoi4at_oka.2
+	title = hoi4at_oka.2.t
+	desc = hoi4at_oka.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.2.a
+		ai_chance = { factor = 90 }
+		add_ideas = hoi4at_saarple_deal_idea
+		add_opinion_modifier = { target = OKA modifier = hoi4at_good_relations }
+		OKA = {
+			set_country_flag = hoi4at_saarple_deal
+			add_ideas = hoi4at_saarple_deal_idea
+			add_opinion_modifier = { target = SAR modifier = hoi4at_good_relations }
+		}
+	}
+	option = {
+		name = hoi4at_oka.2.b
+		ai_chance = { factor = 10 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.3
+	title = hoi4at_oka.3.t
+	desc = hoi4at_oka.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.3.a
+		ai_chance = { factor = 90 }
+		if = { limit = { is_in_faction = no } OKA = { add_to_faction = SAR } }
+	}
+	option = {
+		name = hoi4at_oka.3.b
+		ai_chance = { factor = 10 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.10
+	title = hoi4at_oka.10.t
+	desc = hoi4at_oka.10.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.10.a
+		ai_chance = { factor = 60 }
+		custom_effect_tooltip = hoi4at_oka.10.a.tt
+		hidden_effect = { if = { limit = { NOT = { has_completed_focus = hoi4at_dip_friendly } NOT = { has_completed_focus = hoi4at_dip_fear } } complete_national_focus = hoi4at_dip_friendly } }
+	}
+	option = {
+		name = hoi4at_oka.10.b
+		ai_chance = { factor = 40 }
+		custom_effect_tooltip = hoi4at_oka.10.b.tt
+		hidden_effect = { if = { limit = { NOT = { has_completed_focus = hoi4at_dip_fear } NOT = { has_completed_focus = hoi4at_dip_friendly } } complete_national_focus = hoi4at_dip_fear } }
+	}
+}
+country_event = {
+	id = hoi4at_oka.11
+	title = hoi4at_oka.11.t
+	desc = hoi4at_oka.11.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.11.a
+		ai_chance = { factor = 85 }
+		custom_effect_tooltip = hoi4at_oka.11.a.tt
+		hidden_effect = { add_opinion_modifier = { target = OKA modifier = hoi4at_closer_ties } OKA = { add_opinion_modifier = { target = ROOT modifier = hoi4at_closer_ties } } add_ideas = hoi4at_joint_exercises OKA = { add_ideas = hoi4at_joint_exercises } }
+	}
+	option = {
+		name = hoi4at_oka.11.b
+		ai_chance = { factor = 15 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.12
+	title = hoi4at_oka.12.t
+	desc = hoi4at_oka.12.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.12.a
+		ai_chance = { factor = 85 }
+		custom_effect_tooltip = hoi4at_oka.12.a.tt
+		hidden_effect = { add_opinion_modifier = { target = OKA modifier = hoi4at_closer_ties } OKA = { add_opinion_modifier = { target = ROOT modifier = hoi4at_closer_ties } } add_opinion_modifier = { target = OKA modifier = hoi4at_feud_settled } OKA = { add_opinion_modifier = { target = ROOT modifier = hoi4at_feud_settled } } add_ideas = hoi4at_tatoria_policy OKA = { add_ideas = hoi4at_tatoria_policy } }
+	}
+	option = {
+		name = hoi4at_oka.12.b
+		ai_chance = { factor = 15 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.13
+	title = hoi4at_oka.13.t
+	desc = hoi4at_oka.13.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.13.a
+		ai_chance = { factor = 85 }
+		custom_effect_tooltip = hoi4at_oka.13.a.tt
+		hidden_effect = { if = { limit = { is_faction_leader = yes NOT = { is_in_faction_with = OKA } } dismantle_faction = yes } if = { limit = { is_in_faction = no } OKA = { if = { limit = { is_in_faction = no } create_faction_from_template = { template = faction_template_allies name = hoi4at_okami_faction } } add_to_faction = ROOT } } add_ideas = hoi4at_auz_alliance_idea OKA = { add_ideas = hoi4at_auz_alliance_idea set_country_flag = hoi4at_auz_alliance } }
+	}
+	option = {
+		name = hoi4at_oka.13.b
+		ai_chance = { factor = 15 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.15
+	title = hoi4at_oka.15.t
+	desc = hoi4at_oka.15.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.15.a
+		ai_chance = { factor = 85 }
+		custom_effect_tooltip = hoi4at_oka.15.a.tt
+		hidden_effect = { if = { limit = { is_faction_leader = yes NOT = { is_in_faction_with = OKA } } dismantle_faction = yes } if = { limit = { is_in_faction = no } OKA = { if = { limit = { is_in_faction = no } create_faction_from_template = { template = faction_template_allies name = hoi4at_okami_faction } } add_to_faction = ROOT } } }
+	}
+	option = {
+		name = hoi4at_oka.15.b
+		ai_chance = { factor = 15 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.16
+	title = hoi4at_oka.16.t
+	desc = hoi4at_oka.16.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.16.a
+		ai_chance = { factor = 10 }
+		custom_effect_tooltip = hoi4at_oka.16.a.tt
+		hidden_effect = { 229 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 229 } } } 230 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 230 } } } 231 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 231 } } } 826 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 826 } } } }
+	}
+	option = {
+		name = hoi4at_oka.16.b
+		ai_chance = { factor = 90 }
+		custom_effect_tooltip = hoi4at_oka.16.b.tt
+		hidden_effect = { OKA = { country_event = { id = hoi4at_oka.17 days = 3 } } }
+	}
+}
+country_event = {
+	id = hoi4at_oka.17
+	title = hoi4at_oka.17.t
+	desc = hoi4at_oka.17.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.17.a
+		ai_chance = { factor = 90 }
+		custom_effect_tooltip = hoi4at_oka.17.a.tt
+		hidden_effect = { 231 = { owner = { country_event = { id = hoi4at_oka.18 days = 1 } } } }
+	}
+	option = {
+		name = hoi4at_oka.17.b
+		ai_chance = { factor = 10 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.18
+	title = hoi4at_oka.18.t
+	desc = hoi4at_oka.18.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.18.a
+		ai_chance = { factor = 40 }
+		custom_effect_tooltip = hoi4at_oka.18.a.tt
+		hidden_effect = { 229 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 229 } } } 230 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 230 } } } 231 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 231 } } } 826 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 826 } } } add_timed_idea = { idea = hoi4at_caucasus_owner days = 200 } hoi4at_build_mil = yes hoi4at_build_mil = yes hoi4at_build_mil = yes hoi4at_build_mil = yes OKA = { add_timed_idea = { idea = hoi4at_caucasus_oka days = 200 } } }
+	}
+	option = {
+		name = hoi4at_oka.18.b
+		ai_chance = { factor = 60 }
+	}
+}
+country_event = {
+	id = hoi4at_oka.19
+	title = hoi4at_oka.19.t
+	desc = hoi4at_oka.19.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.19.a
+		ai_chance = { factor = 35 }
+		custom_effect_tooltip = hoi4at_oka.19.a.tt
+		hidden_effect = { 934 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 934 } } } 105 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 105 } } } 802 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 802 } } } 211 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 211 } } } 803 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 803 } } } 108 = { if = { limit = { is_owned_by = ROOT } OKA = { transfer_state = 108 } } } }
+	}
+	option = {
+		name = hoi4at_oka.19.b
+		ai_chance = { factor = 65 }
+		custom_effect_tooltip = hoi4at_oka.19.b.tt
+		hidden_effect = { 934 = { add_claim_by = OKA } 105 = { add_claim_by = OKA } 802 = { add_claim_by = OKA } 211 = { add_claim_by = OKA } 803 = { add_claim_by = OKA } 108 = { add_claim_by = OKA } OKA = { country_event = { id = hoi4at_oka.24 days = 1 } } }
+	}
+}
+country_event = {
+	id = hoi4at_oka.20
+	title = hoi4at_oka.20.t
+	desc = hoi4at_oka.20.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.20.a
+		ai_chance = { factor = 50 }
+		custom_effect_tooltip = hoi4at_oka.20.a.tt
+		hidden_effect = { if = { limit = { NOT = { has_completed_focus = hoi4at_dip_flex } NOT = { has_completed_focus = hoi4at_dip_humane } } complete_national_focus = hoi4at_dip_flex } }
+	}
+	option = {
+		name = hoi4at_oka.20.b
+		ai_chance = { factor = 50 }
+		custom_effect_tooltip = hoi4at_oka.20.b.tt
+		hidden_effect = { if = { limit = { NOT = { has_completed_focus = hoi4at_dip_humane } NOT = { has_completed_focus = hoi4at_dip_flex } } complete_national_focus = hoi4at_dip_humane } }
+	}
+}
+country_event = {
+	id = hoi4at_oka.21
+	title = hoi4at_oka.21.t
+	desc = hoi4at_oka.21.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.21.a
+		ai_chance = { factor = 40 }
+		custom_effect_tooltip = hoi4at_oka.21.a.tt
+		hidden_effect = { add_ideas = hoi4at_khajiit_rights_full }
+	}
+	option = {
+		name = hoi4at_oka.21.b
+		ai_chance = { factor = 60 }
+		custom_effect_tooltip = hoi4at_oka.21.b.tt
+		hidden_effect = { add_ideas = hoi4at_khajiit_rights_second }
+	}
+}
+country_event = {
+	id = hoi4at_oka.22
+	title = hoi4at_oka.22.t
+	desc = hoi4at_oka.22.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.22.a
+		ai_chance = { factor = 40 }
+		custom_effect_tooltip = hoi4at_oka.22.a.tt
+		hidden_effect = { remove_ideas = hoi4at_khajiit_rights_full remove_ideas = hoi4at_khajiit_rights_second add_ideas = hoi4at_minority_rights_full }
+	}
+	option = {
+		name = hoi4at_oka.22.b
+		ai_chance = { factor = 60 }
+		custom_effect_tooltip = hoi4at_oka.22.b.tt
+		hidden_effect = { remove_ideas = hoi4at_khajiit_rights_full remove_ideas = hoi4at_khajiit_rights_second add_ideas = hoi4at_minority_rights_second }
+	}
+}
+country_event = {
+	id = hoi4at_oka.23
+	title = hoi4at_oka.23.t
+	desc = hoi4at_oka.23.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.23.a
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = hoi4at_oka.23.a.tt
+		hidden_effect = { if = { limit = { has_completed_focus = hoi4at_dip_flex NOT = { has_completed_focus = hoi4at_dip_enslave } } complete_national_focus = hoi4at_dip_enslave } if = { limit = { has_completed_focus = hoi4at_dip_humane NOT = { has_completed_focus = hoi4at_dip_amnesty } } complete_national_focus = hoi4at_dip_amnesty } }
+	}
+}
+country_event = {
+	id = hoi4at_oka.24
+	title = hoi4at_oka.24.t
+	desc = hoi4at_oka.24.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = hoi4at_oka.24.a
+		ai_chance = { factor = 100 }
+	}
+}

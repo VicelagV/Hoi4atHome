@@ -1,0 +1,2 @@
+# Intentionally empty. The Okami setup is in "OKA - Okami Empire.txt".
+# This file was a copy of the Italian history (Italian generals, war on Ethiopia, naval treaty).

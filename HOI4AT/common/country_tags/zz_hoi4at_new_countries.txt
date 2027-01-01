@@ -1,0 +1,2 @@
+# Intentionally empty. Overwrites the old list if you unzip over an earlier version.
+# The nations now live in 01_hoi4at_countries.txt.

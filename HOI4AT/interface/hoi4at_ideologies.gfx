@@ -1,0 +1,123 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_ideology_at_absolute_monarchy_group"
+		texturefile = "gfx/interface/ideologies/at_absolute_monarchy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_absolute_monarchy_ideology"
+		texturefile = "gfx/interface/ideologies/at_absolute_monarchy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_council_monarchy_group"
+		texturefile = "gfx/interface/ideologies/at_council_monarchy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_council_monarchy_ideology"
+		texturefile = "gfx/interface/ideologies/at_council_monarchy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_council_republic_group"
+		texturefile = "gfx/interface/ideologies/at_council_republic_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_council_republic_ideology"
+		texturefile = "gfx/interface/ideologies/at_council_republic_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_constitutional_monarchy_group"
+		texturefile = "gfx/interface/ideologies/at_constitutional_monarchy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_constitutional_monarchy_ideology"
+		texturefile = "gfx/interface/ideologies/at_constitutional_monarchy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_absolute_anarchism_group"
+		texturefile = "gfx/interface/ideologies/at_absolute_anarchism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_absolute_anarchism_ideology"
+		texturefile = "gfx/interface/ideologies/at_absolute_anarchism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_libertarian_socialism_group"
+		texturefile = "gfx/interface/ideologies/at_libertarian_socialism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_libertarian_socialism_ideology"
+		texturefile = "gfx/interface/ideologies/at_libertarian_socialism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_national_bolshevism_group"
+		texturefile = "gfx/interface/ideologies/at_national_bolshevism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_national_bolshevism_ideology"
+		texturefile = "gfx/interface/ideologies/at_national_bolshevism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_national_socialism_group"
+		texturefile = "gfx/interface/ideologies/at_national_socialism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_national_socialism_ideology"
+		texturefile = "gfx/interface/ideologies/at_national_socialism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_esoteric_nazism_group"
+		texturefile = "gfx/interface/ideologies/at_esoteric_nazism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_esoteric_nazism_ideology"
+		texturefile = "gfx/interface/ideologies/at_esoteric_nazism_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_technocracy_group"
+		texturefile = "gfx/interface/ideologies/at_technocracy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_technocracy_ideology"
+		texturefile = "gfx/interface/ideologies/at_technocracy_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_military_junta_group"
+		texturefile = "gfx/interface/ideologies/at_military_junta_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_military_junta_ideology"
+		texturefile = "gfx/interface/ideologies/at_military_junta_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_pilltanic_system_group"
+		texturefile = "gfx/interface/ideologies/at_pilltanic_system_group.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_at_pilltanic_system_ideology"
+		texturefile = "gfx/interface/ideologies/at_pilltanic_system_group.dds"
+	}
+
+}

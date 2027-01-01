@@ -6,7 +6,8 @@ state={
 	state_category = wasteland
 
 	history={
-		owner = OKA
+		owner = GOB
+		add_core_of = GOB
 		buildings = {
 			infrastructure = 1
 		}

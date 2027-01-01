@@ -7,8 +7,8 @@ state = {
 
 	history = {
 
-		owner = PRA
-		add_core_of = PRA
+		owner = MUN
+		add_core_of = MUN
 		add_core_of = HAN
 		add_core_of = PRE
 

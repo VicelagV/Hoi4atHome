@@ -1,0 +1,55 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_goal_okami_crowned"
+		texturefile = "gfx/interface/goals/oKKKami_2.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_eco_start"
+		texturefile = "gfx/interface/goals/okamiecostart.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_saar_deal"
+		texturefile = "gfx/interface/goals/okamisaardeal.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_saar_alliance"
+		texturefile = "gfx/interface/goals/okamisfuckingwithsaar.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_univ"
+		texturefile = "gfx/interface/goals/okamiuniv.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_mefobills"
+		texturefile = "gfx/interface/goals/mefobills.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_total_war"
+		texturefile = "gfx/interface/goals/TOTALENKRIEG.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_military_subs"
+		texturefile = "gfx/interface/goals/militarysubs.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_army_state"
+		texturefile = "gfx/interface/goals/army.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_tank_academy"
+		texturefile = "gfx/interface/goals/panzershcool.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_wheels"
+		texturefile = "gfx/interface/goals/armorzied.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_auto"
+		texturefile = "gfx/interface/goals/akkzelerate.png"
+	}
+	spriteType = {
+		name = "GFX_goal_okami_artillery"
+		texturefile = "gfx/interface/goals/artyyyy.png"
+	}
+}

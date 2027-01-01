@@ -9,7 +9,8 @@ state = {
 
 	history = {
 
-		owner = OKA
+		owner = GOB
+		add_core_of = GOB
 		add_core_of = LBA
 
 		buildings = {
